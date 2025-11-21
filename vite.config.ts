@@ -12,6 +12,17 @@ export default defineConfig({
       '@': path.resolve(__dirname, './src'),
     },
   },
+  server: {
+    proxy: {
+      // Proxy `/graphql` requests to the remote GraphQL endpoint to avoid CORS during development
+      '/graphql': {
+        target: 'https://graphql.pokeapi.co/v1beta2',
+        changeOrigin: true,
+        secure: true,
+        rewrite: (path) => path.replace(/^\/graphql/, ''),
+      },
+    },
+  },
   plugins: [eslint({ cache: false, useEslintrc: true }), react(), tsconfigPaths()],
   assetsInclude: ['**/*.md'],
 });

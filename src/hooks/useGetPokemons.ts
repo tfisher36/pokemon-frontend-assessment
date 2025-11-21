@@ -44,7 +44,7 @@ export const GET_POKEMONS = gql`
 `;
 
 export const GET_POKEMON_DETAILS = gql`
-  query GetPokemonDetails($id: String!) {
+  query GetPokemonDetails($id: Int!) {
     pokemon(where: { id: { _eq: $id } }) {
       id
       pokemonspecy {
@@ -93,6 +93,9 @@ export const useGetPokemons = (/* search?: string */): {
         (p): Pokemon => ({
           id: p.id,
           name: p.pokemonspecy.pokemonspeciesnames?.[0]?.name,
+          sprite: p.pokemonsprites?.[0]?.sprites ?? null,
+          types:
+            p.pokemontypes?.map((t: any) => t.type?.typenames?.[0]?.name).filter(Boolean) ?? [],
         }),
       ) ?? [],
     loading,
