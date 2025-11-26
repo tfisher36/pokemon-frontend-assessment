@@ -6,10 +6,17 @@ import { ApolloProvider } from '@apollo/client/react';
 import { ApolloClient, HttpLink, InMemoryCache } from '@apollo/client';
 import { HomePage } from './screens/HomePage';
 
+// Use the proxy in development, direct URL in production
+const graphqlUri = import.meta.env.DEV
+  ? '/graphql' // Development: use Vite proxy
+  : 'https://graphql.pokeapi.co/v1beta2'; // Production: direct API call
+
 const client = new ApolloClient({
   link: new HttpLink({
-    // Use a relative path that the Vite dev-server proxies to the external API.
-    uri: '/graphql',
+    uri: graphqlUri,
+    fetchOptions: {
+      mode: 'cors',
+    },
   }),
   cache: new InMemoryCache(),
 });

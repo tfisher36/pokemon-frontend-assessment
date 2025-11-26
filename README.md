@@ -4,6 +4,24 @@ This is a take-home assessment that will leverage various frontend technologies 
 
 ---
 
+## Quick Start
+
+If you've cloned this repository and want to run the project:
+
+```bash
+# Install dependencies
+npm install
+
+# Start development server
+npm run dev
+```
+
+The app will be available at `http://localhost:5173`
+
+**Note:** The app uses the PokeAPI GraphQL endpoint and includes automatic fallback mock data if the API is unavailable. In development mode, a proxy is configured to avoid CORS issues. In production, the app connects directly to the API endpoint.
+
+---
+
 ## Getting Started
 
 ### Leveraging Open API GraphQL
