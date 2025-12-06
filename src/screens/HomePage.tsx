@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react';
 import README from '../../README.md';
 import ReactMarkdown from 'react-markdown';
 import { tss } from '../tss';
+import { Navigation } from '../components/Navigation';
 
 export const HomePage = () => {
   const { classes } = useStyles();
@@ -16,9 +17,12 @@ export const HomePage = () => {
   }, []);
 
   return (
-    <div className={classes.root}>
-      <ReactMarkdown>{markdown}</ReactMarkdown>
-    </div>
+    <>
+      <Navigation />
+      <div className={classes.root}>
+        <ReactMarkdown>{markdown}</ReactMarkdown>
+      </div>
+    </>
   );
 };
 

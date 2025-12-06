@@ -1,6 +1,11 @@
 import React from 'react';
 import { BrowserRouter, Route, Routes } from 'react-router-dom';
 import { PokemonListPage } from './screens/PokemonListPage';
+import { BasketballPage } from './screens/BasketballPage';
+import { BacktestingPage } from './screens/BacktestingPage';
+import { HedgingCalculator } from './screens/HedgingCalculator';
+import PredictionTrackingPage from './screens/PredictionTrackingPage';
+import BetTrackerPage from './screens/BetTrackerPage';
 import { LayoutWrapper } from './LayoutWrapper';
 import { ApolloProvider } from '@apollo/client/react';
 import { ApolloClient, HttpLink, InMemoryCache } from '@apollo/client';
@@ -29,6 +34,11 @@ const App = () => (
           <Route path="/" element={<HomePage />} />
           <Route path="/list" element={<PokemonListPage />} />
           <Route path="/pokemon/:pokemonId" element={<PokemonListPage />} />
+          <Route path="/basketball" element={<BasketballPage />} />
+          <Route path="/backtest" element={<BacktestingPage />} />
+          <Route path="/hedge" element={<HedgingCalculator />} />
+          <Route path="/tracking" element={<PredictionTrackingPage />} />
+          <Route path="/bets" element={<BetTrackerPage />} />
         </Route>
       </Routes>
     </BrowserRouter>

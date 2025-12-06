@@ -1,0 +1,7530 @@
+{
+  "abilene christian wildcats": {
+    "id": "2000",
+    "displayName": "Abilene Christian Wildcats",
+    "location": "Abilene Christian",
+    "name": "Wildcats",
+    "abbreviation": "ACU",
+    "shortDisplayName": "Abilene Chrstn"
+  },
+  "abilene christian": {
+    "id": "2000",
+    "displayName": "Abilene Christian Wildcats",
+    "location": "Abilene Christian",
+    "name": "Wildcats",
+    "abbreviation": "ACU",
+    "shortDisplayName": "Abilene Chrstn"
+  },
+  "wildcats": {
+    "id": "2000",
+    "displayName": "Abilene Christian Wildcats",
+    "location": "Abilene Christian",
+    "name": "Wildcats",
+    "abbreviation": "ACU",
+    "shortDisplayName": "Abilene Chrstn"
+  },
+  "abilene chrstn": {
+    "id": "2000",
+    "displayName": "Abilene Christian Wildcats",
+    "location": "Abilene Christian",
+    "name": "Wildcats",
+    "abbreviation": "ACU",
+    "shortDisplayName": "Abilene Chrstn"
+  },
+  "acu": {
+    "id": "2000",
+    "displayName": "Abilene Christian Wildcats",
+    "location": "Abilene Christian",
+    "name": "Wildcats",
+    "abbreviation": "ACU",
+    "shortDisplayName": "Abilene Chrstn"
+  },
+  "air force falcons": {
+    "id": "2005",
+    "displayName": "Air Force Falcons",
+    "location": "Air Force",
+    "name": "Falcons",
+    "abbreviation": "AF",
+    "shortDisplayName": "Air Force"
+  },
+  "air force": {
+    "id": "2005",
+    "displayName": "Air Force Falcons",
+    "location": "Air Force",
+    "name": "Falcons",
+    "abbreviation": "AF",
+    "shortDisplayName": "Air Force"
+  },
+  "falcons": {
+    "id": "2005",
+    "displayName": "Air Force Falcons",
+    "location": "Air Force",
+    "name": "Falcons",
+    "abbreviation": "AF",
+    "shortDisplayName": "Air Force"
+  },
+  "af": {
+    "id": "2005",
+    "displayName": "Air Force Falcons",
+    "location": "Air Force",
+    "name": "Falcons",
+    "abbreviation": "AF",
+    "shortDisplayName": "Air Force"
+  },
+  "akron zips": {
+    "id": "2006",
+    "displayName": "Akron Zips",
+    "location": "Akron",
+    "name": "Zips",
+    "abbreviation": "AKR",
+    "shortDisplayName": "Akron"
+  },
+  "akron": {
+    "id": "2006",
+    "displayName": "Akron Zips",
+    "location": "Akron",
+    "name": "Zips",
+    "abbreviation": "AKR",
+    "shortDisplayName": "Akron"
+  },
+  "zips": {
+    "id": "2006",
+    "displayName": "Akron Zips",
+    "location": "Akron",
+    "name": "Zips",
+    "abbreviation": "AKR",
+    "shortDisplayName": "Akron"
+  },
+  "akr": {
+    "id": "2006",
+    "displayName": "Akron Zips",
+    "location": "Akron",
+    "name": "Zips",
+    "abbreviation": "AKR",
+    "shortDisplayName": "Akron"
+  },
+  "alabama aandm bulldogs": {
+    "id": "2010",
+    "displayName": "Alabama A&M Bulldogs",
+    "location": "Alabama A&M",
+    "name": "Bulldogs",
+    "abbreviation": "AAMU",
+    "shortDisplayName": "Alabama A&M"
+  },
+  "alabama aandm": {
+    "id": "2010",
+    "displayName": "Alabama A&M Bulldogs",
+    "location": "Alabama A&M",
+    "name": "Bulldogs",
+    "abbreviation": "AAMU",
+    "shortDisplayName": "Alabama A&M"
+  },
+  "bulldogs": {
+    "id": "2010",
+    "displayName": "Alabama A&M Bulldogs",
+    "location": "Alabama A&M",
+    "name": "Bulldogs",
+    "abbreviation": "AAMU",
+    "shortDisplayName": "Alabama A&M"
+  },
+  "aamu": {
+    "id": "2010",
+    "displayName": "Alabama A&M Bulldogs",
+    "location": "Alabama A&M",
+    "name": "Bulldogs",
+    "abbreviation": "AAMU",
+    "shortDisplayName": "Alabama A&M"
+  },
+  "alabama a&m bulldogs": {
+    "id": "2010",
+    "displayName": "Alabama A&M Bulldogs",
+    "location": "Alabama A&M",
+    "name": "Bulldogs",
+    "abbreviation": "AAMU",
+    "shortDisplayName": "Alabama A&M"
+  },
+  "alabama a&m": {
+    "id": "2010",
+    "displayName": "Alabama A&M Bulldogs",
+    "location": "Alabama A&M",
+    "name": "Bulldogs",
+    "abbreviation": "AAMU",
+    "shortDisplayName": "Alabama A&M"
+  },
+  "alabama crimson tide": {
+    "id": "333",
+    "displayName": "Alabama Crimson Tide",
+    "location": "Alabama",
+    "name": "Crimson Tide",
+    "abbreviation": "ALA",
+    "shortDisplayName": "Alabama"
+  },
+  "alabama": {
+    "id": "333",
+    "displayName": "Alabama Crimson Tide",
+    "location": "Alabama",
+    "name": "Crimson Tide",
+    "abbreviation": "ALA",
+    "shortDisplayName": "Alabama"
+  },
+  "crimson tide": {
+    "id": "333",
+    "displayName": "Alabama Crimson Tide",
+    "location": "Alabama",
+    "name": "Crimson Tide",
+    "abbreviation": "ALA",
+    "shortDisplayName": "Alabama"
+  },
+  "ala": {
+    "id": "333",
+    "displayName": "Alabama Crimson Tide",
+    "location": "Alabama",
+    "name": "Crimson Tide",
+    "abbreviation": "ALA",
+    "shortDisplayName": "Alabama"
+  },
+  "alabama st hornets": {
+    "id": "2011",
+    "displayName": "Alabama State Hornets",
+    "location": "Alabama State",
+    "name": "Hornets",
+    "abbreviation": "ALST",
+    "shortDisplayName": "Alabama St"
+  },
+  "alabama st": {
+    "id": "2011",
+    "displayName": "Alabama State Hornets",
+    "location": "Alabama State",
+    "name": "Hornets",
+    "abbreviation": "ALST",
+    "shortDisplayName": "Alabama St"
+  },
+  "hornets": {
+    "id": "2011",
+    "displayName": "Alabama State Hornets",
+    "location": "Alabama State",
+    "name": "Hornets",
+    "abbreviation": "ALST",
+    "shortDisplayName": "Alabama St"
+  },
+  "alst": {
+    "id": "2011",
+    "displayName": "Alabama State Hornets",
+    "location": "Alabama State",
+    "name": "Hornets",
+    "abbreviation": "ALST",
+    "shortDisplayName": "Alabama St"
+  },
+  "alabama state hornets": {
+    "id": "2011",
+    "displayName": "Alabama State Hornets",
+    "location": "Alabama State",
+    "name": "Hornets",
+    "abbreviation": "ALST",
+    "shortDisplayName": "Alabama St"
+  },
+  "alabama state": {
+    "id": "2011",
+    "displayName": "Alabama State Hornets",
+    "location": "Alabama State",
+    "name": "Hornets",
+    "abbreviation": "ALST",
+    "shortDisplayName": "Alabama St"
+  },
+  "alcorn st braves": {
+    "id": "2016",
+    "displayName": "Alcorn State Braves",
+    "location": "Alcorn State",
+    "name": "Braves",
+    "abbreviation": "ALCN",
+    "shortDisplayName": "Alcorn St"
+  },
+  "alcorn st": {
+    "id": "2016",
+    "displayName": "Alcorn State Braves",
+    "location": "Alcorn State",
+    "name": "Braves",
+    "abbreviation": "ALCN",
+    "shortDisplayName": "Alcorn St"
+  },
+  "braves": {
+    "id": "2016",
+    "displayName": "Alcorn State Braves",
+    "location": "Alcorn State",
+    "name": "Braves",
+    "abbreviation": "ALCN",
+    "shortDisplayName": "Alcorn St"
+  },
+  "alcn": {
+    "id": "2016",
+    "displayName": "Alcorn State Braves",
+    "location": "Alcorn State",
+    "name": "Braves",
+    "abbreviation": "ALCN",
+    "shortDisplayName": "Alcorn St"
+  },
+  "alcorn state braves": {
+    "id": "2016",
+    "displayName": "Alcorn State Braves",
+    "location": "Alcorn State",
+    "name": "Braves",
+    "abbreviation": "ALCN",
+    "shortDisplayName": "Alcorn St"
+  },
+  "alcorn state": {
+    "id": "2016",
+    "displayName": "Alcorn State Braves",
+    "location": "Alcorn State",
+    "name": "Braves",
+    "abbreviation": "ALCN",
+    "shortDisplayName": "Alcorn St"
+  },
+  "american  eagles": {
+    "id": "44",
+    "displayName": "American University Eagles",
+    "location": "American University",
+    "name": "Eagles",
+    "abbreviation": "AMER",
+    "shortDisplayName": "American"
+  },
+  "american": {
+    "id": "44",
+    "displayName": "American University Eagles",
+    "location": "American University",
+    "name": "Eagles",
+    "abbreviation": "AMER",
+    "shortDisplayName": "American"
+  },
+  "eagles": {
+    "id": "44",
+    "displayName": "American University Eagles",
+    "location": "American University",
+    "name": "Eagles",
+    "abbreviation": "AMER",
+    "shortDisplayName": "American"
+  },
+  "amer": {
+    "id": "44",
+    "displayName": "American University Eagles",
+    "location": "American University",
+    "name": "Eagles",
+    "abbreviation": "AMER",
+    "shortDisplayName": "American"
+  },
+  "american university eagles": {
+    "id": "44",
+    "displayName": "American University Eagles",
+    "location": "American University",
+    "name": "Eagles",
+    "abbreviation": "AMER",
+    "shortDisplayName": "American"
+  },
+  "american university": {
+    "id": "44",
+    "displayName": "American University Eagles",
+    "location": "American University",
+    "name": "Eagles",
+    "abbreviation": "AMER",
+    "shortDisplayName": "American"
+  },
+  "app st mountaineers": {
+    "id": "2026",
+    "displayName": "App State Mountaineers",
+    "location": "App State",
+    "name": "Mountaineers",
+    "abbreviation": "APP",
+    "shortDisplayName": "App State"
+  },
+  "app st": {
+    "id": "2026",
+    "displayName": "App State Mountaineers",
+    "location": "App State",
+    "name": "Mountaineers",
+    "abbreviation": "APP",
+    "shortDisplayName": "App State"
+  },
+  "mountaineers": {
+    "id": "2026",
+    "displayName": "App State Mountaineers",
+    "location": "App State",
+    "name": "Mountaineers",
+    "abbreviation": "APP",
+    "shortDisplayName": "App State"
+  },
+  "app": {
+    "id": "2026",
+    "displayName": "App State Mountaineers",
+    "location": "App State",
+    "name": "Mountaineers",
+    "abbreviation": "APP",
+    "shortDisplayName": "App State"
+  },
+  "app state mountaineers": {
+    "id": "2026",
+    "displayName": "App State Mountaineers",
+    "location": "App State",
+    "name": "Mountaineers",
+    "abbreviation": "APP",
+    "shortDisplayName": "App State"
+  },
+  "app state": {
+    "id": "2026",
+    "displayName": "App State Mountaineers",
+    "location": "App State",
+    "name": "Mountaineers",
+    "abbreviation": "APP",
+    "shortDisplayName": "App State"
+  },
+  "arizona st sun devils": {
+    "id": "9",
+    "displayName": "Arizona State Sun Devils",
+    "location": "Arizona State",
+    "name": "Sun Devils",
+    "abbreviation": "ASU",
+    "shortDisplayName": "Arizona St"
+  },
+  "arizona st": {
+    "id": "9",
+    "displayName": "Arizona State Sun Devils",
+    "location": "Arizona State",
+    "name": "Sun Devils",
+    "abbreviation": "ASU",
+    "shortDisplayName": "Arizona St"
+  },
+  "sun devils": {
+    "id": "9",
+    "displayName": "Arizona State Sun Devils",
+    "location": "Arizona State",
+    "name": "Sun Devils",
+    "abbreviation": "ASU",
+    "shortDisplayName": "Arizona St"
+  },
+  "asu": {
+    "id": "9",
+    "displayName": "Arizona State Sun Devils",
+    "location": "Arizona State",
+    "name": "Sun Devils",
+    "abbreviation": "ASU",
+    "shortDisplayName": "Arizona St"
+  },
+  "arizona state sun devils": {
+    "id": "9",
+    "displayName": "Arizona State Sun Devils",
+    "location": "Arizona State",
+    "name": "Sun Devils",
+    "abbreviation": "ASU",
+    "shortDisplayName": "Arizona St"
+  },
+  "arizona state": {
+    "id": "9",
+    "displayName": "Arizona State Sun Devils",
+    "location": "Arizona State",
+    "name": "Sun Devils",
+    "abbreviation": "ASU",
+    "shortDisplayName": "Arizona St"
+  },
+  "arizona wildcats": {
+    "id": "12",
+    "displayName": "Arizona Wildcats",
+    "location": "Arizona",
+    "name": "Wildcats",
+    "abbreviation": "ARIZ",
+    "shortDisplayName": "Arizona"
+  },
+  "arizona": {
+    "id": "12",
+    "displayName": "Arizona Wildcats",
+    "location": "Arizona",
+    "name": "Wildcats",
+    "abbreviation": "ARIZ",
+    "shortDisplayName": "Arizona"
+  },
+  "ariz": {
+    "id": "12",
+    "displayName": "Arizona Wildcats",
+    "location": "Arizona",
+    "name": "Wildcats",
+    "abbreviation": "ARIZ",
+    "shortDisplayName": "Arizona"
+  },
+  "arkansas razorbacks": {
+    "id": "8",
+    "displayName": "Arkansas Razorbacks",
+    "location": "Arkansas",
+    "name": "Razorbacks",
+    "abbreviation": "ARK",
+    "shortDisplayName": "Arkansas"
+  },
+  "arkansas": {
+    "id": "8",
+    "displayName": "Arkansas Razorbacks",
+    "location": "Arkansas",
+    "name": "Razorbacks",
+    "abbreviation": "ARK",
+    "shortDisplayName": "Arkansas"
+  },
+  "razorbacks": {
+    "id": "8",
+    "displayName": "Arkansas Razorbacks",
+    "location": "Arkansas",
+    "name": "Razorbacks",
+    "abbreviation": "ARK",
+    "shortDisplayName": "Arkansas"
+  },
+  "ark": {
+    "id": "8",
+    "displayName": "Arkansas Razorbacks",
+    "location": "Arkansas",
+    "name": "Razorbacks",
+    "abbreviation": "ARK",
+    "shortDisplayName": "Arkansas"
+  },
+  "arkansas st red wolves": {
+    "id": "2032",
+    "displayName": "Arkansas State Red Wolves",
+    "location": "Arkansas State",
+    "name": "Red Wolves",
+    "abbreviation": "ARST",
+    "shortDisplayName": "Arkansas St"
+  },
+  "arkansas st": {
+    "id": "2032",
+    "displayName": "Arkansas State Red Wolves",
+    "location": "Arkansas State",
+    "name": "Red Wolves",
+    "abbreviation": "ARST",
+    "shortDisplayName": "Arkansas St"
+  },
+  "red wolves": {
+    "id": "2032",
+    "displayName": "Arkansas State Red Wolves",
+    "location": "Arkansas State",
+    "name": "Red Wolves",
+    "abbreviation": "ARST",
+    "shortDisplayName": "Arkansas St"
+  },
+  "arst": {
+    "id": "2032",
+    "displayName": "Arkansas State Red Wolves",
+    "location": "Arkansas State",
+    "name": "Red Wolves",
+    "abbreviation": "ARST",
+    "shortDisplayName": "Arkansas St"
+  },
+  "arkansas state red wolves": {
+    "id": "2032",
+    "displayName": "Arkansas State Red Wolves",
+    "location": "Arkansas State",
+    "name": "Red Wolves",
+    "abbreviation": "ARST",
+    "shortDisplayName": "Arkansas St"
+  },
+  "arkansas state": {
+    "id": "2032",
+    "displayName": "Arkansas State Red Wolves",
+    "location": "Arkansas State",
+    "name": "Red Wolves",
+    "abbreviation": "ARST",
+    "shortDisplayName": "Arkansas St"
+  },
+  "arkansas-pine bluff golden lions": {
+    "id": "2029",
+    "displayName": "Arkansas-Pine Bluff Golden Lions",
+    "location": "Arkansas-Pine Bluff",
+    "name": "Golden Lions",
+    "abbreviation": "UAPB",
+    "shortDisplayName": "AR-Pine Bluff"
+  },
+  "arkansas-pine bluff": {
+    "id": "2029",
+    "displayName": "Arkansas-Pine Bluff Golden Lions",
+    "location": "Arkansas-Pine Bluff",
+    "name": "Golden Lions",
+    "abbreviation": "UAPB",
+    "shortDisplayName": "AR-Pine Bluff"
+  },
+  "golden lions": {
+    "id": "2029",
+    "displayName": "Arkansas-Pine Bluff Golden Lions",
+    "location": "Arkansas-Pine Bluff",
+    "name": "Golden Lions",
+    "abbreviation": "UAPB",
+    "shortDisplayName": "AR-Pine Bluff"
+  },
+  "ar-pine bluff": {
+    "id": "2029",
+    "displayName": "Arkansas-Pine Bluff Golden Lions",
+    "location": "Arkansas-Pine Bluff",
+    "name": "Golden Lions",
+    "abbreviation": "UAPB",
+    "shortDisplayName": "AR-Pine Bluff"
+  },
+  "uapb": {
+    "id": "2029",
+    "displayName": "Arkansas-Pine Bluff Golden Lions",
+    "location": "Arkansas-Pine Bluff",
+    "name": "Golden Lions",
+    "abbreviation": "UAPB",
+    "shortDisplayName": "AR-Pine Bluff"
+  },
+  "army black knights": {
+    "id": "349",
+    "displayName": "Army Black Knights",
+    "location": "Army",
+    "name": "Black Knights",
+    "abbreviation": "ARMY",
+    "shortDisplayName": "Army"
+  },
+  "army": {
+    "id": "349",
+    "displayName": "Army Black Knights",
+    "location": "Army",
+    "name": "Black Knights",
+    "abbreviation": "ARMY",
+    "shortDisplayName": "Army"
+  },
+  "black knights": {
+    "id": "349",
+    "displayName": "Army Black Knights",
+    "location": "Army",
+    "name": "Black Knights",
+    "abbreviation": "ARMY",
+    "shortDisplayName": "Army"
+  },
+  "auburn tigers": {
+    "id": "2",
+    "displayName": "Auburn Tigers",
+    "location": "Auburn",
+    "name": "Tigers",
+    "abbreviation": "AUB",
+    "shortDisplayName": "Auburn"
+  },
+  "auburn": {
+    "id": "2",
+    "displayName": "Auburn Tigers",
+    "location": "Auburn",
+    "name": "Tigers",
+    "abbreviation": "AUB",
+    "shortDisplayName": "Auburn"
+  },
+  "tigers": {
+    "id": "2",
+    "displayName": "Auburn Tigers",
+    "location": "Auburn",
+    "name": "Tigers",
+    "abbreviation": "AUB",
+    "shortDisplayName": "Auburn"
+  },
+  "aub": {
+    "id": "2",
+    "displayName": "Auburn Tigers",
+    "location": "Auburn",
+    "name": "Tigers",
+    "abbreviation": "AUB",
+    "shortDisplayName": "Auburn"
+  },
+  "austin peay governors": {
+    "id": "2046",
+    "displayName": "Austin Peay Governors",
+    "location": "Austin Peay",
+    "name": "Governors",
+    "abbreviation": "APSU",
+    "shortDisplayName": "Austin Peay"
+  },
+  "austin peay": {
+    "id": "2046",
+    "displayName": "Austin Peay Governors",
+    "location": "Austin Peay",
+    "name": "Governors",
+    "abbreviation": "APSU",
+    "shortDisplayName": "Austin Peay"
+  },
+  "governors": {
+    "id": "2046",
+    "displayName": "Austin Peay Governors",
+    "location": "Austin Peay",
+    "name": "Governors",
+    "abbreviation": "APSU",
+    "shortDisplayName": "Austin Peay"
+  },
+  "apsu": {
+    "id": "2046",
+    "displayName": "Austin Peay Governors",
+    "location": "Austin Peay",
+    "name": "Governors",
+    "abbreviation": "APSU",
+    "shortDisplayName": "Austin Peay"
+  },
+  "byu cougars": {
+    "id": "252",
+    "displayName": "BYU Cougars",
+    "location": "BYU",
+    "name": "Cougars",
+    "abbreviation": "BYU",
+    "shortDisplayName": "BYU"
+  },
+  "byu": {
+    "id": "252",
+    "displayName": "BYU Cougars",
+    "location": "BYU",
+    "name": "Cougars",
+    "abbreviation": "BYU",
+    "shortDisplayName": "BYU"
+  },
+  "cougars": {
+    "id": "252",
+    "displayName": "BYU Cougars",
+    "location": "BYU",
+    "name": "Cougars",
+    "abbreviation": "BYU",
+    "shortDisplayName": "BYU"
+  },
+  "ball st cardinals": {
+    "id": "2050",
+    "displayName": "Ball State Cardinals",
+    "location": "Ball State",
+    "name": "Cardinals",
+    "abbreviation": "BALL",
+    "shortDisplayName": "Ball State"
+  },
+  "ball st": {
+    "id": "2050",
+    "displayName": "Ball State Cardinals",
+    "location": "Ball State",
+    "name": "Cardinals",
+    "abbreviation": "BALL",
+    "shortDisplayName": "Ball State"
+  },
+  "cardinals": {
+    "id": "2050",
+    "displayName": "Ball State Cardinals",
+    "location": "Ball State",
+    "name": "Cardinals",
+    "abbreviation": "BALL",
+    "shortDisplayName": "Ball State"
+  },
+  "ball": {
+    "id": "2050",
+    "displayName": "Ball State Cardinals",
+    "location": "Ball State",
+    "name": "Cardinals",
+    "abbreviation": "BALL",
+    "shortDisplayName": "Ball State"
+  },
+  "ball state cardinals": {
+    "id": "2050",
+    "displayName": "Ball State Cardinals",
+    "location": "Ball State",
+    "name": "Cardinals",
+    "abbreviation": "BALL",
+    "shortDisplayName": "Ball State"
+  },
+  "ball state": {
+    "id": "2050",
+    "displayName": "Ball State Cardinals",
+    "location": "Ball State",
+    "name": "Cardinals",
+    "abbreviation": "BALL",
+    "shortDisplayName": "Ball State"
+  },
+  "baylor bears": {
+    "id": "239",
+    "displayName": "Baylor Bears",
+    "location": "Baylor",
+    "name": "Bears",
+    "abbreviation": "BAY",
+    "shortDisplayName": "Baylor"
+  },
+  "baylor": {
+    "id": "239",
+    "displayName": "Baylor Bears",
+    "location": "Baylor",
+    "name": "Bears",
+    "abbreviation": "BAY",
+    "shortDisplayName": "Baylor"
+  },
+  "bears": {
+    "id": "239",
+    "displayName": "Baylor Bears",
+    "location": "Baylor",
+    "name": "Bears",
+    "abbreviation": "BAY",
+    "shortDisplayName": "Baylor"
+  },
+  "bay": {
+    "id": "239",
+    "displayName": "Baylor Bears",
+    "location": "Baylor",
+    "name": "Bears",
+    "abbreviation": "BAY",
+    "shortDisplayName": "Baylor"
+  },
+  "bellarmine knights": {
+    "id": "91",
+    "displayName": "Bellarmine Knights",
+    "location": "Bellarmine",
+    "name": "Knights",
+    "abbreviation": "BELL",
+    "shortDisplayName": "Bellarmine"
+  },
+  "bellarmine": {
+    "id": "91",
+    "displayName": "Bellarmine Knights",
+    "location": "Bellarmine",
+    "name": "Knights",
+    "abbreviation": "BELL",
+    "shortDisplayName": "Bellarmine"
+  },
+  "knights": {
+    "id": "91",
+    "displayName": "Bellarmine Knights",
+    "location": "Bellarmine",
+    "name": "Knights",
+    "abbreviation": "BELL",
+    "shortDisplayName": "Bellarmine"
+  },
+  "bell": {
+    "id": "91",
+    "displayName": "Bellarmine Knights",
+    "location": "Bellarmine",
+    "name": "Knights",
+    "abbreviation": "BELL",
+    "shortDisplayName": "Bellarmine"
+  },
+  "belmont bruins": {
+    "id": "2057",
+    "displayName": "Belmont Bruins",
+    "location": "Belmont",
+    "name": "Bruins",
+    "abbreviation": "BEL",
+    "shortDisplayName": "Belmont"
+  },
+  "belmont": {
+    "id": "2057",
+    "displayName": "Belmont Bruins",
+    "location": "Belmont",
+    "name": "Bruins",
+    "abbreviation": "BEL",
+    "shortDisplayName": "Belmont"
+  },
+  "bruins": {
+    "id": "2057",
+    "displayName": "Belmont Bruins",
+    "location": "Belmont",
+    "name": "Bruins",
+    "abbreviation": "BEL",
+    "shortDisplayName": "Belmont"
+  },
+  "bel": {
+    "id": "2057",
+    "displayName": "Belmont Bruins",
+    "location": "Belmont",
+    "name": "Bruins",
+    "abbreviation": "BEL",
+    "shortDisplayName": "Belmont"
+  },
+  "bethune-cookman wildcats": {
+    "id": "2065",
+    "displayName": "Bethune-Cookman Wildcats",
+    "location": "Bethune-Cookman",
+    "name": "Wildcats",
+    "abbreviation": "BCU",
+    "shortDisplayName": "Bethune"
+  },
+  "bethune-cookman": {
+    "id": "2065",
+    "displayName": "Bethune-Cookman Wildcats",
+    "location": "Bethune-Cookman",
+    "name": "Wildcats",
+    "abbreviation": "BCU",
+    "shortDisplayName": "Bethune"
+  },
+  "bethune": {
+    "id": "2065",
+    "displayName": "Bethune-Cookman Wildcats",
+    "location": "Bethune-Cookman",
+    "name": "Wildcats",
+    "abbreviation": "BCU",
+    "shortDisplayName": "Bethune"
+  },
+  "bcu": {
+    "id": "2065",
+    "displayName": "Bethune-Cookman Wildcats",
+    "location": "Bethune-Cookman",
+    "name": "Wildcats",
+    "abbreviation": "BCU",
+    "shortDisplayName": "Bethune"
+  },
+  "binghamton bearcats": {
+    "id": "2066",
+    "displayName": "Binghamton Bearcats",
+    "location": "Binghamton",
+    "name": "Bearcats",
+    "abbreviation": "BING",
+    "shortDisplayName": "Binghamton"
+  },
+  "binghamton": {
+    "id": "2066",
+    "displayName": "Binghamton Bearcats",
+    "location": "Binghamton",
+    "name": "Bearcats",
+    "abbreviation": "BING",
+    "shortDisplayName": "Binghamton"
+  },
+  "bearcats": {
+    "id": "2066",
+    "displayName": "Binghamton Bearcats",
+    "location": "Binghamton",
+    "name": "Bearcats",
+    "abbreviation": "BING",
+    "shortDisplayName": "Binghamton"
+  },
+  "bing": {
+    "id": "2066",
+    "displayName": "Binghamton Bearcats",
+    "location": "Binghamton",
+    "name": "Bearcats",
+    "abbreviation": "BING",
+    "shortDisplayName": "Binghamton"
+  },
+  "boise st broncos": {
+    "id": "68",
+    "displayName": "Boise State Broncos",
+    "location": "Boise State",
+    "name": "Broncos",
+    "abbreviation": "BOIS",
+    "shortDisplayName": "Boise St"
+  },
+  "boise st": {
+    "id": "68",
+    "displayName": "Boise State Broncos",
+    "location": "Boise State",
+    "name": "Broncos",
+    "abbreviation": "BOIS",
+    "shortDisplayName": "Boise St"
+  },
+  "broncos": {
+    "id": "68",
+    "displayName": "Boise State Broncos",
+    "location": "Boise State",
+    "name": "Broncos",
+    "abbreviation": "BOIS",
+    "shortDisplayName": "Boise St"
+  },
+  "bois": {
+    "id": "68",
+    "displayName": "Boise State Broncos",
+    "location": "Boise State",
+    "name": "Broncos",
+    "abbreviation": "BOIS",
+    "shortDisplayName": "Boise St"
+  },
+  "boise state broncos": {
+    "id": "68",
+    "displayName": "Boise State Broncos",
+    "location": "Boise State",
+    "name": "Broncos",
+    "abbreviation": "BOIS",
+    "shortDisplayName": "Boise St"
+  },
+  "boise state": {
+    "id": "68",
+    "displayName": "Boise State Broncos",
+    "location": "Boise State",
+    "name": "Broncos",
+    "abbreviation": "BOIS",
+    "shortDisplayName": "Boise St"
+  },
+  "boston college eagles": {
+    "id": "103",
+    "displayName": "Boston College Eagles",
+    "location": "Boston College",
+    "name": "Eagles",
+    "abbreviation": "BC",
+    "shortDisplayName": "Boston College"
+  },
+  "boston college": {
+    "id": "103",
+    "displayName": "Boston College Eagles",
+    "location": "Boston College",
+    "name": "Eagles",
+    "abbreviation": "BC",
+    "shortDisplayName": "Boston College"
+  },
+  "bc": {
+    "id": "103",
+    "displayName": "Boston College Eagles",
+    "location": "Boston College",
+    "name": "Eagles",
+    "abbreviation": "BC",
+    "shortDisplayName": "Boston College"
+  },
+  "boston  terriers": {
+    "id": "104",
+    "displayName": "Boston University Terriers",
+    "location": "Boston University",
+    "name": "Terriers",
+    "abbreviation": "BU",
+    "shortDisplayName": "Boston U"
+  },
+  "boston": {
+    "id": "104",
+    "displayName": "Boston University Terriers",
+    "location": "Boston University",
+    "name": "Terriers",
+    "abbreviation": "BU",
+    "shortDisplayName": "Boston U"
+  },
+  "terriers": {
+    "id": "104",
+    "displayName": "Boston University Terriers",
+    "location": "Boston University",
+    "name": "Terriers",
+    "abbreviation": "BU",
+    "shortDisplayName": "Boston U"
+  },
+  "boston u": {
+    "id": "104",
+    "displayName": "Boston University Terriers",
+    "location": "Boston University",
+    "name": "Terriers",
+    "abbreviation": "BU",
+    "shortDisplayName": "Boston U"
+  },
+  "bu": {
+    "id": "104",
+    "displayName": "Boston University Terriers",
+    "location": "Boston University",
+    "name": "Terriers",
+    "abbreviation": "BU",
+    "shortDisplayName": "Boston U"
+  },
+  "boston university terriers": {
+    "id": "104",
+    "displayName": "Boston University Terriers",
+    "location": "Boston University",
+    "name": "Terriers",
+    "abbreviation": "BU",
+    "shortDisplayName": "Boston U"
+  },
+  "boston university": {
+    "id": "104",
+    "displayName": "Boston University Terriers",
+    "location": "Boston University",
+    "name": "Terriers",
+    "abbreviation": "BU",
+    "shortDisplayName": "Boston U"
+  },
+  "bowling green falcons": {
+    "id": "189",
+    "displayName": "Bowling Green Falcons",
+    "location": "Bowling Green",
+    "name": "Falcons",
+    "abbreviation": "BGSU",
+    "shortDisplayName": "Bowling Green"
+  },
+  "bowling green": {
+    "id": "189",
+    "displayName": "Bowling Green Falcons",
+    "location": "Bowling Green",
+    "name": "Falcons",
+    "abbreviation": "BGSU",
+    "shortDisplayName": "Bowling Green"
+  },
+  "bgsu": {
+    "id": "189",
+    "displayName": "Bowling Green Falcons",
+    "location": "Bowling Green",
+    "name": "Falcons",
+    "abbreviation": "BGSU",
+    "shortDisplayName": "Bowling Green"
+  },
+  "bradley braves": {
+    "id": "71",
+    "displayName": "Bradley Braves",
+    "location": "Bradley",
+    "name": "Braves",
+    "abbreviation": "BRAD",
+    "shortDisplayName": "Bradley"
+  },
+  "bradley": {
+    "id": "71",
+    "displayName": "Bradley Braves",
+    "location": "Bradley",
+    "name": "Braves",
+    "abbreviation": "BRAD",
+    "shortDisplayName": "Bradley"
+  },
+  "brad": {
+    "id": "71",
+    "displayName": "Bradley Braves",
+    "location": "Bradley",
+    "name": "Braves",
+    "abbreviation": "BRAD",
+    "shortDisplayName": "Bradley"
+  },
+  "brown bears": {
+    "id": "225",
+    "displayName": "Brown Bears",
+    "location": "Brown",
+    "name": "Bears",
+    "abbreviation": "BRWN",
+    "shortDisplayName": "Brown"
+  },
+  "brown": {
+    "id": "225",
+    "displayName": "Brown Bears",
+    "location": "Brown",
+    "name": "Bears",
+    "abbreviation": "BRWN",
+    "shortDisplayName": "Brown"
+  },
+  "brwn": {
+    "id": "225",
+    "displayName": "Brown Bears",
+    "location": "Brown",
+    "name": "Bears",
+    "abbreviation": "BRWN",
+    "shortDisplayName": "Brown"
+  },
+  "bucknell bison": {
+    "id": "2083",
+    "displayName": "Bucknell Bison",
+    "location": "Bucknell",
+    "name": "Bison",
+    "abbreviation": "BUCK",
+    "shortDisplayName": "Bucknell"
+  },
+  "bucknell": {
+    "id": "2083",
+    "displayName": "Bucknell Bison",
+    "location": "Bucknell",
+    "name": "Bison",
+    "abbreviation": "BUCK",
+    "shortDisplayName": "Bucknell"
+  },
+  "bison": {
+    "id": "2083",
+    "displayName": "Bucknell Bison",
+    "location": "Bucknell",
+    "name": "Bison",
+    "abbreviation": "BUCK",
+    "shortDisplayName": "Bucknell"
+  },
+  "buck": {
+    "id": "2083",
+    "displayName": "Bucknell Bison",
+    "location": "Bucknell",
+    "name": "Bison",
+    "abbreviation": "BUCK",
+    "shortDisplayName": "Bucknell"
+  },
+  "buffalo bulls": {
+    "id": "2084",
+    "displayName": "Buffalo Bulls",
+    "location": "Buffalo",
+    "name": "Bulls",
+    "abbreviation": "BUF",
+    "shortDisplayName": "Buffalo"
+  },
+  "buffalo": {
+    "id": "2084",
+    "displayName": "Buffalo Bulls",
+    "location": "Buffalo",
+    "name": "Bulls",
+    "abbreviation": "BUF",
+    "shortDisplayName": "Buffalo"
+  },
+  "bulls": {
+    "id": "2084",
+    "displayName": "Buffalo Bulls",
+    "location": "Buffalo",
+    "name": "Bulls",
+    "abbreviation": "BUF",
+    "shortDisplayName": "Buffalo"
+  },
+  "buf": {
+    "id": "2084",
+    "displayName": "Buffalo Bulls",
+    "location": "Buffalo",
+    "name": "Bulls",
+    "abbreviation": "BUF",
+    "shortDisplayName": "Buffalo"
+  },
+  "butler bulldogs": {
+    "id": "2086",
+    "displayName": "Butler Bulldogs",
+    "location": "Butler",
+    "name": "Bulldogs",
+    "abbreviation": "BUT",
+    "shortDisplayName": "Butler"
+  },
+  "butler": {
+    "id": "2086",
+    "displayName": "Butler Bulldogs",
+    "location": "Butler",
+    "name": "Bulldogs",
+    "abbreviation": "BUT",
+    "shortDisplayName": "Butler"
+  },
+  "but": {
+    "id": "2086",
+    "displayName": "Butler Bulldogs",
+    "location": "Butler",
+    "name": "Bulldogs",
+    "abbreviation": "BUT",
+    "shortDisplayName": "Butler"
+  },
+  "cal poly mustangs": {
+    "id": "13",
+    "displayName": "Cal Poly Mustangs",
+    "location": "Cal Poly",
+    "name": "Mustangs",
+    "abbreviation": "CP",
+    "shortDisplayName": "Cal Poly"
+  },
+  "cal poly": {
+    "id": "13",
+    "displayName": "Cal Poly Mustangs",
+    "location": "Cal Poly",
+    "name": "Mustangs",
+    "abbreviation": "CP",
+    "shortDisplayName": "Cal Poly"
+  },
+  "mustangs": {
+    "id": "13",
+    "displayName": "Cal Poly Mustangs",
+    "location": "Cal Poly",
+    "name": "Mustangs",
+    "abbreviation": "CP",
+    "shortDisplayName": "Cal Poly"
+  },
+  "cp": {
+    "id": "13",
+    "displayName": "Cal Poly Mustangs",
+    "location": "Cal Poly",
+    "name": "Mustangs",
+    "abbreviation": "CP",
+    "shortDisplayName": "Cal Poly"
+  },
+  "california golden bears": {
+    "id": "25",
+    "displayName": "California Golden Bears",
+    "location": "California",
+    "name": "Golden Bears",
+    "abbreviation": "CAL",
+    "shortDisplayName": "California"
+  },
+  "california": {
+    "id": "25",
+    "displayName": "California Golden Bears",
+    "location": "California",
+    "name": "Golden Bears",
+    "abbreviation": "CAL",
+    "shortDisplayName": "California"
+  },
+  "golden bears": {
+    "id": "25",
+    "displayName": "California Golden Bears",
+    "location": "California",
+    "name": "Golden Bears",
+    "abbreviation": "CAL",
+    "shortDisplayName": "California"
+  },
+  "cal": {
+    "id": "25",
+    "displayName": "California Golden Bears",
+    "location": "California",
+    "name": "Golden Bears",
+    "abbreviation": "CAL",
+    "shortDisplayName": "California"
+  },
+  "campbell fighting camels": {
+    "id": "2097",
+    "displayName": "Campbell Fighting Camels",
+    "location": "Campbell",
+    "name": "Fighting Camels",
+    "abbreviation": "CAM",
+    "shortDisplayName": "Campbell"
+  },
+  "campbell": {
+    "id": "2097",
+    "displayName": "Campbell Fighting Camels",
+    "location": "Campbell",
+    "name": "Fighting Camels",
+    "abbreviation": "CAM",
+    "shortDisplayName": "Campbell"
+  },
+  "fighting camels": {
+    "id": "2097",
+    "displayName": "Campbell Fighting Camels",
+    "location": "Campbell",
+    "name": "Fighting Camels",
+    "abbreviation": "CAM",
+    "shortDisplayName": "Campbell"
+  },
+  "cam": {
+    "id": "2097",
+    "displayName": "Campbell Fighting Camels",
+    "location": "Campbell",
+    "name": "Fighting Camels",
+    "abbreviation": "CAM",
+    "shortDisplayName": "Campbell"
+  },
+  "canisius golden griffins": {
+    "id": "2099",
+    "displayName": "Canisius Golden Griffins",
+    "location": "Canisius",
+    "name": "Golden Griffins",
+    "abbreviation": "CAN",
+    "shortDisplayName": "Canisius"
+  },
+  "canisius": {
+    "id": "2099",
+    "displayName": "Canisius Golden Griffins",
+    "location": "Canisius",
+    "name": "Golden Griffins",
+    "abbreviation": "CAN",
+    "shortDisplayName": "Canisius"
+  },
+  "golden griffins": {
+    "id": "2099",
+    "displayName": "Canisius Golden Griffins",
+    "location": "Canisius",
+    "name": "Golden Griffins",
+    "abbreviation": "CAN",
+    "shortDisplayName": "Canisius"
+  },
+  "can": {
+    "id": "2099",
+    "displayName": "Canisius Golden Griffins",
+    "location": "Canisius",
+    "name": "Golden Griffins",
+    "abbreviation": "CAN",
+    "shortDisplayName": "Canisius"
+  },
+  "central arkansas bears": {
+    "id": "2110",
+    "displayName": "Central Arkansas Bears",
+    "location": "Central Arkansas",
+    "name": "Bears",
+    "abbreviation": "CARK",
+    "shortDisplayName": "C Arkansas"
+  },
+  "central arkansas": {
+    "id": "2110",
+    "displayName": "Central Arkansas Bears",
+    "location": "Central Arkansas",
+    "name": "Bears",
+    "abbreviation": "CARK",
+    "shortDisplayName": "C Arkansas"
+  },
+  "c arkansas": {
+    "id": "2110",
+    "displayName": "Central Arkansas Bears",
+    "location": "Central Arkansas",
+    "name": "Bears",
+    "abbreviation": "CARK",
+    "shortDisplayName": "C Arkansas"
+  },
+  "cark": {
+    "id": "2110",
+    "displayName": "Central Arkansas Bears",
+    "location": "Central Arkansas",
+    "name": "Bears",
+    "abbreviation": "CARK",
+    "shortDisplayName": "C Arkansas"
+  },
+  "central connecticut blue devils": {
+    "id": "2115",
+    "displayName": "Central Connecticut Blue Devils",
+    "location": "Central Connecticut",
+    "name": "Blue Devils",
+    "abbreviation": "CCSU",
+    "shortDisplayName": "C Connecticut"
+  },
+  "central connecticut": {
+    "id": "2115",
+    "displayName": "Central Connecticut Blue Devils",
+    "location": "Central Connecticut",
+    "name": "Blue Devils",
+    "abbreviation": "CCSU",
+    "shortDisplayName": "C Connecticut"
+  },
+  "blue devils": {
+    "id": "2115",
+    "displayName": "Central Connecticut Blue Devils",
+    "location": "Central Connecticut",
+    "name": "Blue Devils",
+    "abbreviation": "CCSU",
+    "shortDisplayName": "C Connecticut"
+  },
+  "c connecticut": {
+    "id": "2115",
+    "displayName": "Central Connecticut Blue Devils",
+    "location": "Central Connecticut",
+    "name": "Blue Devils",
+    "abbreviation": "CCSU",
+    "shortDisplayName": "C Connecticut"
+  },
+  "ccsu": {
+    "id": "2115",
+    "displayName": "Central Connecticut Blue Devils",
+    "location": "Central Connecticut",
+    "name": "Blue Devils",
+    "abbreviation": "CCSU",
+    "shortDisplayName": "C Connecticut"
+  },
+  "central michigan chippewas": {
+    "id": "2117",
+    "displayName": "Central Michigan Chippewas",
+    "location": "Central Michigan",
+    "name": "Chippewas",
+    "abbreviation": "CMU",
+    "shortDisplayName": "C Michigan"
+  },
+  "central michigan": {
+    "id": "2117",
+    "displayName": "Central Michigan Chippewas",
+    "location": "Central Michigan",
+    "name": "Chippewas",
+    "abbreviation": "CMU",
+    "shortDisplayName": "C Michigan"
+  },
+  "chippewas": {
+    "id": "2117",
+    "displayName": "Central Michigan Chippewas",
+    "location": "Central Michigan",
+    "name": "Chippewas",
+    "abbreviation": "CMU",
+    "shortDisplayName": "C Michigan"
+  },
+  "c michigan": {
+    "id": "2117",
+    "displayName": "Central Michigan Chippewas",
+    "location": "Central Michigan",
+    "name": "Chippewas",
+    "abbreviation": "CMU",
+    "shortDisplayName": "C Michigan"
+  },
+  "cmu": {
+    "id": "2117",
+    "displayName": "Central Michigan Chippewas",
+    "location": "Central Michigan",
+    "name": "Chippewas",
+    "abbreviation": "CMU",
+    "shortDisplayName": "C Michigan"
+  },
+  "charleston cougars": {
+    "id": "232",
+    "displayName": "Charleston Cougars",
+    "location": "Charleston",
+    "name": "Cougars",
+    "abbreviation": "COFC",
+    "shortDisplayName": "Charleston"
+  },
+  "charleston": {
+    "id": "232",
+    "displayName": "Charleston Cougars",
+    "location": "Charleston",
+    "name": "Cougars",
+    "abbreviation": "COFC",
+    "shortDisplayName": "Charleston"
+  },
+  "cofc": {
+    "id": "232",
+    "displayName": "Charleston Cougars",
+    "location": "Charleston",
+    "name": "Cougars",
+    "abbreviation": "COFC",
+    "shortDisplayName": "Charleston"
+  },
+  "charleston southern buccaneers": {
+    "id": "2127",
+    "displayName": "Charleston Southern Buccaneers",
+    "location": "Charleston Southern",
+    "name": "Buccaneers",
+    "abbreviation": "CHSO",
+    "shortDisplayName": "Charleston So"
+  },
+  "charleston southern": {
+    "id": "2127",
+    "displayName": "Charleston Southern Buccaneers",
+    "location": "Charleston Southern",
+    "name": "Buccaneers",
+    "abbreviation": "CHSO",
+    "shortDisplayName": "Charleston So"
+  },
+  "buccaneers": {
+    "id": "2127",
+    "displayName": "Charleston Southern Buccaneers",
+    "location": "Charleston Southern",
+    "name": "Buccaneers",
+    "abbreviation": "CHSO",
+    "shortDisplayName": "Charleston So"
+  },
+  "charleston so": {
+    "id": "2127",
+    "displayName": "Charleston Southern Buccaneers",
+    "location": "Charleston Southern",
+    "name": "Buccaneers",
+    "abbreviation": "CHSO",
+    "shortDisplayName": "Charleston So"
+  },
+  "chso": {
+    "id": "2127",
+    "displayName": "Charleston Southern Buccaneers",
+    "location": "Charleston Southern",
+    "name": "Buccaneers",
+    "abbreviation": "CHSO",
+    "shortDisplayName": "Charleston So"
+  },
+  "chattanooga mocs": {
+    "id": "236",
+    "displayName": "Chattanooga Mocs",
+    "location": "Chattanooga",
+    "name": "Mocs",
+    "abbreviation": "UTC",
+    "shortDisplayName": "Chattanooga"
+  },
+  "chattanooga": {
+    "id": "236",
+    "displayName": "Chattanooga Mocs",
+    "location": "Chattanooga",
+    "name": "Mocs",
+    "abbreviation": "UTC",
+    "shortDisplayName": "Chattanooga"
+  },
+  "mocs": {
+    "id": "236",
+    "displayName": "Chattanooga Mocs",
+    "location": "Chattanooga",
+    "name": "Mocs",
+    "abbreviation": "UTC",
+    "shortDisplayName": "Chattanooga"
+  },
+  "utc": {
+    "id": "236",
+    "displayName": "Chattanooga Mocs",
+    "location": "Chattanooga",
+    "name": "Mocs",
+    "abbreviation": "UTC",
+    "shortDisplayName": "Chattanooga"
+  },
+  "chicago st cougars": {
+    "id": "2130",
+    "displayName": "Chicago State Cougars",
+    "location": "Chicago State",
+    "name": "Cougars",
+    "abbreviation": "CHST",
+    "shortDisplayName": "Chicago St"
+  },
+  "chicago st": {
+    "id": "2130",
+    "displayName": "Chicago State Cougars",
+    "location": "Chicago State",
+    "name": "Cougars",
+    "abbreviation": "CHST",
+    "shortDisplayName": "Chicago St"
+  },
+  "chst": {
+    "id": "2130",
+    "displayName": "Chicago State Cougars",
+    "location": "Chicago State",
+    "name": "Cougars",
+    "abbreviation": "CHST",
+    "shortDisplayName": "Chicago St"
+  },
+  "chicago state cougars": {
+    "id": "2130",
+    "displayName": "Chicago State Cougars",
+    "location": "Chicago State",
+    "name": "Cougars",
+    "abbreviation": "CHST",
+    "shortDisplayName": "Chicago St"
+  },
+  "chicago state": {
+    "id": "2130",
+    "displayName": "Chicago State Cougars",
+    "location": "Chicago State",
+    "name": "Cougars",
+    "abbreviation": "CHST",
+    "shortDisplayName": "Chicago St"
+  },
+  "cincinnati bearcats": {
+    "id": "2132",
+    "displayName": "Cincinnati Bearcats",
+    "location": "Cincinnati",
+    "name": "Bearcats",
+    "abbreviation": "CIN",
+    "shortDisplayName": "Cincinnati"
+  },
+  "cincinnati": {
+    "id": "2132",
+    "displayName": "Cincinnati Bearcats",
+    "location": "Cincinnati",
+    "name": "Bearcats",
+    "abbreviation": "CIN",
+    "shortDisplayName": "Cincinnati"
+  },
+  "cin": {
+    "id": "2132",
+    "displayName": "Cincinnati Bearcats",
+    "location": "Cincinnati",
+    "name": "Bearcats",
+    "abbreviation": "CIN",
+    "shortDisplayName": "Cincinnati"
+  },
+  "clemson tigers": {
+    "id": "228",
+    "displayName": "Clemson Tigers",
+    "location": "Clemson",
+    "name": "Tigers",
+    "abbreviation": "CLEM",
+    "shortDisplayName": "Clemson"
+  },
+  "clemson": {
+    "id": "228",
+    "displayName": "Clemson Tigers",
+    "location": "Clemson",
+    "name": "Tigers",
+    "abbreviation": "CLEM",
+    "shortDisplayName": "Clemson"
+  },
+  "clem": {
+    "id": "228",
+    "displayName": "Clemson Tigers",
+    "location": "Clemson",
+    "name": "Tigers",
+    "abbreviation": "CLEM",
+    "shortDisplayName": "Clemson"
+  },
+  "cleveland st vikings": {
+    "id": "325",
+    "displayName": "Cleveland State Vikings",
+    "location": "Cleveland State",
+    "name": "Vikings",
+    "abbreviation": "CLE",
+    "shortDisplayName": "Cleveland St"
+  },
+  "cleveland st": {
+    "id": "325",
+    "displayName": "Cleveland State Vikings",
+    "location": "Cleveland State",
+    "name": "Vikings",
+    "abbreviation": "CLE",
+    "shortDisplayName": "Cleveland St"
+  },
+  "vikings": {
+    "id": "325",
+    "displayName": "Cleveland State Vikings",
+    "location": "Cleveland State",
+    "name": "Vikings",
+    "abbreviation": "CLE",
+    "shortDisplayName": "Cleveland St"
+  },
+  "cle": {
+    "id": "325",
+    "displayName": "Cleveland State Vikings",
+    "location": "Cleveland State",
+    "name": "Vikings",
+    "abbreviation": "CLE",
+    "shortDisplayName": "Cleveland St"
+  },
+  "cleveland state vikings": {
+    "id": "325",
+    "displayName": "Cleveland State Vikings",
+    "location": "Cleveland State",
+    "name": "Vikings",
+    "abbreviation": "CLE",
+    "shortDisplayName": "Cleveland St"
+  },
+  "cleveland state": {
+    "id": "325",
+    "displayName": "Cleveland State Vikings",
+    "location": "Cleveland State",
+    "name": "Vikings",
+    "abbreviation": "CLE",
+    "shortDisplayName": "Cleveland St"
+  },
+  "coastal carolina chanticleers": {
+    "id": "324",
+    "displayName": "Coastal Carolina Chanticleers",
+    "location": "Coastal Carolina",
+    "name": "Chanticleers",
+    "abbreviation": "CCU",
+    "shortDisplayName": "Coastal"
+  },
+  "coastal carolina": {
+    "id": "324",
+    "displayName": "Coastal Carolina Chanticleers",
+    "location": "Coastal Carolina",
+    "name": "Chanticleers",
+    "abbreviation": "CCU",
+    "shortDisplayName": "Coastal"
+  },
+  "chanticleers": {
+    "id": "324",
+    "displayName": "Coastal Carolina Chanticleers",
+    "location": "Coastal Carolina",
+    "name": "Chanticleers",
+    "abbreviation": "CCU",
+    "shortDisplayName": "Coastal"
+  },
+  "coastal": {
+    "id": "324",
+    "displayName": "Coastal Carolina Chanticleers",
+    "location": "Coastal Carolina",
+    "name": "Chanticleers",
+    "abbreviation": "CCU",
+    "shortDisplayName": "Coastal"
+  },
+  "ccu": {
+    "id": "324",
+    "displayName": "Coastal Carolina Chanticleers",
+    "location": "Coastal Carolina",
+    "name": "Chanticleers",
+    "abbreviation": "CCU",
+    "shortDisplayName": "Coastal"
+  },
+  "colgate raiders": {
+    "id": "2142",
+    "displayName": "Colgate Raiders",
+    "location": "Colgate",
+    "name": "Raiders",
+    "abbreviation": "COLG",
+    "shortDisplayName": "Colgate"
+  },
+  "colgate": {
+    "id": "2142",
+    "displayName": "Colgate Raiders",
+    "location": "Colgate",
+    "name": "Raiders",
+    "abbreviation": "COLG",
+    "shortDisplayName": "Colgate"
+  },
+  "raiders": {
+    "id": "2142",
+    "displayName": "Colgate Raiders",
+    "location": "Colgate",
+    "name": "Raiders",
+    "abbreviation": "COLG",
+    "shortDisplayName": "Colgate"
+  },
+  "colg": {
+    "id": "2142",
+    "displayName": "Colgate Raiders",
+    "location": "Colgate",
+    "name": "Raiders",
+    "abbreviation": "COLG",
+    "shortDisplayName": "Colgate"
+  },
+  "colorado buffaloes": {
+    "id": "38",
+    "displayName": "Colorado Buffaloes",
+    "location": "Colorado",
+    "name": "Buffaloes",
+    "abbreviation": "COLO",
+    "shortDisplayName": "Colorado"
+  },
+  "colorado": {
+    "id": "38",
+    "displayName": "Colorado Buffaloes",
+    "location": "Colorado",
+    "name": "Buffaloes",
+    "abbreviation": "COLO",
+    "shortDisplayName": "Colorado"
+  },
+  "buffaloes": {
+    "id": "38",
+    "displayName": "Colorado Buffaloes",
+    "location": "Colorado",
+    "name": "Buffaloes",
+    "abbreviation": "COLO",
+    "shortDisplayName": "Colorado"
+  },
+  "colo": {
+    "id": "38",
+    "displayName": "Colorado Buffaloes",
+    "location": "Colorado",
+    "name": "Buffaloes",
+    "abbreviation": "COLO",
+    "shortDisplayName": "Colorado"
+  },
+  "colorado st rams": {
+    "id": "36",
+    "displayName": "Colorado State Rams",
+    "location": "Colorado State",
+    "name": "Rams",
+    "abbreviation": "CSU",
+    "shortDisplayName": "Colorado St"
+  },
+  "colorado st": {
+    "id": "36",
+    "displayName": "Colorado State Rams",
+    "location": "Colorado State",
+    "name": "Rams",
+    "abbreviation": "CSU",
+    "shortDisplayName": "Colorado St"
+  },
+  "rams": {
+    "id": "36",
+    "displayName": "Colorado State Rams",
+    "location": "Colorado State",
+    "name": "Rams",
+    "abbreviation": "CSU",
+    "shortDisplayName": "Colorado St"
+  },
+  "csu": {
+    "id": "36",
+    "displayName": "Colorado State Rams",
+    "location": "Colorado State",
+    "name": "Rams",
+    "abbreviation": "CSU",
+    "shortDisplayName": "Colorado St"
+  },
+  "colorado state rams": {
+    "id": "36",
+    "displayName": "Colorado State Rams",
+    "location": "Colorado State",
+    "name": "Rams",
+    "abbreviation": "CSU",
+    "shortDisplayName": "Colorado St"
+  },
+  "colorado state": {
+    "id": "36",
+    "displayName": "Colorado State Rams",
+    "location": "Colorado State",
+    "name": "Rams",
+    "abbreviation": "CSU",
+    "shortDisplayName": "Colorado St"
+  },
+  "columbia lions": {
+    "id": "171",
+    "displayName": "Columbia Lions",
+    "location": "Columbia",
+    "name": "Lions",
+    "abbreviation": "COLU",
+    "shortDisplayName": "Columbia"
+  },
+  "columbia": {
+    "id": "171",
+    "displayName": "Columbia Lions",
+    "location": "Columbia",
+    "name": "Lions",
+    "abbreviation": "COLU",
+    "shortDisplayName": "Columbia"
+  },
+  "lions": {
+    "id": "171",
+    "displayName": "Columbia Lions",
+    "location": "Columbia",
+    "name": "Lions",
+    "abbreviation": "COLU",
+    "shortDisplayName": "Columbia"
+  },
+  "colu": {
+    "id": "171",
+    "displayName": "Columbia Lions",
+    "location": "Columbia",
+    "name": "Lions",
+    "abbreviation": "COLU",
+    "shortDisplayName": "Columbia"
+  },
+  "coppin st eagles": {
+    "id": "2154",
+    "displayName": "Coppin State Eagles",
+    "location": "Coppin State",
+    "name": "Eagles",
+    "abbreviation": "COPP",
+    "shortDisplayName": "Coppin St"
+  },
+  "coppin st": {
+    "id": "2154",
+    "displayName": "Coppin State Eagles",
+    "location": "Coppin State",
+    "name": "Eagles",
+    "abbreviation": "COPP",
+    "shortDisplayName": "Coppin St"
+  },
+  "copp": {
+    "id": "2154",
+    "displayName": "Coppin State Eagles",
+    "location": "Coppin State",
+    "name": "Eagles",
+    "abbreviation": "COPP",
+    "shortDisplayName": "Coppin St"
+  },
+  "coppin state eagles": {
+    "id": "2154",
+    "displayName": "Coppin State Eagles",
+    "location": "Coppin State",
+    "name": "Eagles",
+    "abbreviation": "COPP",
+    "shortDisplayName": "Coppin St"
+  },
+  "coppin state": {
+    "id": "2154",
+    "displayName": "Coppin State Eagles",
+    "location": "Coppin State",
+    "name": "Eagles",
+    "abbreviation": "COPP",
+    "shortDisplayName": "Coppin St"
+  },
+  "cornell big red": {
+    "id": "172",
+    "displayName": "Cornell Big Red",
+    "location": "Cornell",
+    "name": "Big Red",
+    "abbreviation": "COR",
+    "shortDisplayName": "Cornell"
+  },
+  "cornell": {
+    "id": "172",
+    "displayName": "Cornell Big Red",
+    "location": "Cornell",
+    "name": "Big Red",
+    "abbreviation": "COR",
+    "shortDisplayName": "Cornell"
+  },
+  "big red": {
+    "id": "172",
+    "displayName": "Cornell Big Red",
+    "location": "Cornell",
+    "name": "Big Red",
+    "abbreviation": "COR",
+    "shortDisplayName": "Cornell"
+  },
+  "cor": {
+    "id": "172",
+    "displayName": "Cornell Big Red",
+    "location": "Cornell",
+    "name": "Big Red",
+    "abbreviation": "COR",
+    "shortDisplayName": "Cornell"
+  },
+  "creighton bluejays": {
+    "id": "156",
+    "displayName": "Creighton Bluejays",
+    "location": "Creighton",
+    "name": "Bluejays",
+    "abbreviation": "CREI",
+    "shortDisplayName": "Creighton"
+  },
+  "creighton": {
+    "id": "156",
+    "displayName": "Creighton Bluejays",
+    "location": "Creighton",
+    "name": "Bluejays",
+    "abbreviation": "CREI",
+    "shortDisplayName": "Creighton"
+  },
+  "bluejays": {
+    "id": "156",
+    "displayName": "Creighton Bluejays",
+    "location": "Creighton",
+    "name": "Bluejays",
+    "abbreviation": "CREI",
+    "shortDisplayName": "Creighton"
+  },
+  "crei": {
+    "id": "156",
+    "displayName": "Creighton Bluejays",
+    "location": "Creighton",
+    "name": "Bluejays",
+    "abbreviation": "CREI",
+    "shortDisplayName": "Creighton"
+  },
+  "dartmouth big green": {
+    "id": "159",
+    "displayName": "Dartmouth Big Green",
+    "location": "Dartmouth",
+    "name": "Big Green",
+    "abbreviation": "DART",
+    "shortDisplayName": "Dartmouth"
+  },
+  "dartmouth": {
+    "id": "159",
+    "displayName": "Dartmouth Big Green",
+    "location": "Dartmouth",
+    "name": "Big Green",
+    "abbreviation": "DART",
+    "shortDisplayName": "Dartmouth"
+  },
+  "big green": {
+    "id": "159",
+    "displayName": "Dartmouth Big Green",
+    "location": "Dartmouth",
+    "name": "Big Green",
+    "abbreviation": "DART",
+    "shortDisplayName": "Dartmouth"
+  },
+  "dart": {
+    "id": "159",
+    "displayName": "Dartmouth Big Green",
+    "location": "Dartmouth",
+    "name": "Big Green",
+    "abbreviation": "DART",
+    "shortDisplayName": "Dartmouth"
+  },
+  "davidson wildcats": {
+    "id": "2166",
+    "displayName": "Davidson Wildcats",
+    "location": "Davidson",
+    "name": "Wildcats",
+    "abbreviation": "DAV",
+    "shortDisplayName": "Davidson"
+  },
+  "davidson": {
+    "id": "2166",
+    "displayName": "Davidson Wildcats",
+    "location": "Davidson",
+    "name": "Wildcats",
+    "abbreviation": "DAV",
+    "shortDisplayName": "Davidson"
+  },
+  "dav": {
+    "id": "2166",
+    "displayName": "Davidson Wildcats",
+    "location": "Davidson",
+    "name": "Wildcats",
+    "abbreviation": "DAV",
+    "shortDisplayName": "Davidson"
+  },
+  "dayton flyers": {
+    "id": "2168",
+    "displayName": "Dayton Flyers",
+    "location": "Dayton",
+    "name": "Flyers",
+    "abbreviation": "DAY",
+    "shortDisplayName": "Dayton"
+  },
+  "dayton": {
+    "id": "2168",
+    "displayName": "Dayton Flyers",
+    "location": "Dayton",
+    "name": "Flyers",
+    "abbreviation": "DAY",
+    "shortDisplayName": "Dayton"
+  },
+  "flyers": {
+    "id": "2168",
+    "displayName": "Dayton Flyers",
+    "location": "Dayton",
+    "name": "Flyers",
+    "abbreviation": "DAY",
+    "shortDisplayName": "Dayton"
+  },
+  "day": {
+    "id": "2168",
+    "displayName": "Dayton Flyers",
+    "location": "Dayton",
+    "name": "Flyers",
+    "abbreviation": "DAY",
+    "shortDisplayName": "Dayton"
+  },
+  "depaul blue demons": {
+    "id": "305",
+    "displayName": "DePaul Blue Demons",
+    "location": "DePaul",
+    "name": "Blue Demons",
+    "abbreviation": "DEP",
+    "shortDisplayName": "DePaul"
+  },
+  "depaul": {
+    "id": "305",
+    "displayName": "DePaul Blue Demons",
+    "location": "DePaul",
+    "name": "Blue Demons",
+    "abbreviation": "DEP",
+    "shortDisplayName": "DePaul"
+  },
+  "blue demons": {
+    "id": "305",
+    "displayName": "DePaul Blue Demons",
+    "location": "DePaul",
+    "name": "Blue Demons",
+    "abbreviation": "DEP",
+    "shortDisplayName": "DePaul"
+  },
+  "dep": {
+    "id": "305",
+    "displayName": "DePaul Blue Demons",
+    "location": "DePaul",
+    "name": "Blue Demons",
+    "abbreviation": "DEP",
+    "shortDisplayName": "DePaul"
+  },
+  "delaware blue hens": {
+    "id": "48",
+    "displayName": "Delaware Blue Hens",
+    "location": "Delaware",
+    "name": "Blue Hens",
+    "abbreviation": "DEL",
+    "shortDisplayName": "Delaware"
+  },
+  "delaware": {
+    "id": "48",
+    "displayName": "Delaware Blue Hens",
+    "location": "Delaware",
+    "name": "Blue Hens",
+    "abbreviation": "DEL",
+    "shortDisplayName": "Delaware"
+  },
+  "blue hens": {
+    "id": "48",
+    "displayName": "Delaware Blue Hens",
+    "location": "Delaware",
+    "name": "Blue Hens",
+    "abbreviation": "DEL",
+    "shortDisplayName": "Delaware"
+  },
+  "del": {
+    "id": "48",
+    "displayName": "Delaware Blue Hens",
+    "location": "Delaware",
+    "name": "Blue Hens",
+    "abbreviation": "DEL",
+    "shortDisplayName": "Delaware"
+  },
+  "delaware st hornets": {
+    "id": "2169",
+    "displayName": "Delaware State Hornets",
+    "location": "Delaware State",
+    "name": "Hornets",
+    "abbreviation": "DSU",
+    "shortDisplayName": "Delaware St"
+  },
+  "delaware st": {
+    "id": "2169",
+    "displayName": "Delaware State Hornets",
+    "location": "Delaware State",
+    "name": "Hornets",
+    "abbreviation": "DSU",
+    "shortDisplayName": "Delaware St"
+  },
+  "dsu": {
+    "id": "2169",
+    "displayName": "Delaware State Hornets",
+    "location": "Delaware State",
+    "name": "Hornets",
+    "abbreviation": "DSU",
+    "shortDisplayName": "Delaware St"
+  },
+  "delaware state hornets": {
+    "id": "2169",
+    "displayName": "Delaware State Hornets",
+    "location": "Delaware State",
+    "name": "Hornets",
+    "abbreviation": "DSU",
+    "shortDisplayName": "Delaware St"
+  },
+  "delaware state": {
+    "id": "2169",
+    "displayName": "Delaware State Hornets",
+    "location": "Delaware State",
+    "name": "Hornets",
+    "abbreviation": "DSU",
+    "shortDisplayName": "Delaware St"
+  },
+  "duke blue devils": {
+    "id": "150",
+    "displayName": "Duke Blue Devils",
+    "location": "Duke",
+    "name": "Blue Devils",
+    "abbreviation": "DUKE",
+    "shortDisplayName": "Duke"
+  },
+  "duke": {
+    "id": "150",
+    "displayName": "Duke Blue Devils",
+    "location": "Duke",
+    "name": "Blue Devils",
+    "abbreviation": "DUKE",
+    "shortDisplayName": "Duke"
+  },
+  "east carolina pirates": {
+    "id": "151",
+    "displayName": "East Carolina Pirates",
+    "location": "East Carolina",
+    "name": "Pirates",
+    "abbreviation": "ECU",
+    "shortDisplayName": "East Carolina"
+  },
+  "east carolina": {
+    "id": "151",
+    "displayName": "East Carolina Pirates",
+    "location": "East Carolina",
+    "name": "Pirates",
+    "abbreviation": "ECU",
+    "shortDisplayName": "East Carolina"
+  },
+  "pirates": {
+    "id": "151",
+    "displayName": "East Carolina Pirates",
+    "location": "East Carolina",
+    "name": "Pirates",
+    "abbreviation": "ECU",
+    "shortDisplayName": "East Carolina"
+  },
+  "ecu": {
+    "id": "151",
+    "displayName": "East Carolina Pirates",
+    "location": "East Carolina",
+    "name": "Pirates",
+    "abbreviation": "ECU",
+    "shortDisplayName": "East Carolina"
+  },
+  "eastern washington eagles": {
+    "id": "331",
+    "displayName": "Eastern Washington Eagles",
+    "location": "Eastern Washington",
+    "name": "Eagles",
+    "abbreviation": "EWU",
+    "shortDisplayName": "E Washington"
+  },
+  "eastern washington": {
+    "id": "331",
+    "displayName": "Eastern Washington Eagles",
+    "location": "Eastern Washington",
+    "name": "Eagles",
+    "abbreviation": "EWU",
+    "shortDisplayName": "E Washington"
+  },
+  "e washington": {
+    "id": "331",
+    "displayName": "Eastern Washington Eagles",
+    "location": "Eastern Washington",
+    "name": "Eagles",
+    "abbreviation": "EWU",
+    "shortDisplayName": "E Washington"
+  },
+  "ewu": {
+    "id": "331",
+    "displayName": "Eastern Washington Eagles",
+    "location": "Eastern Washington",
+    "name": "Eagles",
+    "abbreviation": "EWU",
+    "shortDisplayName": "E Washington"
+  },
+  "evansville purple aces": {
+    "id": "339",
+    "displayName": "Evansville Purple Aces",
+    "location": "Evansville",
+    "name": "Purple Aces",
+    "abbreviation": "EVAN",
+    "shortDisplayName": "Evansville"
+  },
+  "evansville": {
+    "id": "339",
+    "displayName": "Evansville Purple Aces",
+    "location": "Evansville",
+    "name": "Purple Aces",
+    "abbreviation": "EVAN",
+    "shortDisplayName": "Evansville"
+  },
+  "purple aces": {
+    "id": "339",
+    "displayName": "Evansville Purple Aces",
+    "location": "Evansville",
+    "name": "Purple Aces",
+    "abbreviation": "EVAN",
+    "shortDisplayName": "Evansville"
+  },
+  "evan": {
+    "id": "339",
+    "displayName": "Evansville Purple Aces",
+    "location": "Evansville",
+    "name": "Purple Aces",
+    "abbreviation": "EVAN",
+    "shortDisplayName": "Evansville"
+  },
+  "fairleigh dickinson knights": {
+    "id": "161",
+    "displayName": "Fairleigh Dickinson Knights",
+    "location": "Fairleigh Dickinson",
+    "name": "Knights",
+    "abbreviation": "FDU",
+    "shortDisplayName": "FDU"
+  },
+  "fairleigh dickinson": {
+    "id": "161",
+    "displayName": "Fairleigh Dickinson Knights",
+    "location": "Fairleigh Dickinson",
+    "name": "Knights",
+    "abbreviation": "FDU",
+    "shortDisplayName": "FDU"
+  },
+  "fdu": {
+    "id": "161",
+    "displayName": "Fairleigh Dickinson Knights",
+    "location": "Fairleigh Dickinson",
+    "name": "Knights",
+    "abbreviation": "FDU",
+    "shortDisplayName": "FDU"
+  },
+  "florida aandm rattlers": {
+    "id": "50",
+    "displayName": "Florida A&M Rattlers",
+    "location": "Florida A&M",
+    "name": "Rattlers",
+    "abbreviation": "FAMU",
+    "shortDisplayName": "Florida A&M"
+  },
+  "florida aandm": {
+    "id": "50",
+    "displayName": "Florida A&M Rattlers",
+    "location": "Florida A&M",
+    "name": "Rattlers",
+    "abbreviation": "FAMU",
+    "shortDisplayName": "Florida A&M"
+  },
+  "rattlers": {
+    "id": "50",
+    "displayName": "Florida A&M Rattlers",
+    "location": "Florida A&M",
+    "name": "Rattlers",
+    "abbreviation": "FAMU",
+    "shortDisplayName": "Florida A&M"
+  },
+  "famu": {
+    "id": "50",
+    "displayName": "Florida A&M Rattlers",
+    "location": "Florida A&M",
+    "name": "Rattlers",
+    "abbreviation": "FAMU",
+    "shortDisplayName": "Florida A&M"
+  },
+  "florida a&m rattlers": {
+    "id": "50",
+    "displayName": "Florida A&M Rattlers",
+    "location": "Florida A&M",
+    "name": "Rattlers",
+    "abbreviation": "FAMU",
+    "shortDisplayName": "Florida A&M"
+  },
+  "florida a&m": {
+    "id": "50",
+    "displayName": "Florida A&M Rattlers",
+    "location": "Florida A&M",
+    "name": "Rattlers",
+    "abbreviation": "FAMU",
+    "shortDisplayName": "Florida A&M"
+  },
+  "florida gators": {
+    "id": "57",
+    "displayName": "Florida Gators",
+    "location": "Florida",
+    "name": "Gators",
+    "abbreviation": "FLA",
+    "shortDisplayName": "Florida"
+  },
+  "florida": {
+    "id": "57",
+    "displayName": "Florida Gators",
+    "location": "Florida",
+    "name": "Gators",
+    "abbreviation": "FLA",
+    "shortDisplayName": "Florida"
+  },
+  "gators": {
+    "id": "57",
+    "displayName": "Florida Gators",
+    "location": "Florida",
+    "name": "Gators",
+    "abbreviation": "FLA",
+    "shortDisplayName": "Florida"
+  },
+  "fla": {
+    "id": "57",
+    "displayName": "Florida Gators",
+    "location": "Florida",
+    "name": "Gators",
+    "abbreviation": "FLA",
+    "shortDisplayName": "Florida"
+  },
+  "florida gulf coast eagles": {
+    "id": "526",
+    "displayName": "Florida Gulf Coast Eagles",
+    "location": "Florida Gulf Coast",
+    "name": "Eagles",
+    "abbreviation": "FGCU",
+    "shortDisplayName": "FGCU"
+  },
+  "florida gulf coast": {
+    "id": "526",
+    "displayName": "Florida Gulf Coast Eagles",
+    "location": "Florida Gulf Coast",
+    "name": "Eagles",
+    "abbreviation": "FGCU",
+    "shortDisplayName": "FGCU"
+  },
+  "fgcu": {
+    "id": "526",
+    "displayName": "Florida Gulf Coast Eagles",
+    "location": "Florida Gulf Coast",
+    "name": "Eagles",
+    "abbreviation": "FGCU",
+    "shortDisplayName": "FGCU"
+  },
+  "florida st seminoles": {
+    "id": "52",
+    "displayName": "Florida State Seminoles",
+    "location": "Florida State",
+    "name": "Seminoles",
+    "abbreviation": "FSU",
+    "shortDisplayName": "Florida St"
+  },
+  "florida st": {
+    "id": "52",
+    "displayName": "Florida State Seminoles",
+    "location": "Florida State",
+    "name": "Seminoles",
+    "abbreviation": "FSU",
+    "shortDisplayName": "Florida St"
+  },
+  "seminoles": {
+    "id": "52",
+    "displayName": "Florida State Seminoles",
+    "location": "Florida State",
+    "name": "Seminoles",
+    "abbreviation": "FSU",
+    "shortDisplayName": "Florida St"
+  },
+  "fsu": {
+    "id": "52",
+    "displayName": "Florida State Seminoles",
+    "location": "Florida State",
+    "name": "Seminoles",
+    "abbreviation": "FSU",
+    "shortDisplayName": "Florida St"
+  },
+  "florida state seminoles": {
+    "id": "52",
+    "displayName": "Florida State Seminoles",
+    "location": "Florida State",
+    "name": "Seminoles",
+    "abbreviation": "FSU",
+    "shortDisplayName": "Florida St"
+  },
+  "florida state": {
+    "id": "52",
+    "displayName": "Florida State Seminoles",
+    "location": "Florida State",
+    "name": "Seminoles",
+    "abbreviation": "FSU",
+    "shortDisplayName": "Florida St"
+  },
+  "fresno st bulldogs": {
+    "id": "278",
+    "displayName": "Fresno State Bulldogs",
+    "location": "Fresno State",
+    "name": "Bulldogs",
+    "abbreviation": "FRES",
+    "shortDisplayName": "Fresno St"
+  },
+  "fresno st": {
+    "id": "278",
+    "displayName": "Fresno State Bulldogs",
+    "location": "Fresno State",
+    "name": "Bulldogs",
+    "abbreviation": "FRES",
+    "shortDisplayName": "Fresno St"
+  },
+  "fres": {
+    "id": "278",
+    "displayName": "Fresno State Bulldogs",
+    "location": "Fresno State",
+    "name": "Bulldogs",
+    "abbreviation": "FRES",
+    "shortDisplayName": "Fresno St"
+  },
+  "fresno state bulldogs": {
+    "id": "278",
+    "displayName": "Fresno State Bulldogs",
+    "location": "Fresno State",
+    "name": "Bulldogs",
+    "abbreviation": "FRES",
+    "shortDisplayName": "Fresno St"
+  },
+  "fresno state": {
+    "id": "278",
+    "displayName": "Fresno State Bulldogs",
+    "location": "Fresno State",
+    "name": "Bulldogs",
+    "abbreviation": "FRES",
+    "shortDisplayName": "Fresno St"
+  },
+  "furman paladins": {
+    "id": "231",
+    "displayName": "Furman Paladins",
+    "location": "Furman",
+    "name": "Paladins",
+    "abbreviation": "FUR",
+    "shortDisplayName": "Furman"
+  },
+  "furman": {
+    "id": "231",
+    "displayName": "Furman Paladins",
+    "location": "Furman",
+    "name": "Paladins",
+    "abbreviation": "FUR",
+    "shortDisplayName": "Furman"
+  },
+  "paladins": {
+    "id": "231",
+    "displayName": "Furman Paladins",
+    "location": "Furman",
+    "name": "Paladins",
+    "abbreviation": "FUR",
+    "shortDisplayName": "Furman"
+  },
+  "fur": {
+    "id": "231",
+    "displayName": "Furman Paladins",
+    "location": "Furman",
+    "name": "Paladins",
+    "abbreviation": "FUR",
+    "shortDisplayName": "Furman"
+  },
+  "george washington revolutionaries": {
+    "id": "45",
+    "displayName": "George Washington Revolutionaries",
+    "location": "George Washington",
+    "name": "Revolutionaries",
+    "abbreviation": "GW",
+    "shortDisplayName": "G Washington"
+  },
+  "george washington": {
+    "id": "45",
+    "displayName": "George Washington Revolutionaries",
+    "location": "George Washington",
+    "name": "Revolutionaries",
+    "abbreviation": "GW",
+    "shortDisplayName": "G Washington"
+  },
+  "revolutionaries": {
+    "id": "45",
+    "displayName": "George Washington Revolutionaries",
+    "location": "George Washington",
+    "name": "Revolutionaries",
+    "abbreviation": "GW",
+    "shortDisplayName": "G Washington"
+  },
+  "g washington": {
+    "id": "45",
+    "displayName": "George Washington Revolutionaries",
+    "location": "George Washington",
+    "name": "Revolutionaries",
+    "abbreviation": "GW",
+    "shortDisplayName": "G Washington"
+  },
+  "gw": {
+    "id": "45",
+    "displayName": "George Washington Revolutionaries",
+    "location": "George Washington",
+    "name": "Revolutionaries",
+    "abbreviation": "GW",
+    "shortDisplayName": "G Washington"
+  },
+  "georgetown hoyas": {
+    "id": "46",
+    "displayName": "Georgetown Hoyas",
+    "location": "Georgetown",
+    "name": "Hoyas",
+    "abbreviation": "GTWN",
+    "shortDisplayName": "Georgetown"
+  },
+  "georgetown": {
+    "id": "46",
+    "displayName": "Georgetown Hoyas",
+    "location": "Georgetown",
+    "name": "Hoyas",
+    "abbreviation": "GTWN",
+    "shortDisplayName": "Georgetown"
+  },
+  "hoyas": {
+    "id": "46",
+    "displayName": "Georgetown Hoyas",
+    "location": "Georgetown",
+    "name": "Hoyas",
+    "abbreviation": "GTWN",
+    "shortDisplayName": "Georgetown"
+  },
+  "gtwn": {
+    "id": "46",
+    "displayName": "Georgetown Hoyas",
+    "location": "Georgetown",
+    "name": "Hoyas",
+    "abbreviation": "GTWN",
+    "shortDisplayName": "Georgetown"
+  },
+  "georgia bulldogs": {
+    "id": "61",
+    "displayName": "Georgia Bulldogs",
+    "location": "Georgia",
+    "name": "Bulldogs",
+    "abbreviation": "UGA",
+    "shortDisplayName": "Georgia"
+  },
+  "georgia": {
+    "id": "61",
+    "displayName": "Georgia Bulldogs",
+    "location": "Georgia",
+    "name": "Bulldogs",
+    "abbreviation": "UGA",
+    "shortDisplayName": "Georgia"
+  },
+  "uga": {
+    "id": "61",
+    "displayName": "Georgia Bulldogs",
+    "location": "Georgia",
+    "name": "Bulldogs",
+    "abbreviation": "UGA",
+    "shortDisplayName": "Georgia"
+  },
+  "georgia southern eagles": {
+    "id": "290",
+    "displayName": "Georgia Southern Eagles",
+    "location": "Georgia Southern",
+    "name": "Eagles",
+    "abbreviation": "GASO",
+    "shortDisplayName": "GA Southern"
+  },
+  "georgia southern": {
+    "id": "290",
+    "displayName": "Georgia Southern Eagles",
+    "location": "Georgia Southern",
+    "name": "Eagles",
+    "abbreviation": "GASO",
+    "shortDisplayName": "GA Southern"
+  },
+  "ga southern": {
+    "id": "290",
+    "displayName": "Georgia Southern Eagles",
+    "location": "Georgia Southern",
+    "name": "Eagles",
+    "abbreviation": "GASO",
+    "shortDisplayName": "GA Southern"
+  },
+  "gaso": {
+    "id": "290",
+    "displayName": "Georgia Southern Eagles",
+    "location": "Georgia Southern",
+    "name": "Eagles",
+    "abbreviation": "GASO",
+    "shortDisplayName": "GA Southern"
+  },
+  "georgia tech yellow jackets": {
+    "id": "59",
+    "displayName": "Georgia Tech Yellow Jackets",
+    "location": "Georgia Tech",
+    "name": "Yellow Jackets",
+    "abbreviation": "GT",
+    "shortDisplayName": "Georgia Tech"
+  },
+  "georgia tech": {
+    "id": "59",
+    "displayName": "Georgia Tech Yellow Jackets",
+    "location": "Georgia Tech",
+    "name": "Yellow Jackets",
+    "abbreviation": "GT",
+    "shortDisplayName": "Georgia Tech"
+  },
+  "yellow jackets": {
+    "id": "59",
+    "displayName": "Georgia Tech Yellow Jackets",
+    "location": "Georgia Tech",
+    "name": "Yellow Jackets",
+    "abbreviation": "GT",
+    "shortDisplayName": "Georgia Tech"
+  },
+  "gt": {
+    "id": "59",
+    "displayName": "Georgia Tech Yellow Jackets",
+    "location": "Georgia Tech",
+    "name": "Yellow Jackets",
+    "abbreviation": "GT",
+    "shortDisplayName": "Georgia Tech"
+  },
+  "harvard crimson": {
+    "id": "108",
+    "displayName": "Harvard Crimson",
+    "location": "Harvard",
+    "name": "Crimson",
+    "abbreviation": "HARV",
+    "shortDisplayName": "Harvard"
+  },
+  "harvard": {
+    "id": "108",
+    "displayName": "Harvard Crimson",
+    "location": "Harvard",
+    "name": "Crimson",
+    "abbreviation": "HARV",
+    "shortDisplayName": "Harvard"
+  },
+  "crimson": {
+    "id": "108",
+    "displayName": "Harvard Crimson",
+    "location": "Harvard",
+    "name": "Crimson",
+    "abbreviation": "HARV",
+    "shortDisplayName": "Harvard"
+  },
+  "harv": {
+    "id": "108",
+    "displayName": "Harvard Crimson",
+    "location": "Harvard",
+    "name": "Crimson",
+    "abbreviation": "HARV",
+    "shortDisplayName": "Harvard"
+  },
+  "hawai'i rainbow warriors": {
+    "id": "62",
+    "displayName": "Hawai'i Rainbow Warriors",
+    "location": "Hawai'i",
+    "name": "Rainbow Warriors",
+    "abbreviation": "HAW",
+    "shortDisplayName": "Hawai\u2019i"
+  },
+  "hawai'i": {
+    "id": "62",
+    "displayName": "Hawai'i Rainbow Warriors",
+    "location": "Hawai'i",
+    "name": "Rainbow Warriors",
+    "abbreviation": "HAW",
+    "shortDisplayName": "Hawai\u2019i"
+  },
+  "rainbow warriors": {
+    "id": "62",
+    "displayName": "Hawai'i Rainbow Warriors",
+    "location": "Hawai'i",
+    "name": "Rainbow Warriors",
+    "abbreviation": "HAW",
+    "shortDisplayName": "Hawai\u2019i"
+  },
+  "hawai\u2019i": {
+    "id": "62",
+    "displayName": "Hawai'i Rainbow Warriors",
+    "location": "Hawai'i",
+    "name": "Rainbow Warriors",
+    "abbreviation": "HAW",
+    "shortDisplayName": "Hawai\u2019i"
+  },
+  "haw": {
+    "id": "62",
+    "displayName": "Hawai'i Rainbow Warriors",
+    "location": "Hawai'i",
+    "name": "Rainbow Warriors",
+    "abbreviation": "HAW",
+    "shortDisplayName": "Hawai\u2019i"
+  },
+  "holy cross crusaders": {
+    "id": "107",
+    "displayName": "Holy Cross Crusaders",
+    "location": "Holy Cross",
+    "name": "Crusaders",
+    "abbreviation": "HC",
+    "shortDisplayName": "Holy Cross"
+  },
+  "holy cross": {
+    "id": "107",
+    "displayName": "Holy Cross Crusaders",
+    "location": "Holy Cross",
+    "name": "Crusaders",
+    "abbreviation": "HC",
+    "shortDisplayName": "Holy Cross"
+  },
+  "crusaders": {
+    "id": "107",
+    "displayName": "Holy Cross Crusaders",
+    "location": "Holy Cross",
+    "name": "Crusaders",
+    "abbreviation": "HC",
+    "shortDisplayName": "Holy Cross"
+  },
+  "hc": {
+    "id": "107",
+    "displayName": "Holy Cross Crusaders",
+    "location": "Holy Cross",
+    "name": "Crusaders",
+    "abbreviation": "HC",
+    "shortDisplayName": "Holy Cross"
+  },
+  "houston cougars": {
+    "id": "248",
+    "displayName": "Houston Cougars",
+    "location": "Houston",
+    "name": "Cougars",
+    "abbreviation": "HOU",
+    "shortDisplayName": "Houston"
+  },
+  "houston": {
+    "id": "248",
+    "displayName": "Houston Cougars",
+    "location": "Houston",
+    "name": "Cougars",
+    "abbreviation": "HOU",
+    "shortDisplayName": "Houston"
+  },
+  "hou": {
+    "id": "248",
+    "displayName": "Houston Cougars",
+    "location": "Houston",
+    "name": "Cougars",
+    "abbreviation": "HOU",
+    "shortDisplayName": "Houston"
+  },
+  "howard bison": {
+    "id": "47",
+    "displayName": "Howard Bison",
+    "location": "Howard",
+    "name": "Bison",
+    "abbreviation": "HOW",
+    "shortDisplayName": "Howard"
+  },
+  "howard": {
+    "id": "47",
+    "displayName": "Howard Bison",
+    "location": "Howard",
+    "name": "Bison",
+    "abbreviation": "HOW",
+    "shortDisplayName": "Howard"
+  },
+  "how": {
+    "id": "47",
+    "displayName": "Howard Bison",
+    "location": "Howard",
+    "name": "Bison",
+    "abbreviation": "HOW",
+    "shortDisplayName": "Howard"
+  },
+  "iu indianapolis jaguars": {
+    "id": "85",
+    "displayName": "IU Indianapolis Jaguars",
+    "location": "IU Indianapolis",
+    "name": "Jaguars",
+    "abbreviation": "IUIN",
+    "shortDisplayName": "IU Indy"
+  },
+  "iu indianapolis": {
+    "id": "85",
+    "displayName": "IU Indianapolis Jaguars",
+    "location": "IU Indianapolis",
+    "name": "Jaguars",
+    "abbreviation": "IUIN",
+    "shortDisplayName": "IU Indy"
+  },
+  "jaguars": {
+    "id": "85",
+    "displayName": "IU Indianapolis Jaguars",
+    "location": "IU Indianapolis",
+    "name": "Jaguars",
+    "abbreviation": "IUIN",
+    "shortDisplayName": "IU Indy"
+  },
+  "iu indy": {
+    "id": "85",
+    "displayName": "IU Indianapolis Jaguars",
+    "location": "IU Indianapolis",
+    "name": "Jaguars",
+    "abbreviation": "IUIN",
+    "shortDisplayName": "IU Indy"
+  },
+  "iuin": {
+    "id": "85",
+    "displayName": "IU Indianapolis Jaguars",
+    "location": "IU Indianapolis",
+    "name": "Jaguars",
+    "abbreviation": "IUIN",
+    "shortDisplayName": "IU Indy"
+  },
+  "idaho st bengals": {
+    "id": "304",
+    "displayName": "Idaho State Bengals",
+    "location": "Idaho State",
+    "name": "Bengals",
+    "abbreviation": "IDST",
+    "shortDisplayName": "Idaho St"
+  },
+  "idaho st": {
+    "id": "304",
+    "displayName": "Idaho State Bengals",
+    "location": "Idaho State",
+    "name": "Bengals",
+    "abbreviation": "IDST",
+    "shortDisplayName": "Idaho St"
+  },
+  "bengals": {
+    "id": "304",
+    "displayName": "Idaho State Bengals",
+    "location": "Idaho State",
+    "name": "Bengals",
+    "abbreviation": "IDST",
+    "shortDisplayName": "Idaho St"
+  },
+  "idst": {
+    "id": "304",
+    "displayName": "Idaho State Bengals",
+    "location": "Idaho State",
+    "name": "Bengals",
+    "abbreviation": "IDST",
+    "shortDisplayName": "Idaho St"
+  },
+  "idaho state bengals": {
+    "id": "304",
+    "displayName": "Idaho State Bengals",
+    "location": "Idaho State",
+    "name": "Bengals",
+    "abbreviation": "IDST",
+    "shortDisplayName": "Idaho St"
+  },
+  "idaho state": {
+    "id": "304",
+    "displayName": "Idaho State Bengals",
+    "location": "Idaho State",
+    "name": "Bengals",
+    "abbreviation": "IDST",
+    "shortDisplayName": "Idaho St"
+  },
+  "idaho vandals": {
+    "id": "70",
+    "displayName": "Idaho Vandals",
+    "location": "Idaho",
+    "name": "Vandals",
+    "abbreviation": "IDHO",
+    "shortDisplayName": "Idaho"
+  },
+  "idaho": {
+    "id": "70",
+    "displayName": "Idaho Vandals",
+    "location": "Idaho",
+    "name": "Vandals",
+    "abbreviation": "IDHO",
+    "shortDisplayName": "Idaho"
+  },
+  "vandals": {
+    "id": "70",
+    "displayName": "Idaho Vandals",
+    "location": "Idaho",
+    "name": "Vandals",
+    "abbreviation": "IDHO",
+    "shortDisplayName": "Idaho"
+  },
+  "idho": {
+    "id": "70",
+    "displayName": "Idaho Vandals",
+    "location": "Idaho",
+    "name": "Vandals",
+    "abbreviation": "IDHO",
+    "shortDisplayName": "Idaho"
+  },
+  "illinois fighting illini": {
+    "id": "356",
+    "displayName": "Illinois Fighting Illini",
+    "location": "Illinois",
+    "name": "Fighting Illini",
+    "abbreviation": "ILL",
+    "shortDisplayName": "Illinois"
+  },
+  "illinois": {
+    "id": "356",
+    "displayName": "Illinois Fighting Illini",
+    "location": "Illinois",
+    "name": "Fighting Illini",
+    "abbreviation": "ILL",
+    "shortDisplayName": "Illinois"
+  },
+  "fighting illini": {
+    "id": "356",
+    "displayName": "Illinois Fighting Illini",
+    "location": "Illinois",
+    "name": "Fighting Illini",
+    "abbreviation": "ILL",
+    "shortDisplayName": "Illinois"
+  },
+  "ill": {
+    "id": "356",
+    "displayName": "Illinois Fighting Illini",
+    "location": "Illinois",
+    "name": "Fighting Illini",
+    "abbreviation": "ILL",
+    "shortDisplayName": "Illinois"
+  },
+  "indiana hoosiers": {
+    "id": "84",
+    "displayName": "Indiana Hoosiers",
+    "location": "Indiana",
+    "name": "Hoosiers",
+    "abbreviation": "IU",
+    "shortDisplayName": "Indiana"
+  },
+  "indiana": {
+    "id": "84",
+    "displayName": "Indiana Hoosiers",
+    "location": "Indiana",
+    "name": "Hoosiers",
+    "abbreviation": "IU",
+    "shortDisplayName": "Indiana"
+  },
+  "hoosiers": {
+    "id": "84",
+    "displayName": "Indiana Hoosiers",
+    "location": "Indiana",
+    "name": "Hoosiers",
+    "abbreviation": "IU",
+    "shortDisplayName": "Indiana"
+  },
+  "iu": {
+    "id": "84",
+    "displayName": "Indiana Hoosiers",
+    "location": "Indiana",
+    "name": "Hoosiers",
+    "abbreviation": "IU",
+    "shortDisplayName": "Indiana"
+  },
+  "indiana st sycamores": {
+    "id": "282",
+    "displayName": "Indiana State Sycamores",
+    "location": "Indiana State",
+    "name": "Sycamores",
+    "abbreviation": "INST",
+    "shortDisplayName": "Indiana St"
+  },
+  "indiana st": {
+    "id": "282",
+    "displayName": "Indiana State Sycamores",
+    "location": "Indiana State",
+    "name": "Sycamores",
+    "abbreviation": "INST",
+    "shortDisplayName": "Indiana St"
+  },
+  "sycamores": {
+    "id": "282",
+    "displayName": "Indiana State Sycamores",
+    "location": "Indiana State",
+    "name": "Sycamores",
+    "abbreviation": "INST",
+    "shortDisplayName": "Indiana St"
+  },
+  "inst": {
+    "id": "282",
+    "displayName": "Indiana State Sycamores",
+    "location": "Indiana State",
+    "name": "Sycamores",
+    "abbreviation": "INST",
+    "shortDisplayName": "Indiana St"
+  },
+  "indiana state sycamores": {
+    "id": "282",
+    "displayName": "Indiana State Sycamores",
+    "location": "Indiana State",
+    "name": "Sycamores",
+    "abbreviation": "INST",
+    "shortDisplayName": "Indiana St"
+  },
+  "indiana state": {
+    "id": "282",
+    "displayName": "Indiana State Sycamores",
+    "location": "Indiana State",
+    "name": "Sycamores",
+    "abbreviation": "INST",
+    "shortDisplayName": "Indiana St"
+  },
+  "iona gaels": {
+    "id": "314",
+    "displayName": "Iona Gaels",
+    "location": "Iona",
+    "name": "Gaels",
+    "abbreviation": "IONA",
+    "shortDisplayName": "Iona"
+  },
+  "iona": {
+    "id": "314",
+    "displayName": "Iona Gaels",
+    "location": "Iona",
+    "name": "Gaels",
+    "abbreviation": "IONA",
+    "shortDisplayName": "Iona"
+  },
+  "gaels": {
+    "id": "314",
+    "displayName": "Iona Gaels",
+    "location": "Iona",
+    "name": "Gaels",
+    "abbreviation": "IONA",
+    "shortDisplayName": "Iona"
+  },
+  "iowa st cyclones": {
+    "id": "66",
+    "displayName": "Iowa State Cyclones",
+    "location": "Iowa State",
+    "name": "Cyclones",
+    "abbreviation": "ISU",
+    "shortDisplayName": "Iowa State"
+  },
+  "iowa st": {
+    "id": "66",
+    "displayName": "Iowa State Cyclones",
+    "location": "Iowa State",
+    "name": "Cyclones",
+    "abbreviation": "ISU",
+    "shortDisplayName": "Iowa State"
+  },
+  "cyclones": {
+    "id": "66",
+    "displayName": "Iowa State Cyclones",
+    "location": "Iowa State",
+    "name": "Cyclones",
+    "abbreviation": "ISU",
+    "shortDisplayName": "Iowa State"
+  },
+  "isu": {
+    "id": "66",
+    "displayName": "Iowa State Cyclones",
+    "location": "Iowa State",
+    "name": "Cyclones",
+    "abbreviation": "ISU",
+    "shortDisplayName": "Iowa State"
+  },
+  "iowa state cyclones": {
+    "id": "66",
+    "displayName": "Iowa State Cyclones",
+    "location": "Iowa State",
+    "name": "Cyclones",
+    "abbreviation": "ISU",
+    "shortDisplayName": "Iowa State"
+  },
+  "iowa state": {
+    "id": "66",
+    "displayName": "Iowa State Cyclones",
+    "location": "Iowa State",
+    "name": "Cyclones",
+    "abbreviation": "ISU",
+    "shortDisplayName": "Iowa State"
+  },
+  "jacksonville dolphins": {
+    "id": "294",
+    "displayName": "Jacksonville Dolphins",
+    "location": "Jacksonville",
+    "name": "Dolphins",
+    "abbreviation": "JAX",
+    "shortDisplayName": "Jacksonville"
+  },
+  "jacksonville": {
+    "id": "294",
+    "displayName": "Jacksonville Dolphins",
+    "location": "Jacksonville",
+    "name": "Dolphins",
+    "abbreviation": "JAX",
+    "shortDisplayName": "Jacksonville"
+  },
+  "dolphins": {
+    "id": "294",
+    "displayName": "Jacksonville Dolphins",
+    "location": "Jacksonville",
+    "name": "Dolphins",
+    "abbreviation": "JAX",
+    "shortDisplayName": "Jacksonville"
+  },
+  "jax": {
+    "id": "294",
+    "displayName": "Jacksonville Dolphins",
+    "location": "Jacksonville",
+    "name": "Dolphins",
+    "abbreviation": "JAX",
+    "shortDisplayName": "Jacksonville"
+  },
+  "jacksonville st gamecocks": {
+    "id": "55",
+    "displayName": "Jacksonville State Gamecocks",
+    "location": "Jacksonville State",
+    "name": "Gamecocks",
+    "abbreviation": "JXST",
+    "shortDisplayName": "Jax State"
+  },
+  "jacksonville st": {
+    "id": "55",
+    "displayName": "Jacksonville State Gamecocks",
+    "location": "Jacksonville State",
+    "name": "Gamecocks",
+    "abbreviation": "JXST",
+    "shortDisplayName": "Jax State"
+  },
+  "gamecocks": {
+    "id": "55",
+    "displayName": "Jacksonville State Gamecocks",
+    "location": "Jacksonville State",
+    "name": "Gamecocks",
+    "abbreviation": "JXST",
+    "shortDisplayName": "Jax State"
+  },
+  "jax st": {
+    "id": "55",
+    "displayName": "Jacksonville State Gamecocks",
+    "location": "Jacksonville State",
+    "name": "Gamecocks",
+    "abbreviation": "JXST",
+    "shortDisplayName": "Jax State"
+  },
+  "jxst": {
+    "id": "55",
+    "displayName": "Jacksonville State Gamecocks",
+    "location": "Jacksonville State",
+    "name": "Gamecocks",
+    "abbreviation": "JXST",
+    "shortDisplayName": "Jax State"
+  },
+  "jacksonville state gamecocks": {
+    "id": "55",
+    "displayName": "Jacksonville State Gamecocks",
+    "location": "Jacksonville State",
+    "name": "Gamecocks",
+    "abbreviation": "JXST",
+    "shortDisplayName": "Jax State"
+  },
+  "jacksonville state": {
+    "id": "55",
+    "displayName": "Jacksonville State Gamecocks",
+    "location": "Jacksonville State",
+    "name": "Gamecocks",
+    "abbreviation": "JXST",
+    "shortDisplayName": "Jax State"
+  },
+  "james madison dukes": {
+    "id": "256",
+    "displayName": "James Madison Dukes",
+    "location": "James Madison",
+    "name": "Dukes",
+    "abbreviation": "JMU",
+    "shortDisplayName": "James Madison"
+  },
+  "james madison": {
+    "id": "256",
+    "displayName": "James Madison Dukes",
+    "location": "James Madison",
+    "name": "Dukes",
+    "abbreviation": "JMU",
+    "shortDisplayName": "James Madison"
+  },
+  "dukes": {
+    "id": "256",
+    "displayName": "James Madison Dukes",
+    "location": "James Madison",
+    "name": "Dukes",
+    "abbreviation": "JMU",
+    "shortDisplayName": "James Madison"
+  },
+  "jmu": {
+    "id": "256",
+    "displayName": "James Madison Dukes",
+    "location": "James Madison",
+    "name": "Dukes",
+    "abbreviation": "JMU",
+    "shortDisplayName": "James Madison"
+  },
+  "kansas city roos": {
+    "id": "140",
+    "displayName": "Kansas City Roos",
+    "location": "Kansas City",
+    "name": "Roos",
+    "abbreviation": "KC",
+    "shortDisplayName": "Kansas City"
+  },
+  "kansas city": {
+    "id": "140",
+    "displayName": "Kansas City Roos",
+    "location": "Kansas City",
+    "name": "Roos",
+    "abbreviation": "KC",
+    "shortDisplayName": "Kansas City"
+  },
+  "roos": {
+    "id": "140",
+    "displayName": "Kansas City Roos",
+    "location": "Kansas City",
+    "name": "Roos",
+    "abbreviation": "KC",
+    "shortDisplayName": "Kansas City"
+  },
+  "kc": {
+    "id": "140",
+    "displayName": "Kansas City Roos",
+    "location": "Kansas City",
+    "name": "Roos",
+    "abbreviation": "KC",
+    "shortDisplayName": "Kansas City"
+  },
+  "kennesaw st owls": {
+    "id": "338",
+    "displayName": "Kennesaw State Owls",
+    "location": "Kennesaw State",
+    "name": "Owls",
+    "abbreviation": "KENN",
+    "shortDisplayName": "Kennesaw St"
+  },
+  "kennesaw st": {
+    "id": "338",
+    "displayName": "Kennesaw State Owls",
+    "location": "Kennesaw State",
+    "name": "Owls",
+    "abbreviation": "KENN",
+    "shortDisplayName": "Kennesaw St"
+  },
+  "owls": {
+    "id": "338",
+    "displayName": "Kennesaw State Owls",
+    "location": "Kennesaw State",
+    "name": "Owls",
+    "abbreviation": "KENN",
+    "shortDisplayName": "Kennesaw St"
+  },
+  "kenn": {
+    "id": "338",
+    "displayName": "Kennesaw State Owls",
+    "location": "Kennesaw State",
+    "name": "Owls",
+    "abbreviation": "KENN",
+    "shortDisplayName": "Kennesaw St"
+  },
+  "kennesaw state owls": {
+    "id": "338",
+    "displayName": "Kennesaw State Owls",
+    "location": "Kennesaw State",
+    "name": "Owls",
+    "abbreviation": "KENN",
+    "shortDisplayName": "Kennesaw St"
+  },
+  "kennesaw state": {
+    "id": "338",
+    "displayName": "Kennesaw State Owls",
+    "location": "Kennesaw State",
+    "name": "Owls",
+    "abbreviation": "KENN",
+    "shortDisplayName": "Kennesaw St"
+  },
+  "kentucky wildcats": {
+    "id": "96",
+    "displayName": "Kentucky Wildcats",
+    "location": "Kentucky",
+    "name": "Wildcats",
+    "abbreviation": "UK",
+    "shortDisplayName": "Kentucky"
+  },
+  "kentucky": {
+    "id": "96",
+    "displayName": "Kentucky Wildcats",
+    "location": "Kentucky",
+    "name": "Wildcats",
+    "abbreviation": "UK",
+    "shortDisplayName": "Kentucky"
+  },
+  "uk": {
+    "id": "96",
+    "displayName": "Kentucky Wildcats",
+    "location": "Kentucky",
+    "name": "Wildcats",
+    "abbreviation": "UK",
+    "shortDisplayName": "Kentucky"
+  },
+  "lsu tigers": {
+    "id": "99",
+    "displayName": "LSU Tigers",
+    "location": "LSU",
+    "name": "Tigers",
+    "abbreviation": "LSU",
+    "shortDisplayName": "LSU"
+  },
+  "lsu": {
+    "id": "99",
+    "displayName": "LSU Tigers",
+    "location": "LSU",
+    "name": "Tigers",
+    "abbreviation": "LSU",
+    "shortDisplayName": "LSU"
+  },
+  "lafayette leopards": {
+    "id": "322",
+    "displayName": "Lafayette Leopards",
+    "location": "Lafayette",
+    "name": "Leopards",
+    "abbreviation": "LAF",
+    "shortDisplayName": "Lafayette"
+  },
+  "lafayette": {
+    "id": "322",
+    "displayName": "Lafayette Leopards",
+    "location": "Lafayette",
+    "name": "Leopards",
+    "abbreviation": "LAF",
+    "shortDisplayName": "Lafayette"
+  },
+  "leopards": {
+    "id": "322",
+    "displayName": "Lafayette Leopards",
+    "location": "Lafayette",
+    "name": "Leopards",
+    "abbreviation": "LAF",
+    "shortDisplayName": "Lafayette"
+  },
+  "laf": {
+    "id": "322",
+    "displayName": "Lafayette Leopards",
+    "location": "Lafayette",
+    "name": "Leopards",
+    "abbreviation": "LAF",
+    "shortDisplayName": "Lafayette"
+  },
+  "lipscomb bisons": {
+    "id": "288",
+    "displayName": "Lipscomb Bisons",
+    "location": "Lipscomb",
+    "name": "Bisons",
+    "abbreviation": "LIP",
+    "shortDisplayName": "Lipscomb"
+  },
+  "lipscomb": {
+    "id": "288",
+    "displayName": "Lipscomb Bisons",
+    "location": "Lipscomb",
+    "name": "Bisons",
+    "abbreviation": "LIP",
+    "shortDisplayName": "Lipscomb"
+  },
+  "bisons": {
+    "id": "288",
+    "displayName": "Lipscomb Bisons",
+    "location": "Lipscomb",
+    "name": "Bisons",
+    "abbreviation": "LIP",
+    "shortDisplayName": "Lipscomb"
+  },
+  "lip": {
+    "id": "288",
+    "displayName": "Lipscomb Bisons",
+    "location": "Lipscomb",
+    "name": "Bisons",
+    "abbreviation": "LIP",
+    "shortDisplayName": "Lipscomb"
+  },
+  "little rock trojans": {
+    "id": "2031",
+    "displayName": "Little Rock Trojans",
+    "location": "Little Rock",
+    "name": "Trojans",
+    "abbreviation": "LR",
+    "shortDisplayName": "Little Rock"
+  },
+  "little rock": {
+    "id": "2031",
+    "displayName": "Little Rock Trojans",
+    "location": "Little Rock",
+    "name": "Trojans",
+    "abbreviation": "LR",
+    "shortDisplayName": "Little Rock"
+  },
+  "trojans": {
+    "id": "2031",
+    "displayName": "Little Rock Trojans",
+    "location": "Little Rock",
+    "name": "Trojans",
+    "abbreviation": "LR",
+    "shortDisplayName": "Little Rock"
+  },
+  "lr": {
+    "id": "2031",
+    "displayName": "Little Rock Trojans",
+    "location": "Little Rock",
+    "name": "Trojans",
+    "abbreviation": "LR",
+    "shortDisplayName": "Little Rock"
+  },
+  "long beach st beach": {
+    "id": "299",
+    "displayName": "Long Beach State Beach",
+    "location": "Long Beach State",
+    "name": "Beach",
+    "abbreviation": "LBSU",
+    "shortDisplayName": "Long Beach St"
+  },
+  "long beach st": {
+    "id": "299",
+    "displayName": "Long Beach State Beach",
+    "location": "Long Beach State",
+    "name": "Beach",
+    "abbreviation": "LBSU",
+    "shortDisplayName": "Long Beach St"
+  },
+  "beach": {
+    "id": "299",
+    "displayName": "Long Beach State Beach",
+    "location": "Long Beach State",
+    "name": "Beach",
+    "abbreviation": "LBSU",
+    "shortDisplayName": "Long Beach St"
+  },
+  "lbsu": {
+    "id": "299",
+    "displayName": "Long Beach State Beach",
+    "location": "Long Beach State",
+    "name": "Beach",
+    "abbreviation": "LBSU",
+    "shortDisplayName": "Long Beach St"
+  },
+  "long beach state beach": {
+    "id": "299",
+    "displayName": "Long Beach State Beach",
+    "location": "Long Beach State",
+    "name": "Beach",
+    "abbreviation": "LBSU",
+    "shortDisplayName": "Long Beach St"
+  },
+  "long beach state": {
+    "id": "299",
+    "displayName": "Long Beach State Beach",
+    "location": "Long Beach State",
+    "name": "Beach",
+    "abbreviation": "LBSU",
+    "shortDisplayName": "Long Beach St"
+  },
+  "louisiana ragin' cajuns": {
+    "id": "309",
+    "displayName": "Louisiana Ragin' Cajuns",
+    "location": "Louisiana",
+    "name": "Ragin' Cajuns",
+    "abbreviation": "UL",
+    "shortDisplayName": "Louisiana"
+  },
+  "louisiana": {
+    "id": "309",
+    "displayName": "Louisiana Ragin' Cajuns",
+    "location": "Louisiana",
+    "name": "Ragin' Cajuns",
+    "abbreviation": "UL",
+    "shortDisplayName": "Louisiana"
+  },
+  "ragin' cajuns": {
+    "id": "309",
+    "displayName": "Louisiana Ragin' Cajuns",
+    "location": "Louisiana",
+    "name": "Ragin' Cajuns",
+    "abbreviation": "UL",
+    "shortDisplayName": "Louisiana"
+  },
+  "ul": {
+    "id": "309",
+    "displayName": "Louisiana Ragin' Cajuns",
+    "location": "Louisiana",
+    "name": "Ragin' Cajuns",
+    "abbreviation": "UL",
+    "shortDisplayName": "Louisiana"
+  },
+  "louisville cardinals": {
+    "id": "97",
+    "displayName": "Louisville Cardinals",
+    "location": "Louisville",
+    "name": "Cardinals",
+    "abbreviation": "LOU",
+    "shortDisplayName": "Louisville"
+  },
+  "louisville": {
+    "id": "97",
+    "displayName": "Louisville Cardinals",
+    "location": "Louisville",
+    "name": "Cardinals",
+    "abbreviation": "LOU",
+    "shortDisplayName": "Louisville"
+  },
+  "lou": {
+    "id": "97",
+    "displayName": "Louisville Cardinals",
+    "location": "Louisville",
+    "name": "Cardinals",
+    "abbreviation": "LOU",
+    "shortDisplayName": "Louisville"
+  },
+  "maine black bears": {
+    "id": "311",
+    "displayName": "Maine Black Bears",
+    "location": "Maine",
+    "name": "Black Bears",
+    "abbreviation": "ME",
+    "shortDisplayName": "Maine"
+  },
+  "maine": {
+    "id": "311",
+    "displayName": "Maine Black Bears",
+    "location": "Maine",
+    "name": "Black Bears",
+    "abbreviation": "ME",
+    "shortDisplayName": "Maine"
+  },
+  "black bears": {
+    "id": "311",
+    "displayName": "Maine Black Bears",
+    "location": "Maine",
+    "name": "Black Bears",
+    "abbreviation": "ME",
+    "shortDisplayName": "Maine"
+  },
+  "me": {
+    "id": "311",
+    "displayName": "Maine Black Bears",
+    "location": "Maine",
+    "name": "Black Bears",
+    "abbreviation": "ME",
+    "shortDisplayName": "Maine"
+  },
+  "marquette golden eagles": {
+    "id": "269",
+    "displayName": "Marquette Golden Eagles",
+    "location": "Marquette",
+    "name": "Golden Eagles",
+    "abbreviation": "MARQ",
+    "shortDisplayName": "Marquette"
+  },
+  "marquette": {
+    "id": "269",
+    "displayName": "Marquette Golden Eagles",
+    "location": "Marquette",
+    "name": "Golden Eagles",
+    "abbreviation": "MARQ",
+    "shortDisplayName": "Marquette"
+  },
+  "golden eagles": {
+    "id": "269",
+    "displayName": "Marquette Golden Eagles",
+    "location": "Marquette",
+    "name": "Golden Eagles",
+    "abbreviation": "MARQ",
+    "shortDisplayName": "Marquette"
+  },
+  "marq": {
+    "id": "269",
+    "displayName": "Marquette Golden Eagles",
+    "location": "Marquette",
+    "name": "Golden Eagles",
+    "abbreviation": "MARQ",
+    "shortDisplayName": "Marquette"
+  },
+  "marshall thundering herd": {
+    "id": "276",
+    "displayName": "Marshall Thundering Herd",
+    "location": "Marshall",
+    "name": "Thundering Herd",
+    "abbreviation": "MRSH",
+    "shortDisplayName": "Marshall"
+  },
+  "marshall": {
+    "id": "276",
+    "displayName": "Marshall Thundering Herd",
+    "location": "Marshall",
+    "name": "Thundering Herd",
+    "abbreviation": "MRSH",
+    "shortDisplayName": "Marshall"
+  },
+  "thundering herd": {
+    "id": "276",
+    "displayName": "Marshall Thundering Herd",
+    "location": "Marshall",
+    "name": "Thundering Herd",
+    "abbreviation": "MRSH",
+    "shortDisplayName": "Marshall"
+  },
+  "mrsh": {
+    "id": "276",
+    "displayName": "Marshall Thundering Herd",
+    "location": "Marshall",
+    "name": "Thundering Herd",
+    "abbreviation": "MRSH",
+    "shortDisplayName": "Marshall"
+  },
+  "maryland terrapins": {
+    "id": "120",
+    "displayName": "Maryland Terrapins",
+    "location": "Maryland",
+    "name": "Terrapins",
+    "abbreviation": "MD",
+    "shortDisplayName": "Maryland"
+  },
+  "maryland": {
+    "id": "120",
+    "displayName": "Maryland Terrapins",
+    "location": "Maryland",
+    "name": "Terrapins",
+    "abbreviation": "MD",
+    "shortDisplayName": "Maryland"
+  },
+  "terrapins": {
+    "id": "120",
+    "displayName": "Maryland Terrapins",
+    "location": "Maryland",
+    "name": "Terrapins",
+    "abbreviation": "MD",
+    "shortDisplayName": "Maryland"
+  },
+  "md": {
+    "id": "120",
+    "displayName": "Maryland Terrapins",
+    "location": "Maryland",
+    "name": "Terrapins",
+    "abbreviation": "MD",
+    "shortDisplayName": "Maryland"
+  },
+  "massachusetts minutemen": {
+    "id": "113",
+    "displayName": "Massachusetts Minutemen",
+    "location": "Massachusetts",
+    "name": "Minutemen",
+    "abbreviation": "MASS",
+    "shortDisplayName": "UMass"
+  },
+  "massachusetts": {
+    "id": "113",
+    "displayName": "Massachusetts Minutemen",
+    "location": "Massachusetts",
+    "name": "Minutemen",
+    "abbreviation": "MASS",
+    "shortDisplayName": "UMass"
+  },
+  "minutemen": {
+    "id": "113",
+    "displayName": "Massachusetts Minutemen",
+    "location": "Massachusetts",
+    "name": "Minutemen",
+    "abbreviation": "MASS",
+    "shortDisplayName": "UMass"
+  },
+  "umass": {
+    "id": "113",
+    "displayName": "Massachusetts Minutemen",
+    "location": "Massachusetts",
+    "name": "Minutemen",
+    "abbreviation": "MASS",
+    "shortDisplayName": "UMass"
+  },
+  "mass": {
+    "id": "113",
+    "displayName": "Massachusetts Minutemen",
+    "location": "Massachusetts",
+    "name": "Minutemen",
+    "abbreviation": "MASS",
+    "shortDisplayName": "UMass"
+  },
+  "memphis tigers": {
+    "id": "235",
+    "displayName": "Memphis Tigers",
+    "location": "Memphis",
+    "name": "Tigers",
+    "abbreviation": "MEM",
+    "shortDisplayName": "Memphis"
+  },
+  "memphis": {
+    "id": "235",
+    "displayName": "Memphis Tigers",
+    "location": "Memphis",
+    "name": "Tigers",
+    "abbreviation": "MEM",
+    "shortDisplayName": "Memphis"
+  },
+  "mem": {
+    "id": "235",
+    "displayName": "Memphis Tigers",
+    "location": "Memphis",
+    "name": "Tigers",
+    "abbreviation": "MEM",
+    "shortDisplayName": "Memphis"
+  },
+  "miami (oh) redhawks": {
+    "id": "193",
+    "displayName": "Miami (OH) RedHawks",
+    "location": "Miami (OH)",
+    "name": "RedHawks",
+    "abbreviation": "M-OH",
+    "shortDisplayName": "Miami OH"
+  },
+  "miami (oh)": {
+    "id": "193",
+    "displayName": "Miami (OH) RedHawks",
+    "location": "Miami (OH)",
+    "name": "RedHawks",
+    "abbreviation": "M-OH",
+    "shortDisplayName": "Miami OH"
+  },
+  "redhawks": {
+    "id": "193",
+    "displayName": "Miami (OH) RedHawks",
+    "location": "Miami (OH)",
+    "name": "RedHawks",
+    "abbreviation": "M-OH",
+    "shortDisplayName": "Miami OH"
+  },
+  "miami oh": {
+    "id": "193",
+    "displayName": "Miami (OH) RedHawks",
+    "location": "Miami (OH)",
+    "name": "RedHawks",
+    "abbreviation": "M-OH",
+    "shortDisplayName": "Miami OH"
+  },
+  "m-oh": {
+    "id": "193",
+    "displayName": "Miami (OH) RedHawks",
+    "location": "Miami (OH)",
+    "name": "RedHawks",
+    "abbreviation": "M-OH",
+    "shortDisplayName": "Miami OH"
+  },
+  "michigan st spartans": {
+    "id": "127",
+    "displayName": "Michigan State Spartans",
+    "location": "Michigan State",
+    "name": "Spartans",
+    "abbreviation": "MSU",
+    "shortDisplayName": "Michigan St"
+  },
+  "michigan st": {
+    "id": "127",
+    "displayName": "Michigan State Spartans",
+    "location": "Michigan State",
+    "name": "Spartans",
+    "abbreviation": "MSU",
+    "shortDisplayName": "Michigan St"
+  },
+  "spartans": {
+    "id": "127",
+    "displayName": "Michigan State Spartans",
+    "location": "Michigan State",
+    "name": "Spartans",
+    "abbreviation": "MSU",
+    "shortDisplayName": "Michigan St"
+  },
+  "msu": {
+    "id": "127",
+    "displayName": "Michigan State Spartans",
+    "location": "Michigan State",
+    "name": "Spartans",
+    "abbreviation": "MSU",
+    "shortDisplayName": "Michigan St"
+  },
+  "michigan state spartans": {
+    "id": "127",
+    "displayName": "Michigan State Spartans",
+    "location": "Michigan State",
+    "name": "Spartans",
+    "abbreviation": "MSU",
+    "shortDisplayName": "Michigan St"
+  },
+  "michigan state": {
+    "id": "127",
+    "displayName": "Michigan State Spartans",
+    "location": "Michigan State",
+    "name": "Spartans",
+    "abbreviation": "MSU",
+    "shortDisplayName": "Michigan St"
+  },
+  "michigan wolverines": {
+    "id": "130",
+    "displayName": "Michigan Wolverines",
+    "location": "Michigan",
+    "name": "Wolverines",
+    "abbreviation": "MICH",
+    "shortDisplayName": "Michigan"
+  },
+  "michigan": {
+    "id": "130",
+    "displayName": "Michigan Wolverines",
+    "location": "Michigan",
+    "name": "Wolverines",
+    "abbreviation": "MICH",
+    "shortDisplayName": "Michigan"
+  },
+  "wolverines": {
+    "id": "130",
+    "displayName": "Michigan Wolverines",
+    "location": "Michigan",
+    "name": "Wolverines",
+    "abbreviation": "MICH",
+    "shortDisplayName": "Michigan"
+  },
+  "mich": {
+    "id": "130",
+    "displayName": "Michigan Wolverines",
+    "location": "Michigan",
+    "name": "Wolverines",
+    "abbreviation": "MICH",
+    "shortDisplayName": "Michigan"
+  },
+  "milwaukee panthers": {
+    "id": "270",
+    "displayName": "Milwaukee Panthers",
+    "location": "Milwaukee",
+    "name": "Panthers",
+    "abbreviation": "MILW",
+    "shortDisplayName": "Milwaukee"
+  },
+  "milwaukee": {
+    "id": "270",
+    "displayName": "Milwaukee Panthers",
+    "location": "Milwaukee",
+    "name": "Panthers",
+    "abbreviation": "MILW",
+    "shortDisplayName": "Milwaukee"
+  },
+  "panthers": {
+    "id": "270",
+    "displayName": "Milwaukee Panthers",
+    "location": "Milwaukee",
+    "name": "Panthers",
+    "abbreviation": "MILW",
+    "shortDisplayName": "Milwaukee"
+  },
+  "milw": {
+    "id": "270",
+    "displayName": "Milwaukee Panthers",
+    "location": "Milwaukee",
+    "name": "Panthers",
+    "abbreviation": "MILW",
+    "shortDisplayName": "Milwaukee"
+  },
+  "minnesota golden gophers": {
+    "id": "135",
+    "displayName": "Minnesota Golden Gophers",
+    "location": "Minnesota",
+    "name": "Golden Gophers",
+    "abbreviation": "MINN",
+    "shortDisplayName": "Minnesota"
+  },
+  "minnesota": {
+    "id": "135",
+    "displayName": "Minnesota Golden Gophers",
+    "location": "Minnesota",
+    "name": "Golden Gophers",
+    "abbreviation": "MINN",
+    "shortDisplayName": "Minnesota"
+  },
+  "golden gophers": {
+    "id": "135",
+    "displayName": "Minnesota Golden Gophers",
+    "location": "Minnesota",
+    "name": "Golden Gophers",
+    "abbreviation": "MINN",
+    "shortDisplayName": "Minnesota"
+  },
+  "minn": {
+    "id": "135",
+    "displayName": "Minnesota Golden Gophers",
+    "location": "Minnesota",
+    "name": "Golden Gophers",
+    "abbreviation": "MINN",
+    "shortDisplayName": "Minnesota"
+  },
+  "mississippi st bulldogs": {
+    "id": "344",
+    "displayName": "Mississippi State Bulldogs",
+    "location": "Mississippi State",
+    "name": "Bulldogs",
+    "abbreviation": "MSST",
+    "shortDisplayName": "Mississippi St"
+  },
+  "mississippi st": {
+    "id": "344",
+    "displayName": "Mississippi State Bulldogs",
+    "location": "Mississippi State",
+    "name": "Bulldogs",
+    "abbreviation": "MSST",
+    "shortDisplayName": "Mississippi St"
+  },
+  "msst": {
+    "id": "344",
+    "displayName": "Mississippi State Bulldogs",
+    "location": "Mississippi State",
+    "name": "Bulldogs",
+    "abbreviation": "MSST",
+    "shortDisplayName": "Mississippi St"
+  },
+  "mississippi state bulldogs": {
+    "id": "344",
+    "displayName": "Mississippi State Bulldogs",
+    "location": "Mississippi State",
+    "name": "Bulldogs",
+    "abbreviation": "MSST",
+    "shortDisplayName": "Mississippi St"
+  },
+  "mississippi state": {
+    "id": "344",
+    "displayName": "Mississippi State Bulldogs",
+    "location": "Mississippi State",
+    "name": "Bulldogs",
+    "abbreviation": "MSST",
+    "shortDisplayName": "Mississippi St"
+  },
+  "missouri tigers": {
+    "id": "142",
+    "displayName": "Missouri Tigers",
+    "location": "Missouri",
+    "name": "Tigers",
+    "abbreviation": "MIZ",
+    "shortDisplayName": "Missouri"
+  },
+  "missouri": {
+    "id": "142",
+    "displayName": "Missouri Tigers",
+    "location": "Missouri",
+    "name": "Tigers",
+    "abbreviation": "MIZ",
+    "shortDisplayName": "Missouri"
+  },
+  "miz": {
+    "id": "142",
+    "displayName": "Missouri Tigers",
+    "location": "Missouri",
+    "name": "Tigers",
+    "abbreviation": "MIZ",
+    "shortDisplayName": "Missouri"
+  },
+  "montana grizzlies": {
+    "id": "149",
+    "displayName": "Montana Grizzlies",
+    "location": "Montana",
+    "name": "Grizzlies",
+    "abbreviation": "MONT",
+    "shortDisplayName": "Montana"
+  },
+  "montana": {
+    "id": "149",
+    "displayName": "Montana Grizzlies",
+    "location": "Montana",
+    "name": "Grizzlies",
+    "abbreviation": "MONT",
+    "shortDisplayName": "Montana"
+  },
+  "grizzlies": {
+    "id": "149",
+    "displayName": "Montana Grizzlies",
+    "location": "Montana",
+    "name": "Grizzlies",
+    "abbreviation": "MONT",
+    "shortDisplayName": "Montana"
+  },
+  "mont": {
+    "id": "149",
+    "displayName": "Montana Grizzlies",
+    "location": "Montana",
+    "name": "Grizzlies",
+    "abbreviation": "MONT",
+    "shortDisplayName": "Montana"
+  },
+  "montana st bobcats": {
+    "id": "147",
+    "displayName": "Montana State Bobcats",
+    "location": "Montana State",
+    "name": "Bobcats",
+    "abbreviation": "MTST",
+    "shortDisplayName": "Montana St"
+  },
+  "montana st": {
+    "id": "147",
+    "displayName": "Montana State Bobcats",
+    "location": "Montana State",
+    "name": "Bobcats",
+    "abbreviation": "MTST",
+    "shortDisplayName": "Montana St"
+  },
+  "bobcats": {
+    "id": "147",
+    "displayName": "Montana State Bobcats",
+    "location": "Montana State",
+    "name": "Bobcats",
+    "abbreviation": "MTST",
+    "shortDisplayName": "Montana St"
+  },
+  "mtst": {
+    "id": "147",
+    "displayName": "Montana State Bobcats",
+    "location": "Montana State",
+    "name": "Bobcats",
+    "abbreviation": "MTST",
+    "shortDisplayName": "Montana St"
+  },
+  "montana state bobcats": {
+    "id": "147",
+    "displayName": "Montana State Bobcats",
+    "location": "Montana State",
+    "name": "Bobcats",
+    "abbreviation": "MTST",
+    "shortDisplayName": "Montana St"
+  },
+  "montana state": {
+    "id": "147",
+    "displayName": "Montana State Bobcats",
+    "location": "Montana State",
+    "name": "Bobcats",
+    "abbreviation": "MTST",
+    "shortDisplayName": "Montana St"
+  },
+  "mount st mary's mountaineers": {
+    "id": "116",
+    "displayName": "Mount St. Mary's Mountaineers",
+    "location": "Mount St. Mary's",
+    "name": "Mountaineers",
+    "abbreviation": "MSM",
+    "shortDisplayName": "Mount St Marys"
+  },
+  "mount st mary's": {
+    "id": "116",
+    "displayName": "Mount St. Mary's Mountaineers",
+    "location": "Mount St. Mary's",
+    "name": "Mountaineers",
+    "abbreviation": "MSM",
+    "shortDisplayName": "Mount St Marys"
+  },
+  "mount st marys": {
+    "id": "116",
+    "displayName": "Mount St. Mary's Mountaineers",
+    "location": "Mount St. Mary's",
+    "name": "Mountaineers",
+    "abbreviation": "MSM",
+    "shortDisplayName": "Mount St Marys"
+  },
+  "msm": {
+    "id": "116",
+    "displayName": "Mount St. Mary's Mountaineers",
+    "location": "Mount St. Mary's",
+    "name": "Mountaineers",
+    "abbreviation": "MSM",
+    "shortDisplayName": "Mount St Marys"
+  },
+  "mount st. mary's mountaineers": {
+    "id": "116",
+    "displayName": "Mount St. Mary's Mountaineers",
+    "location": "Mount St. Mary's",
+    "name": "Mountaineers",
+    "abbreviation": "MSM",
+    "shortDisplayName": "Mount St Marys"
+  },
+  "mount st. mary's": {
+    "id": "116",
+    "displayName": "Mount St. Mary's Mountaineers",
+    "location": "Mount St. Mary's",
+    "name": "Mountaineers",
+    "abbreviation": "MSM",
+    "shortDisplayName": "Mount St Marys"
+  },
+  "murray st racers": {
+    "id": "93",
+    "displayName": "Murray State Racers",
+    "location": "Murray State",
+    "name": "Racers",
+    "abbreviation": "MUR",
+    "shortDisplayName": "Murray St"
+  },
+  "murray st": {
+    "id": "93",
+    "displayName": "Murray State Racers",
+    "location": "Murray State",
+    "name": "Racers",
+    "abbreviation": "MUR",
+    "shortDisplayName": "Murray St"
+  },
+  "racers": {
+    "id": "93",
+    "displayName": "Murray State Racers",
+    "location": "Murray State",
+    "name": "Racers",
+    "abbreviation": "MUR",
+    "shortDisplayName": "Murray St"
+  },
+  "mur": {
+    "id": "93",
+    "displayName": "Murray State Racers",
+    "location": "Murray State",
+    "name": "Racers",
+    "abbreviation": "MUR",
+    "shortDisplayName": "Murray St"
+  },
+  "murray state racers": {
+    "id": "93",
+    "displayName": "Murray State Racers",
+    "location": "Murray State",
+    "name": "Racers",
+    "abbreviation": "MUR",
+    "shortDisplayName": "Murray St"
+  },
+  "murray state": {
+    "id": "93",
+    "displayName": "Murray State Racers",
+    "location": "Murray State",
+    "name": "Racers",
+    "abbreviation": "MUR",
+    "shortDisplayName": "Murray St"
+  },
+  "nc st wolfpack": {
+    "id": "152",
+    "displayName": "NC State Wolfpack",
+    "location": "NC State",
+    "name": "Wolfpack",
+    "abbreviation": "NCSU",
+    "shortDisplayName": "NC State"
+  },
+  "nc st": {
+    "id": "152",
+    "displayName": "NC State Wolfpack",
+    "location": "NC State",
+    "name": "Wolfpack",
+    "abbreviation": "NCSU",
+    "shortDisplayName": "NC State"
+  },
+  "wolfpack": {
+    "id": "152",
+    "displayName": "NC State Wolfpack",
+    "location": "NC State",
+    "name": "Wolfpack",
+    "abbreviation": "NCSU",
+    "shortDisplayName": "NC State"
+  },
+  "ncsu": {
+    "id": "152",
+    "displayName": "NC State Wolfpack",
+    "location": "NC State",
+    "name": "Wolfpack",
+    "abbreviation": "NCSU",
+    "shortDisplayName": "NC State"
+  },
+  "nc state wolfpack": {
+    "id": "152",
+    "displayName": "NC State Wolfpack",
+    "location": "NC State",
+    "name": "Wolfpack",
+    "abbreviation": "NCSU",
+    "shortDisplayName": "NC State"
+  },
+  "nc state": {
+    "id": "152",
+    "displayName": "NC State Wolfpack",
+    "location": "NC State",
+    "name": "Wolfpack",
+    "abbreviation": "NCSU",
+    "shortDisplayName": "NC State"
+  },
+  "nebraska cornhuskers": {
+    "id": "158",
+    "displayName": "Nebraska Cornhuskers",
+    "location": "Nebraska",
+    "name": "Cornhuskers",
+    "abbreviation": "NEB",
+    "shortDisplayName": "Nebraska"
+  },
+  "nebraska": {
+    "id": "158",
+    "displayName": "Nebraska Cornhuskers",
+    "location": "Nebraska",
+    "name": "Cornhuskers",
+    "abbreviation": "NEB",
+    "shortDisplayName": "Nebraska"
+  },
+  "cornhuskers": {
+    "id": "158",
+    "displayName": "Nebraska Cornhuskers",
+    "location": "Nebraska",
+    "name": "Cornhuskers",
+    "abbreviation": "NEB",
+    "shortDisplayName": "Nebraska"
+  },
+  "neb": {
+    "id": "158",
+    "displayName": "Nebraska Cornhuskers",
+    "location": "Nebraska",
+    "name": "Cornhuskers",
+    "abbreviation": "NEB",
+    "shortDisplayName": "Nebraska"
+  },
+  "new hampshire wildcats": {
+    "id": "160",
+    "displayName": "New Hampshire Wildcats",
+    "location": "New Hampshire",
+    "name": "Wildcats",
+    "abbreviation": "UNH",
+    "shortDisplayName": "New Hampshire"
+  },
+  "new hampshire": {
+    "id": "160",
+    "displayName": "New Hampshire Wildcats",
+    "location": "New Hampshire",
+    "name": "Wildcats",
+    "abbreviation": "UNH",
+    "shortDisplayName": "New Hampshire"
+  },
+  "unh": {
+    "id": "160",
+    "displayName": "New Hampshire Wildcats",
+    "location": "New Hampshire",
+    "name": "Wildcats",
+    "abbreviation": "UNH",
+    "shortDisplayName": "New Hampshire"
+  },
+  "new mexico lobos": {
+    "id": "167",
+    "displayName": "New Mexico Lobos",
+    "location": "New Mexico",
+    "name": "Lobos",
+    "abbreviation": "UNM",
+    "shortDisplayName": "New Mexico"
+  },
+  "new mexico": {
+    "id": "167",
+    "displayName": "New Mexico Lobos",
+    "location": "New Mexico",
+    "name": "Lobos",
+    "abbreviation": "UNM",
+    "shortDisplayName": "New Mexico"
+  },
+  "lobos": {
+    "id": "167",
+    "displayName": "New Mexico Lobos",
+    "location": "New Mexico",
+    "name": "Lobos",
+    "abbreviation": "UNM",
+    "shortDisplayName": "New Mexico"
+  },
+  "unm": {
+    "id": "167",
+    "displayName": "New Mexico Lobos",
+    "location": "New Mexico",
+    "name": "Lobos",
+    "abbreviation": "UNM",
+    "shortDisplayName": "New Mexico"
+  },
+  "new mexico st aggies": {
+    "id": "166",
+    "displayName": "New Mexico State Aggies",
+    "location": "New Mexico State",
+    "name": "Aggies",
+    "abbreviation": "NMSU",
+    "shortDisplayName": "New Mexico St"
+  },
+  "new mexico st": {
+    "id": "166",
+    "displayName": "New Mexico State Aggies",
+    "location": "New Mexico State",
+    "name": "Aggies",
+    "abbreviation": "NMSU",
+    "shortDisplayName": "New Mexico St"
+  },
+  "aggies": {
+    "id": "166",
+    "displayName": "New Mexico State Aggies",
+    "location": "New Mexico State",
+    "name": "Aggies",
+    "abbreviation": "NMSU",
+    "shortDisplayName": "New Mexico St"
+  },
+  "nmsu": {
+    "id": "166",
+    "displayName": "New Mexico State Aggies",
+    "location": "New Mexico State",
+    "name": "Aggies",
+    "abbreviation": "NMSU",
+    "shortDisplayName": "New Mexico St"
+  },
+  "new mexico state aggies": {
+    "id": "166",
+    "displayName": "New Mexico State Aggies",
+    "location": "New Mexico State",
+    "name": "Aggies",
+    "abbreviation": "NMSU",
+    "shortDisplayName": "New Mexico St"
+  },
+  "new mexico state": {
+    "id": "166",
+    "displayName": "New Mexico State Aggies",
+    "location": "New Mexico State",
+    "name": "Aggies",
+    "abbreviation": "NMSU",
+    "shortDisplayName": "New Mexico St"
+  },
+  "niagara purple eagles": {
+    "id": "315",
+    "displayName": "Niagara Purple Eagles",
+    "location": "Niagara",
+    "name": "Purple Eagles",
+    "abbreviation": "NIA",
+    "shortDisplayName": "Niagara"
+  },
+  "niagara": {
+    "id": "315",
+    "displayName": "Niagara Purple Eagles",
+    "location": "Niagara",
+    "name": "Purple Eagles",
+    "abbreviation": "NIA",
+    "shortDisplayName": "Niagara"
+  },
+  "purple eagles": {
+    "id": "315",
+    "displayName": "Niagara Purple Eagles",
+    "location": "Niagara",
+    "name": "Purple Eagles",
+    "abbreviation": "NIA",
+    "shortDisplayName": "Niagara"
+  },
+  "nia": {
+    "id": "315",
+    "displayName": "Niagara Purple Eagles",
+    "location": "Niagara",
+    "name": "Purple Eagles",
+    "abbreviation": "NIA",
+    "shortDisplayName": "Niagara"
+  },
+  "north carolina tar heels": {
+    "id": "153",
+    "displayName": "North Carolina Tar Heels",
+    "location": "North Carolina",
+    "name": "Tar Heels",
+    "abbreviation": "UNC",
+    "shortDisplayName": "North Carolina"
+  },
+  "north carolina": {
+    "id": "153",
+    "displayName": "North Carolina Tar Heels",
+    "location": "North Carolina",
+    "name": "Tar Heels",
+    "abbreviation": "UNC",
+    "shortDisplayName": "North Carolina"
+  },
+  "tar heels": {
+    "id": "153",
+    "displayName": "North Carolina Tar Heels",
+    "location": "North Carolina",
+    "name": "Tar Heels",
+    "abbreviation": "UNC",
+    "shortDisplayName": "North Carolina"
+  },
+  "unc": {
+    "id": "153",
+    "displayName": "North Carolina Tar Heels",
+    "location": "North Carolina",
+    "name": "Tar Heels",
+    "abbreviation": "UNC",
+    "shortDisplayName": "North Carolina"
+  },
+  "north dakota fighting hawks": {
+    "id": "155",
+    "displayName": "North Dakota Fighting Hawks",
+    "location": "North Dakota",
+    "name": "Fighting Hawks",
+    "abbreviation": "UND",
+    "shortDisplayName": "North Dakota"
+  },
+  "north dakota": {
+    "id": "155",
+    "displayName": "North Dakota Fighting Hawks",
+    "location": "North Dakota",
+    "name": "Fighting Hawks",
+    "abbreviation": "UND",
+    "shortDisplayName": "North Dakota"
+  },
+  "fighting hawks": {
+    "id": "155",
+    "displayName": "North Dakota Fighting Hawks",
+    "location": "North Dakota",
+    "name": "Fighting Hawks",
+    "abbreviation": "UND",
+    "shortDisplayName": "North Dakota"
+  },
+  "und": {
+    "id": "155",
+    "displayName": "North Dakota Fighting Hawks",
+    "location": "North Dakota",
+    "name": "Fighting Hawks",
+    "abbreviation": "UND",
+    "shortDisplayName": "North Dakota"
+  },
+  "north texas mean green": {
+    "id": "249",
+    "displayName": "North Texas Mean Green",
+    "location": "North Texas",
+    "name": "Mean Green",
+    "abbreviation": "UNT",
+    "shortDisplayName": "North Texas"
+  },
+  "north texas": {
+    "id": "249",
+    "displayName": "North Texas Mean Green",
+    "location": "North Texas",
+    "name": "Mean Green",
+    "abbreviation": "UNT",
+    "shortDisplayName": "North Texas"
+  },
+  "mean green": {
+    "id": "249",
+    "displayName": "North Texas Mean Green",
+    "location": "North Texas",
+    "name": "Mean Green",
+    "abbreviation": "UNT",
+    "shortDisplayName": "North Texas"
+  },
+  "unt": {
+    "id": "249",
+    "displayName": "North Texas Mean Green",
+    "location": "North Texas",
+    "name": "Mean Green",
+    "abbreviation": "UNT",
+    "shortDisplayName": "North Texas"
+  },
+  "northeastern huskies": {
+    "id": "111",
+    "displayName": "Northeastern Huskies",
+    "location": "Northeastern",
+    "name": "Huskies",
+    "abbreviation": "NE",
+    "shortDisplayName": "Northeastern"
+  },
+  "northeastern": {
+    "id": "111",
+    "displayName": "Northeastern Huskies",
+    "location": "Northeastern",
+    "name": "Huskies",
+    "abbreviation": "NE",
+    "shortDisplayName": "Northeastern"
+  },
+  "huskies": {
+    "id": "111",
+    "displayName": "Northeastern Huskies",
+    "location": "Northeastern",
+    "name": "Huskies",
+    "abbreviation": "NE",
+    "shortDisplayName": "Northeastern"
+  },
+  "ne": {
+    "id": "111",
+    "displayName": "Northeastern Huskies",
+    "location": "Northeastern",
+    "name": "Huskies",
+    "abbreviation": "NE",
+    "shortDisplayName": "Northeastern"
+  },
+  "northern kentucky norse": {
+    "id": "94",
+    "displayName": "Northern Kentucky Norse",
+    "location": "Northern Kentucky",
+    "name": "Norse",
+    "abbreviation": "NKU",
+    "shortDisplayName": "N Kentucky"
+  },
+  "northern kentucky": {
+    "id": "94",
+    "displayName": "Northern Kentucky Norse",
+    "location": "Northern Kentucky",
+    "name": "Norse",
+    "abbreviation": "NKU",
+    "shortDisplayName": "N Kentucky"
+  },
+  "norse": {
+    "id": "94",
+    "displayName": "Northern Kentucky Norse",
+    "location": "Northern Kentucky",
+    "name": "Norse",
+    "abbreviation": "NKU",
+    "shortDisplayName": "N Kentucky"
+  },
+  "n kentucky": {
+    "id": "94",
+    "displayName": "Northern Kentucky Norse",
+    "location": "Northern Kentucky",
+    "name": "Norse",
+    "abbreviation": "NKU",
+    "shortDisplayName": "N Kentucky"
+  },
+  "nku": {
+    "id": "94",
+    "displayName": "Northern Kentucky Norse",
+    "location": "Northern Kentucky",
+    "name": "Norse",
+    "abbreviation": "NKU",
+    "shortDisplayName": "N Kentucky"
+  },
+  "northwestern wildcats": {
+    "id": "77",
+    "displayName": "Northwestern Wildcats",
+    "location": "Northwestern",
+    "name": "Wildcats",
+    "abbreviation": "NU",
+    "shortDisplayName": "Northwestern"
+  },
+  "northwestern": {
+    "id": "77",
+    "displayName": "Northwestern Wildcats",
+    "location": "Northwestern",
+    "name": "Wildcats",
+    "abbreviation": "NU",
+    "shortDisplayName": "Northwestern"
+  },
+  "nu": {
+    "id": "77",
+    "displayName": "Northwestern Wildcats",
+    "location": "Northwestern",
+    "name": "Wildcats",
+    "abbreviation": "NU",
+    "shortDisplayName": "Northwestern"
+  },
+  "notre dame fighting irish": {
+    "id": "87",
+    "displayName": "Notre Dame Fighting Irish",
+    "location": "Notre Dame",
+    "name": "Fighting Irish",
+    "abbreviation": "ND",
+    "shortDisplayName": "Notre Dame"
+  },
+  "notre dame": {
+    "id": "87",
+    "displayName": "Notre Dame Fighting Irish",
+    "location": "Notre Dame",
+    "name": "Fighting Irish",
+    "abbreviation": "ND",
+    "shortDisplayName": "Notre Dame"
+  },
+  "fighting irish": {
+    "id": "87",
+    "displayName": "Notre Dame Fighting Irish",
+    "location": "Notre Dame",
+    "name": "Fighting Irish",
+    "abbreviation": "ND",
+    "shortDisplayName": "Notre Dame"
+  },
+  "nd": {
+    "id": "87",
+    "displayName": "Notre Dame Fighting Irish",
+    "location": "Notre Dame",
+    "name": "Fighting Irish",
+    "abbreviation": "ND",
+    "shortDisplayName": "Notre Dame"
+  },
+  "ohio bobcats": {
+    "id": "195",
+    "displayName": "Ohio Bobcats",
+    "location": "Ohio",
+    "name": "Bobcats",
+    "abbreviation": "OHIO",
+    "shortDisplayName": "Ohio"
+  },
+  "ohio": {
+    "id": "195",
+    "displayName": "Ohio Bobcats",
+    "location": "Ohio",
+    "name": "Bobcats",
+    "abbreviation": "OHIO",
+    "shortDisplayName": "Ohio"
+  },
+  "ohio st buckeyes": {
+    "id": "194",
+    "displayName": "Ohio State Buckeyes",
+    "location": "Ohio State",
+    "name": "Buckeyes",
+    "abbreviation": "OSU",
+    "shortDisplayName": "Ohio State"
+  },
+  "ohio st": {
+    "id": "194",
+    "displayName": "Ohio State Buckeyes",
+    "location": "Ohio State",
+    "name": "Buckeyes",
+    "abbreviation": "OSU",
+    "shortDisplayName": "Ohio State"
+  },
+  "buckeyes": {
+    "id": "194",
+    "displayName": "Ohio State Buckeyes",
+    "location": "Ohio State",
+    "name": "Buckeyes",
+    "abbreviation": "OSU",
+    "shortDisplayName": "Ohio State"
+  },
+  "osu": {
+    "id": "194",
+    "displayName": "Ohio State Buckeyes",
+    "location": "Ohio State",
+    "name": "Buckeyes",
+    "abbreviation": "OSU",
+    "shortDisplayName": "Ohio State"
+  },
+  "ohio state buckeyes": {
+    "id": "194",
+    "displayName": "Ohio State Buckeyes",
+    "location": "Ohio State",
+    "name": "Buckeyes",
+    "abbreviation": "OSU",
+    "shortDisplayName": "Ohio State"
+  },
+  "ohio state": {
+    "id": "194",
+    "displayName": "Ohio State Buckeyes",
+    "location": "Ohio State",
+    "name": "Buckeyes",
+    "abbreviation": "OSU",
+    "shortDisplayName": "Ohio State"
+  },
+  "oklahoma sooners": {
+    "id": "201",
+    "displayName": "Oklahoma Sooners",
+    "location": "Oklahoma",
+    "name": "Sooners",
+    "abbreviation": "OU",
+    "shortDisplayName": "Oklahoma"
+  },
+  "oklahoma": {
+    "id": "201",
+    "displayName": "Oklahoma Sooners",
+    "location": "Oklahoma",
+    "name": "Sooners",
+    "abbreviation": "OU",
+    "shortDisplayName": "Oklahoma"
+  },
+  "sooners": {
+    "id": "201",
+    "displayName": "Oklahoma Sooners",
+    "location": "Oklahoma",
+    "name": "Sooners",
+    "abbreviation": "OU",
+    "shortDisplayName": "Oklahoma"
+  },
+  "ou": {
+    "id": "201",
+    "displayName": "Oklahoma Sooners",
+    "location": "Oklahoma",
+    "name": "Sooners",
+    "abbreviation": "OU",
+    "shortDisplayName": "Oklahoma"
+  },
+  "oklahoma st cowboys": {
+    "id": "197",
+    "displayName": "Oklahoma State Cowboys",
+    "location": "Oklahoma State",
+    "name": "Cowboys",
+    "abbreviation": "OKST",
+    "shortDisplayName": "Oklahoma St"
+  },
+  "oklahoma st": {
+    "id": "197",
+    "displayName": "Oklahoma State Cowboys",
+    "location": "Oklahoma State",
+    "name": "Cowboys",
+    "abbreviation": "OKST",
+    "shortDisplayName": "Oklahoma St"
+  },
+  "cowboys": {
+    "id": "197",
+    "displayName": "Oklahoma State Cowboys",
+    "location": "Oklahoma State",
+    "name": "Cowboys",
+    "abbreviation": "OKST",
+    "shortDisplayName": "Oklahoma St"
+  },
+  "okst": {
+    "id": "197",
+    "displayName": "Oklahoma State Cowboys",
+    "location": "Oklahoma State",
+    "name": "Cowboys",
+    "abbreviation": "OKST",
+    "shortDisplayName": "Oklahoma St"
+  },
+  "oklahoma state cowboys": {
+    "id": "197",
+    "displayName": "Oklahoma State Cowboys",
+    "location": "Oklahoma State",
+    "name": "Cowboys",
+    "abbreviation": "OKST",
+    "shortDisplayName": "Oklahoma St"
+  },
+  "oklahoma state": {
+    "id": "197",
+    "displayName": "Oklahoma State Cowboys",
+    "location": "Oklahoma State",
+    "name": "Cowboys",
+    "abbreviation": "OKST",
+    "shortDisplayName": "Oklahoma St"
+  },
+  "old dominion monarchs": {
+    "id": "295",
+    "displayName": "Old Dominion Monarchs",
+    "location": "Old Dominion",
+    "name": "Monarchs",
+    "abbreviation": "ODU",
+    "shortDisplayName": "Old Dominion"
+  },
+  "old dominion": {
+    "id": "295",
+    "displayName": "Old Dominion Monarchs",
+    "location": "Old Dominion",
+    "name": "Monarchs",
+    "abbreviation": "ODU",
+    "shortDisplayName": "Old Dominion"
+  },
+  "monarchs": {
+    "id": "295",
+    "displayName": "Old Dominion Monarchs",
+    "location": "Old Dominion",
+    "name": "Monarchs",
+    "abbreviation": "ODU",
+    "shortDisplayName": "Old Dominion"
+  },
+  "odu": {
+    "id": "295",
+    "displayName": "Old Dominion Monarchs",
+    "location": "Old Dominion",
+    "name": "Monarchs",
+    "abbreviation": "ODU",
+    "shortDisplayName": "Old Dominion"
+  },
+  "ole miss rebels": {
+    "id": "145",
+    "displayName": "Ole Miss Rebels",
+    "location": "Ole Miss",
+    "name": "Rebels",
+    "abbreviation": "MISS",
+    "shortDisplayName": "Ole Miss"
+  },
+  "ole miss": {
+    "id": "145",
+    "displayName": "Ole Miss Rebels",
+    "location": "Ole Miss",
+    "name": "Rebels",
+    "abbreviation": "MISS",
+    "shortDisplayName": "Ole Miss"
+  },
+  "rebels": {
+    "id": "145",
+    "displayName": "Ole Miss Rebels",
+    "location": "Ole Miss",
+    "name": "Rebels",
+    "abbreviation": "MISS",
+    "shortDisplayName": "Ole Miss"
+  },
+  "miss": {
+    "id": "145",
+    "displayName": "Ole Miss Rebels",
+    "location": "Ole Miss",
+    "name": "Rebels",
+    "abbreviation": "MISS",
+    "shortDisplayName": "Ole Miss"
+  },
+  "oral roberts golden eagles": {
+    "id": "198",
+    "displayName": "Oral Roberts Golden Eagles",
+    "location": "Oral Roberts",
+    "name": "Golden Eagles",
+    "abbreviation": "ORU",
+    "shortDisplayName": "Oral Roberts"
+  },
+  "oral roberts": {
+    "id": "198",
+    "displayName": "Oral Roberts Golden Eagles",
+    "location": "Oral Roberts",
+    "name": "Golden Eagles",
+    "abbreviation": "ORU",
+    "shortDisplayName": "Oral Roberts"
+  },
+  "oru": {
+    "id": "198",
+    "displayName": "Oral Roberts Golden Eagles",
+    "location": "Oral Roberts",
+    "name": "Golden Eagles",
+    "abbreviation": "ORU",
+    "shortDisplayName": "Oral Roberts"
+  },
+  "oregon st beavers": {
+    "id": "204",
+    "displayName": "Oregon State Beavers",
+    "location": "Oregon State",
+    "name": "Beavers",
+    "abbreviation": "ORST",
+    "shortDisplayName": "Oregon St"
+  },
+  "oregon st": {
+    "id": "204",
+    "displayName": "Oregon State Beavers",
+    "location": "Oregon State",
+    "name": "Beavers",
+    "abbreviation": "ORST",
+    "shortDisplayName": "Oregon St"
+  },
+  "beavers": {
+    "id": "204",
+    "displayName": "Oregon State Beavers",
+    "location": "Oregon State",
+    "name": "Beavers",
+    "abbreviation": "ORST",
+    "shortDisplayName": "Oregon St"
+  },
+  "orst": {
+    "id": "204",
+    "displayName": "Oregon State Beavers",
+    "location": "Oregon State",
+    "name": "Beavers",
+    "abbreviation": "ORST",
+    "shortDisplayName": "Oregon St"
+  },
+  "oregon state beavers": {
+    "id": "204",
+    "displayName": "Oregon State Beavers",
+    "location": "Oregon State",
+    "name": "Beavers",
+    "abbreviation": "ORST",
+    "shortDisplayName": "Oregon St"
+  },
+  "oregon state": {
+    "id": "204",
+    "displayName": "Oregon State Beavers",
+    "location": "Oregon State",
+    "name": "Beavers",
+    "abbreviation": "ORST",
+    "shortDisplayName": "Oregon St"
+  },
+  "pacific tigers": {
+    "id": "279",
+    "displayName": "Pacific Tigers",
+    "location": "Pacific",
+    "name": "Tigers",
+    "abbreviation": "PAC",
+    "shortDisplayName": "Pacific"
+  },
+  "pacific": {
+    "id": "279",
+    "displayName": "Pacific Tigers",
+    "location": "Pacific",
+    "name": "Tigers",
+    "abbreviation": "PAC",
+    "shortDisplayName": "Pacific"
+  },
+  "pac": {
+    "id": "279",
+    "displayName": "Pacific Tigers",
+    "location": "Pacific",
+    "name": "Tigers",
+    "abbreviation": "PAC",
+    "shortDisplayName": "Pacific"
+  },
+  "penn st nittany lions": {
+    "id": "213",
+    "displayName": "Penn State Nittany Lions",
+    "location": "Penn State",
+    "name": "Nittany Lions",
+    "abbreviation": "PSU",
+    "shortDisplayName": "Penn State"
+  },
+  "penn st": {
+    "id": "213",
+    "displayName": "Penn State Nittany Lions",
+    "location": "Penn State",
+    "name": "Nittany Lions",
+    "abbreviation": "PSU",
+    "shortDisplayName": "Penn State"
+  },
+  "nittany lions": {
+    "id": "213",
+    "displayName": "Penn State Nittany Lions",
+    "location": "Penn State",
+    "name": "Nittany Lions",
+    "abbreviation": "PSU",
+    "shortDisplayName": "Penn State"
+  },
+  "psu": {
+    "id": "213",
+    "displayName": "Penn State Nittany Lions",
+    "location": "Penn State",
+    "name": "Nittany Lions",
+    "abbreviation": "PSU",
+    "shortDisplayName": "Penn State"
+  },
+  "penn state nittany lions": {
+    "id": "213",
+    "displayName": "Penn State Nittany Lions",
+    "location": "Penn State",
+    "name": "Nittany Lions",
+    "abbreviation": "PSU",
+    "shortDisplayName": "Penn State"
+  },
+  "penn state": {
+    "id": "213",
+    "displayName": "Penn State Nittany Lions",
+    "location": "Penn State",
+    "name": "Nittany Lions",
+    "abbreviation": "PSU",
+    "shortDisplayName": "Penn State"
+  },
+  "pennsylvania quakers": {
+    "id": "219",
+    "displayName": "Pennsylvania Quakers",
+    "location": "Pennsylvania",
+    "name": "Quakers",
+    "abbreviation": "PENN",
+    "shortDisplayName": "Penn"
+  },
+  "pennsylvania": {
+    "id": "219",
+    "displayName": "Pennsylvania Quakers",
+    "location": "Pennsylvania",
+    "name": "Quakers",
+    "abbreviation": "PENN",
+    "shortDisplayName": "Penn"
+  },
+  "quakers": {
+    "id": "219",
+    "displayName": "Pennsylvania Quakers",
+    "location": "Pennsylvania",
+    "name": "Quakers",
+    "abbreviation": "PENN",
+    "shortDisplayName": "Penn"
+  },
+  "penn": {
+    "id": "219",
+    "displayName": "Pennsylvania Quakers",
+    "location": "Pennsylvania",
+    "name": "Quakers",
+    "abbreviation": "PENN",
+    "shortDisplayName": "Penn"
+  },
+  "pittsburgh panthers": {
+    "id": "221",
+    "displayName": "Pittsburgh Panthers",
+    "location": "Pittsburgh",
+    "name": "Panthers",
+    "abbreviation": "PITT",
+    "shortDisplayName": "Pitt"
+  },
+  "pittsburgh": {
+    "id": "221",
+    "displayName": "Pittsburgh Panthers",
+    "location": "Pittsburgh",
+    "name": "Panthers",
+    "abbreviation": "PITT",
+    "shortDisplayName": "Pitt"
+  },
+  "pitt": {
+    "id": "221",
+    "displayName": "Pittsburgh Panthers",
+    "location": "Pittsburgh",
+    "name": "Panthers",
+    "abbreviation": "PITT",
+    "shortDisplayName": "Pitt"
+  },
+  "princeton tigers": {
+    "id": "163",
+    "displayName": "Princeton Tigers",
+    "location": "Princeton",
+    "name": "Tigers",
+    "abbreviation": "PRIN",
+    "shortDisplayName": "Princeton"
+  },
+  "princeton": {
+    "id": "163",
+    "displayName": "Princeton Tigers",
+    "location": "Princeton",
+    "name": "Tigers",
+    "abbreviation": "PRIN",
+    "shortDisplayName": "Princeton"
+  },
+  "prin": {
+    "id": "163",
+    "displayName": "Princeton Tigers",
+    "location": "Princeton",
+    "name": "Tigers",
+    "abbreviation": "PRIN",
+    "shortDisplayName": "Princeton"
+  },
+  "rhode island rams": {
+    "id": "227",
+    "displayName": "Rhode Island Rams",
+    "location": "Rhode Island",
+    "name": "Rams",
+    "abbreviation": "URI",
+    "shortDisplayName": "Rhode Island"
+  },
+  "rhode island": {
+    "id": "227",
+    "displayName": "Rhode Island Rams",
+    "location": "Rhode Island",
+    "name": "Rams",
+    "abbreviation": "URI",
+    "shortDisplayName": "Rhode Island"
+  },
+  "uri": {
+    "id": "227",
+    "displayName": "Rhode Island Rams",
+    "location": "Rhode Island",
+    "name": "Rams",
+    "abbreviation": "URI",
+    "shortDisplayName": "Rhode Island"
+  },
+  "rice owls": {
+    "id": "242",
+    "displayName": "Rice Owls",
+    "location": "Rice",
+    "name": "Owls",
+    "abbreviation": "RICE",
+    "shortDisplayName": "Rice"
+  },
+  "rice": {
+    "id": "242",
+    "displayName": "Rice Owls",
+    "location": "Rice",
+    "name": "Owls",
+    "abbreviation": "RICE",
+    "shortDisplayName": "Rice"
+  },
+  "richmond spiders": {
+    "id": "257",
+    "displayName": "Richmond Spiders",
+    "location": "Richmond",
+    "name": "Spiders",
+    "abbreviation": "RICH",
+    "shortDisplayName": "Richmond"
+  },
+  "richmond": {
+    "id": "257",
+    "displayName": "Richmond Spiders",
+    "location": "Richmond",
+    "name": "Spiders",
+    "abbreviation": "RICH",
+    "shortDisplayName": "Richmond"
+  },
+  "spiders": {
+    "id": "257",
+    "displayName": "Richmond Spiders",
+    "location": "Richmond",
+    "name": "Spiders",
+    "abbreviation": "RICH",
+    "shortDisplayName": "Richmond"
+  },
+  "rich": {
+    "id": "257",
+    "displayName": "Richmond Spiders",
+    "location": "Richmond",
+    "name": "Spiders",
+    "abbreviation": "RICH",
+    "shortDisplayName": "Richmond"
+  },
+  "rutgers scarlet knights": {
+    "id": "164",
+    "displayName": "Rutgers Scarlet Knights",
+    "location": "Rutgers",
+    "name": "Scarlet Knights",
+    "abbreviation": "RUTG",
+    "shortDisplayName": "Rutgers"
+  },
+  "rutgers": {
+    "id": "164",
+    "displayName": "Rutgers Scarlet Knights",
+    "location": "Rutgers",
+    "name": "Scarlet Knights",
+    "abbreviation": "RUTG",
+    "shortDisplayName": "Rutgers"
+  },
+  "scarlet knights": {
+    "id": "164",
+    "displayName": "Rutgers Scarlet Knights",
+    "location": "Rutgers",
+    "name": "Scarlet Knights",
+    "abbreviation": "RUTG",
+    "shortDisplayName": "Rutgers"
+  },
+  "rutg": {
+    "id": "164",
+    "displayName": "Rutgers Scarlet Knights",
+    "location": "Rutgers",
+    "name": "Scarlet Knights",
+    "abbreviation": "RUTG",
+    "shortDisplayName": "Rutgers"
+  },
+  "sacramento st hornets": {
+    "id": "16",
+    "displayName": "Sacramento State Hornets",
+    "location": "Sacramento State",
+    "name": "Hornets",
+    "abbreviation": "SAC",
+    "shortDisplayName": "Sacramento St"
+  },
+  "sacramento st": {
+    "id": "16",
+    "displayName": "Sacramento State Hornets",
+    "location": "Sacramento State",
+    "name": "Hornets",
+    "abbreviation": "SAC",
+    "shortDisplayName": "Sacramento St"
+  },
+  "sac": {
+    "id": "16",
+    "displayName": "Sacramento State Hornets",
+    "location": "Sacramento State",
+    "name": "Hornets",
+    "abbreviation": "SAC",
+    "shortDisplayName": "Sacramento St"
+  },
+  "sacramento state hornets": {
+    "id": "16",
+    "displayName": "Sacramento State Hornets",
+    "location": "Sacramento State",
+    "name": "Hornets",
+    "abbreviation": "SAC",
+    "shortDisplayName": "Sacramento St"
+  },
+  "sacramento state": {
+    "id": "16",
+    "displayName": "Sacramento State Hornets",
+    "location": "Sacramento State",
+    "name": "Hornets",
+    "abbreviation": "SAC",
+    "shortDisplayName": "Sacramento St"
+  },
+  "saint louis billikens": {
+    "id": "139",
+    "displayName": "Saint Louis Billikens",
+    "location": "Saint Louis",
+    "name": "Billikens",
+    "abbreviation": "SLU",
+    "shortDisplayName": "Saint Louis"
+  },
+  "saint louis": {
+    "id": "139",
+    "displayName": "Saint Louis Billikens",
+    "location": "Saint Louis",
+    "name": "Billikens",
+    "abbreviation": "SLU",
+    "shortDisplayName": "Saint Louis"
+  },
+  "billikens": {
+    "id": "139",
+    "displayName": "Saint Louis Billikens",
+    "location": "Saint Louis",
+    "name": "Billikens",
+    "abbreviation": "SLU",
+    "shortDisplayName": "Saint Louis"
+  },
+  "slu": {
+    "id": "139",
+    "displayName": "Saint Louis Billikens",
+    "location": "Saint Louis",
+    "name": "Billikens",
+    "abbreviation": "SLU",
+    "shortDisplayName": "Saint Louis"
+  },
+  "san diego st aztecs": {
+    "id": "21",
+    "displayName": "San Diego State Aztecs",
+    "location": "San Diego State",
+    "name": "Aztecs",
+    "abbreviation": "SDSU",
+    "shortDisplayName": "San Diego St"
+  },
+  "san diego st": {
+    "id": "21",
+    "displayName": "San Diego State Aztecs",
+    "location": "San Diego State",
+    "name": "Aztecs",
+    "abbreviation": "SDSU",
+    "shortDisplayName": "San Diego St"
+  },
+  "aztecs": {
+    "id": "21",
+    "displayName": "San Diego State Aztecs",
+    "location": "San Diego State",
+    "name": "Aztecs",
+    "abbreviation": "SDSU",
+    "shortDisplayName": "San Diego St"
+  },
+  "sdsu": {
+    "id": "21",
+    "displayName": "San Diego State Aztecs",
+    "location": "San Diego State",
+    "name": "Aztecs",
+    "abbreviation": "SDSU",
+    "shortDisplayName": "San Diego St"
+  },
+  "san diego state aztecs": {
+    "id": "21",
+    "displayName": "San Diego State Aztecs",
+    "location": "San Diego State",
+    "name": "Aztecs",
+    "abbreviation": "SDSU",
+    "shortDisplayName": "San Diego St"
+  },
+  "san diego state": {
+    "id": "21",
+    "displayName": "San Diego State Aztecs",
+    "location": "San Diego State",
+    "name": "Aztecs",
+    "abbreviation": "SDSU",
+    "shortDisplayName": "San Diego St"
+  },
+  "san diego toreros": {
+    "id": "301",
+    "displayName": "San Diego Toreros",
+    "location": "San Diego",
+    "name": "Toreros",
+    "abbreviation": "USD",
+    "shortDisplayName": "San Diego"
+  },
+  "san diego": {
+    "id": "301",
+    "displayName": "San Diego Toreros",
+    "location": "San Diego",
+    "name": "Toreros",
+    "abbreviation": "USD",
+    "shortDisplayName": "San Diego"
+  },
+  "toreros": {
+    "id": "301",
+    "displayName": "San Diego Toreros",
+    "location": "San Diego",
+    "name": "Toreros",
+    "abbreviation": "USD",
+    "shortDisplayName": "San Diego"
+  },
+  "usd": {
+    "id": "301",
+    "displayName": "San Diego Toreros",
+    "location": "San Diego",
+    "name": "Toreros",
+    "abbreviation": "USD",
+    "shortDisplayName": "San Diego"
+  },
+  "san jos\u00e9 st spartans": {
+    "id": "23",
+    "displayName": "San Jos\u00e9 State Spartans",
+    "location": "San Jos\u00e9 State",
+    "name": "Spartans",
+    "abbreviation": "SJSU",
+    "shortDisplayName": "San Jos\u00e9 St"
+  },
+  "san jos\u00e9 st": {
+    "id": "23",
+    "displayName": "San Jos\u00e9 State Spartans",
+    "location": "San Jos\u00e9 State",
+    "name": "Spartans",
+    "abbreviation": "SJSU",
+    "shortDisplayName": "San Jos\u00e9 St"
+  },
+  "sjsu": {
+    "id": "23",
+    "displayName": "San Jos\u00e9 State Spartans",
+    "location": "San Jos\u00e9 State",
+    "name": "Spartans",
+    "abbreviation": "SJSU",
+    "shortDisplayName": "San Jos\u00e9 St"
+  },
+  "san jos\u00e9 state spartans": {
+    "id": "23",
+    "displayName": "San Jos\u00e9 State Spartans",
+    "location": "San Jos\u00e9 State",
+    "name": "Spartans",
+    "abbreviation": "SJSU",
+    "shortDisplayName": "San Jos\u00e9 St"
+  },
+  "san jos\u00e9 state": {
+    "id": "23",
+    "displayName": "San Jos\u00e9 State Spartans",
+    "location": "San Jos\u00e9 State",
+    "name": "Spartans",
+    "abbreviation": "SJSU",
+    "shortDisplayName": "San Jos\u00e9 St"
+  },
+  "south alabama jaguars": {
+    "id": "6",
+    "displayName": "South Alabama Jaguars",
+    "location": "South Alabama",
+    "name": "Jaguars",
+    "abbreviation": "USA",
+    "shortDisplayName": "South Alabama"
+  },
+  "south alabama": {
+    "id": "6",
+    "displayName": "South Alabama Jaguars",
+    "location": "South Alabama",
+    "name": "Jaguars",
+    "abbreviation": "USA",
+    "shortDisplayName": "South Alabama"
+  },
+  "usa": {
+    "id": "6",
+    "displayName": "South Alabama Jaguars",
+    "location": "South Alabama",
+    "name": "Jaguars",
+    "abbreviation": "USA",
+    "shortDisplayName": "South Alabama"
+  },
+  "south dakota coyotes": {
+    "id": "233",
+    "displayName": "South Dakota Coyotes",
+    "location": "South Dakota",
+    "name": "Coyotes",
+    "abbreviation": "SDAK",
+    "shortDisplayName": "South Dakota"
+  },
+  "south dakota": {
+    "id": "233",
+    "displayName": "South Dakota Coyotes",
+    "location": "South Dakota",
+    "name": "Coyotes",
+    "abbreviation": "SDAK",
+    "shortDisplayName": "South Dakota"
+  },
+  "coyotes": {
+    "id": "233",
+    "displayName": "South Dakota Coyotes",
+    "location": "South Dakota",
+    "name": "Coyotes",
+    "abbreviation": "SDAK",
+    "shortDisplayName": "South Dakota"
+  },
+  "sdak": {
+    "id": "233",
+    "displayName": "South Dakota Coyotes",
+    "location": "South Dakota",
+    "name": "Coyotes",
+    "abbreviation": "SDAK",
+    "shortDisplayName": "South Dakota"
+  },
+  "south florida bulls": {
+    "id": "58",
+    "displayName": "South Florida Bulls",
+    "location": "South Florida",
+    "name": "Bulls",
+    "abbreviation": "USF",
+    "shortDisplayName": "South Florida"
+  },
+  "south florida": {
+    "id": "58",
+    "displayName": "South Florida Bulls",
+    "location": "South Florida",
+    "name": "Bulls",
+    "abbreviation": "USF",
+    "shortDisplayName": "South Florida"
+  },
+  "usf": {
+    "id": "58",
+    "displayName": "South Florida Bulls",
+    "location": "South Florida",
+    "name": "Bulls",
+    "abbreviation": "USF",
+    "shortDisplayName": "South Florida"
+  },
+  "southern illinois salukis": {
+    "id": "79",
+    "displayName": "Southern Illinois Salukis",
+    "location": "Southern Illinois",
+    "name": "Salukis",
+    "abbreviation": "SIU",
+    "shortDisplayName": "S Illinois"
+  },
+  "southern illinois": {
+    "id": "79",
+    "displayName": "Southern Illinois Salukis",
+    "location": "Southern Illinois",
+    "name": "Salukis",
+    "abbreviation": "SIU",
+    "shortDisplayName": "S Illinois"
+  },
+  "salukis": {
+    "id": "79",
+    "displayName": "Southern Illinois Salukis",
+    "location": "Southern Illinois",
+    "name": "Salukis",
+    "abbreviation": "SIU",
+    "shortDisplayName": "S Illinois"
+  },
+  "s illinois": {
+    "id": "79",
+    "displayName": "Southern Illinois Salukis",
+    "location": "Southern Illinois",
+    "name": "Salukis",
+    "abbreviation": "SIU",
+    "shortDisplayName": "S Illinois"
+  },
+  "siu": {
+    "id": "79",
+    "displayName": "Southern Illinois Salukis",
+    "location": "Southern Illinois",
+    "name": "Salukis",
+    "abbreviation": "SIU",
+    "shortDisplayName": "S Illinois"
+  },
+  "southern utah thunderbirds": {
+    "id": "253",
+    "displayName": "Southern Utah Thunderbirds",
+    "location": "Southern Utah",
+    "name": "Thunderbirds",
+    "abbreviation": "SUU",
+    "shortDisplayName": "Southern Utah"
+  },
+  "southern utah": {
+    "id": "253",
+    "displayName": "Southern Utah Thunderbirds",
+    "location": "Southern Utah",
+    "name": "Thunderbirds",
+    "abbreviation": "SUU",
+    "shortDisplayName": "Southern Utah"
+  },
+  "thunderbirds": {
+    "id": "253",
+    "displayName": "Southern Utah Thunderbirds",
+    "location": "Southern Utah",
+    "name": "Thunderbirds",
+    "abbreviation": "SUU",
+    "shortDisplayName": "Southern Utah"
+  },
+  "suu": {
+    "id": "253",
+    "displayName": "Southern Utah Thunderbirds",
+    "location": "Southern Utah",
+    "name": "Thunderbirds",
+    "abbreviation": "SUU",
+    "shortDisplayName": "Southern Utah"
+  },
+  "st bonaventure bonnies": {
+    "id": "179",
+    "displayName": "St. Bonaventure Bonnies",
+    "location": "St. Bonaventure",
+    "name": "Bonnies",
+    "abbreviation": "SBU",
+    "shortDisplayName": "St Bonaventure"
+  },
+  "st bonaventure": {
+    "id": "179",
+    "displayName": "St. Bonaventure Bonnies",
+    "location": "St. Bonaventure",
+    "name": "Bonnies",
+    "abbreviation": "SBU",
+    "shortDisplayName": "St Bonaventure"
+  },
+  "bonnies": {
+    "id": "179",
+    "displayName": "St. Bonaventure Bonnies",
+    "location": "St. Bonaventure",
+    "name": "Bonnies",
+    "abbreviation": "SBU",
+    "shortDisplayName": "St Bonaventure"
+  },
+  "sbu": {
+    "id": "179",
+    "displayName": "St. Bonaventure Bonnies",
+    "location": "St. Bonaventure",
+    "name": "Bonnies",
+    "abbreviation": "SBU",
+    "shortDisplayName": "St Bonaventure"
+  },
+  "st. bonaventure bonnies": {
+    "id": "179",
+    "displayName": "St. Bonaventure Bonnies",
+    "location": "St. Bonaventure",
+    "name": "Bonnies",
+    "abbreviation": "SBU",
+    "shortDisplayName": "St Bonaventure"
+  },
+  "st. bonaventure": {
+    "id": "179",
+    "displayName": "St. Bonaventure Bonnies",
+    "location": "St. Bonaventure",
+    "name": "Bonnies",
+    "abbreviation": "SBU",
+    "shortDisplayName": "St Bonaventure"
+  },
+  "stanford cardinal": {
+    "id": "24",
+    "displayName": "Stanford Cardinal",
+    "location": "Stanford",
+    "name": "Cardinal",
+    "abbreviation": "STAN",
+    "shortDisplayName": "Stanford"
+  },
+  "stanford": {
+    "id": "24",
+    "displayName": "Stanford Cardinal",
+    "location": "Stanford",
+    "name": "Cardinal",
+    "abbreviation": "STAN",
+    "shortDisplayName": "Stanford"
+  },
+  "cardinal": {
+    "id": "24",
+    "displayName": "Stanford Cardinal",
+    "location": "Stanford",
+    "name": "Cardinal",
+    "abbreviation": "STAN",
+    "shortDisplayName": "Stanford"
+  },
+  "stan": {
+    "id": "24",
+    "displayName": "Stanford Cardinal",
+    "location": "Stanford",
+    "name": "Cardinal",
+    "abbreviation": "STAN",
+    "shortDisplayName": "Stanford"
+  },
+  "stetson hatters": {
+    "id": "56",
+    "displayName": "Stetson Hatters",
+    "location": "Stetson",
+    "name": "Hatters",
+    "abbreviation": "STET",
+    "shortDisplayName": "Stetson"
+  },
+  "stetson": {
+    "id": "56",
+    "displayName": "Stetson Hatters",
+    "location": "Stetson",
+    "name": "Hatters",
+    "abbreviation": "STET",
+    "shortDisplayName": "Stetson"
+  },
+  "hatters": {
+    "id": "56",
+    "displayName": "Stetson Hatters",
+    "location": "Stetson",
+    "name": "Hatters",
+    "abbreviation": "STET",
+    "shortDisplayName": "Stetson"
+  },
+  "stet": {
+    "id": "56",
+    "displayName": "Stetson Hatters",
+    "location": "Stetson",
+    "name": "Hatters",
+    "abbreviation": "STET",
+    "shortDisplayName": "Stetson"
+  },
+  "stonehill skyhawks": {
+    "id": "284",
+    "displayName": "Stonehill Skyhawks",
+    "location": "Stonehill",
+    "name": "Skyhawks",
+    "abbreviation": "STO",
+    "shortDisplayName": "Stonehill"
+  },
+  "stonehill": {
+    "id": "284",
+    "displayName": "Stonehill Skyhawks",
+    "location": "Stonehill",
+    "name": "Skyhawks",
+    "abbreviation": "STO",
+    "shortDisplayName": "Stonehill"
+  },
+  "skyhawks": {
+    "id": "284",
+    "displayName": "Stonehill Skyhawks",
+    "location": "Stonehill",
+    "name": "Skyhawks",
+    "abbreviation": "STO",
+    "shortDisplayName": "Stonehill"
+  },
+  "sto": {
+    "id": "284",
+    "displayName": "Stonehill Skyhawks",
+    "location": "Stonehill",
+    "name": "Skyhawks",
+    "abbreviation": "STO",
+    "shortDisplayName": "Stonehill"
+  },
+  "syracuse orange": {
+    "id": "183",
+    "displayName": "Syracuse Orange",
+    "location": "Syracuse",
+    "name": "Orange",
+    "abbreviation": "SYR",
+    "shortDisplayName": "Syracuse"
+  },
+  "syracuse": {
+    "id": "183",
+    "displayName": "Syracuse Orange",
+    "location": "Syracuse",
+    "name": "Orange",
+    "abbreviation": "SYR",
+    "shortDisplayName": "Syracuse"
+  },
+  "orange": {
+    "id": "183",
+    "displayName": "Syracuse Orange",
+    "location": "Syracuse",
+    "name": "Orange",
+    "abbreviation": "SYR",
+    "shortDisplayName": "Syracuse"
+  },
+  "syr": {
+    "id": "183",
+    "displayName": "Syracuse Orange",
+    "location": "Syracuse",
+    "name": "Orange",
+    "abbreviation": "SYR",
+    "shortDisplayName": "Syracuse"
+  },
+  "temple owls": {
+    "id": "218",
+    "displayName": "Temple Owls",
+    "location": "Temple",
+    "name": "Owls",
+    "abbreviation": "TEM",
+    "shortDisplayName": "Temple"
+  },
+  "temple": {
+    "id": "218",
+    "displayName": "Temple Owls",
+    "location": "Temple",
+    "name": "Owls",
+    "abbreviation": "TEM",
+    "shortDisplayName": "Temple"
+  },
+  "tem": {
+    "id": "218",
+    "displayName": "Temple Owls",
+    "location": "Temple",
+    "name": "Owls",
+    "abbreviation": "TEM",
+    "shortDisplayName": "Temple"
+  },
+  "texas aandm aggies": {
+    "id": "245",
+    "displayName": "Texas A&M Aggies",
+    "location": "Texas A&M",
+    "name": "Aggies",
+    "abbreviation": "TA&M",
+    "shortDisplayName": "Texas A&M"
+  },
+  "texas aandm": {
+    "id": "245",
+    "displayName": "Texas A&M Aggies",
+    "location": "Texas A&M",
+    "name": "Aggies",
+    "abbreviation": "TA&M",
+    "shortDisplayName": "Texas A&M"
+  },
+  "ta&m": {
+    "id": "245",
+    "displayName": "Texas A&M Aggies",
+    "location": "Texas A&M",
+    "name": "Aggies",
+    "abbreviation": "TA&M",
+    "shortDisplayName": "Texas A&M"
+  },
+  "texas a&m aggies": {
+    "id": "245",
+    "displayName": "Texas A&M Aggies",
+    "location": "Texas A&M",
+    "name": "Aggies",
+    "abbreviation": "TA&M",
+    "shortDisplayName": "Texas A&M"
+  },
+  "texas a&m": {
+    "id": "245",
+    "displayName": "Texas A&M Aggies",
+    "location": "Texas A&M",
+    "name": "Aggies",
+    "abbreviation": "TA&M",
+    "shortDisplayName": "Texas A&M"
+  },
+  "texas aandm-corpus christi islanders": {
+    "id": "357",
+    "displayName": "Texas A&M-Corpus Christi Islanders",
+    "location": "Texas A&M-Corpus Christi",
+    "name": "Islanders",
+    "abbreviation": "AMCC",
+    "shortDisplayName": "Texas A&M-CC"
+  },
+  "texas aandm-corpus christi": {
+    "id": "357",
+    "displayName": "Texas A&M-Corpus Christi Islanders",
+    "location": "Texas A&M-Corpus Christi",
+    "name": "Islanders",
+    "abbreviation": "AMCC",
+    "shortDisplayName": "Texas A&M-CC"
+  },
+  "islanders": {
+    "id": "357",
+    "displayName": "Texas A&M-Corpus Christi Islanders",
+    "location": "Texas A&M-Corpus Christi",
+    "name": "Islanders",
+    "abbreviation": "AMCC",
+    "shortDisplayName": "Texas A&M-CC"
+  },
+  "texas aandm-cc": {
+    "id": "357",
+    "displayName": "Texas A&M-Corpus Christi Islanders",
+    "location": "Texas A&M-Corpus Christi",
+    "name": "Islanders",
+    "abbreviation": "AMCC",
+    "shortDisplayName": "Texas A&M-CC"
+  },
+  "amcc": {
+    "id": "357",
+    "displayName": "Texas A&M-Corpus Christi Islanders",
+    "location": "Texas A&M-Corpus Christi",
+    "name": "Islanders",
+    "abbreviation": "AMCC",
+    "shortDisplayName": "Texas A&M-CC"
+  },
+  "texas a&m-corpus christi islanders": {
+    "id": "357",
+    "displayName": "Texas A&M-Corpus Christi Islanders",
+    "location": "Texas A&M-Corpus Christi",
+    "name": "Islanders",
+    "abbreviation": "AMCC",
+    "shortDisplayName": "Texas A&M-CC"
+  },
+  "texas a&m-corpus christi": {
+    "id": "357",
+    "displayName": "Texas A&M-Corpus Christi Islanders",
+    "location": "Texas A&M-Corpus Christi",
+    "name": "Islanders",
+    "abbreviation": "AMCC",
+    "shortDisplayName": "Texas A&M-CC"
+  },
+  "texas longhorns": {
+    "id": "251",
+    "displayName": "Texas Longhorns",
+    "location": "Texas",
+    "name": "Longhorns",
+    "abbreviation": "TEX",
+    "shortDisplayName": "Texas"
+  },
+  "texas": {
+    "id": "251",
+    "displayName": "Texas Longhorns",
+    "location": "Texas",
+    "name": "Longhorns",
+    "abbreviation": "TEX",
+    "shortDisplayName": "Texas"
+  },
+  "longhorns": {
+    "id": "251",
+    "displayName": "Texas Longhorns",
+    "location": "Texas",
+    "name": "Longhorns",
+    "abbreviation": "TEX",
+    "shortDisplayName": "Texas"
+  },
+  "tex": {
+    "id": "251",
+    "displayName": "Texas Longhorns",
+    "location": "Texas",
+    "name": "Longhorns",
+    "abbreviation": "TEX",
+    "shortDisplayName": "Texas"
+  },
+  "texas st bobcats": {
+    "id": "326",
+    "displayName": "Texas State Bobcats",
+    "location": "Texas State",
+    "name": "Bobcats",
+    "abbreviation": "TXST",
+    "shortDisplayName": "Texas St"
+  },
+  "texas st": {
+    "id": "326",
+    "displayName": "Texas State Bobcats",
+    "location": "Texas State",
+    "name": "Bobcats",
+    "abbreviation": "TXST",
+    "shortDisplayName": "Texas St"
+  },
+  "txst": {
+    "id": "326",
+    "displayName": "Texas State Bobcats",
+    "location": "Texas State",
+    "name": "Bobcats",
+    "abbreviation": "TXST",
+    "shortDisplayName": "Texas St"
+  },
+  "texas state bobcats": {
+    "id": "326",
+    "displayName": "Texas State Bobcats",
+    "location": "Texas State",
+    "name": "Bobcats",
+    "abbreviation": "TXST",
+    "shortDisplayName": "Texas St"
+  },
+  "texas state": {
+    "id": "326",
+    "displayName": "Texas State Bobcats",
+    "location": "Texas State",
+    "name": "Bobcats",
+    "abbreviation": "TXST",
+    "shortDisplayName": "Texas St"
+  },
+  "towson tigers": {
+    "id": "119",
+    "displayName": "Towson Tigers",
+    "location": "Towson",
+    "name": "Tigers",
+    "abbreviation": "TOW",
+    "shortDisplayName": "Towson"
+  },
+  "towson": {
+    "id": "119",
+    "displayName": "Towson Tigers",
+    "location": "Towson",
+    "name": "Tigers",
+    "abbreviation": "TOW",
+    "shortDisplayName": "Towson"
+  },
+  "tow": {
+    "id": "119",
+    "displayName": "Towson Tigers",
+    "location": "Towson",
+    "name": "Tigers",
+    "abbreviation": "TOW",
+    "shortDisplayName": "Towson"
+  },
+  "tulsa golden hurricane": {
+    "id": "202",
+    "displayName": "Tulsa Golden Hurricane",
+    "location": "Tulsa",
+    "name": "Golden Hurricane",
+    "abbreviation": "TLSA",
+    "shortDisplayName": "Tulsa"
+  },
+  "tulsa": {
+    "id": "202",
+    "displayName": "Tulsa Golden Hurricane",
+    "location": "Tulsa",
+    "name": "Golden Hurricane",
+    "abbreviation": "TLSA",
+    "shortDisplayName": "Tulsa"
+  },
+  "golden hurricane": {
+    "id": "202",
+    "displayName": "Tulsa Golden Hurricane",
+    "location": "Tulsa",
+    "name": "Golden Hurricane",
+    "abbreviation": "TLSA",
+    "shortDisplayName": "Tulsa"
+  },
+  "tlsa": {
+    "id": "202",
+    "displayName": "Tulsa Golden Hurricane",
+    "location": "Tulsa",
+    "name": "Golden Hurricane",
+    "abbreviation": "TLSA",
+    "shortDisplayName": "Tulsa"
+  },
+  "uab blazers": {
+    "id": "5",
+    "displayName": "UAB Blazers",
+    "location": "UAB",
+    "name": "Blazers",
+    "abbreviation": "UAB",
+    "shortDisplayName": "UAB"
+  },
+  "uab": {
+    "id": "5",
+    "displayName": "UAB Blazers",
+    "location": "UAB",
+    "name": "Blazers",
+    "abbreviation": "UAB",
+    "shortDisplayName": "UAB"
+  },
+  "blazers": {
+    "id": "5",
+    "displayName": "UAB Blazers",
+    "location": "UAB",
+    "name": "Blazers",
+    "abbreviation": "UAB",
+    "shortDisplayName": "UAB"
+  },
+  "ualbany great danes": {
+    "id": "399",
+    "displayName": "UAlbany Great Danes",
+    "location": "UAlbany",
+    "name": "Great Danes",
+    "abbreviation": "UALB",
+    "shortDisplayName": "UAlbany"
+  },
+  "ualbany": {
+    "id": "399",
+    "displayName": "UAlbany Great Danes",
+    "location": "UAlbany",
+    "name": "Great Danes",
+    "abbreviation": "UALB",
+    "shortDisplayName": "UAlbany"
+  },
+  "great danes": {
+    "id": "399",
+    "displayName": "UAlbany Great Danes",
+    "location": "UAlbany",
+    "name": "Great Danes",
+    "abbreviation": "UALB",
+    "shortDisplayName": "UAlbany"
+  },
+  "ualb": {
+    "id": "399",
+    "displayName": "UAlbany Great Danes",
+    "location": "UAlbany",
+    "name": "Great Danes",
+    "abbreviation": "UALB",
+    "shortDisplayName": "UAlbany"
+  },
+  "uc davis aggies": {
+    "id": "302",
+    "displayName": "UC Davis Aggies",
+    "location": "UC Davis",
+    "name": "Aggies",
+    "abbreviation": "UCD",
+    "shortDisplayName": "UC Davis"
+  },
+  "uc davis": {
+    "id": "302",
+    "displayName": "UC Davis Aggies",
+    "location": "UC Davis",
+    "name": "Aggies",
+    "abbreviation": "UCD",
+    "shortDisplayName": "UC Davis"
+  },
+  "ucd": {
+    "id": "302",
+    "displayName": "UC Davis Aggies",
+    "location": "UC Davis",
+    "name": "Aggies",
+    "abbreviation": "UCD",
+    "shortDisplayName": "UC Davis"
+  },
+  "uc irvine anteaters": {
+    "id": "300",
+    "displayName": "UC Irvine Anteaters",
+    "location": "UC Irvine",
+    "name": "Anteaters",
+    "abbreviation": "UCI",
+    "shortDisplayName": "UC Irvine"
+  },
+  "uc irvine": {
+    "id": "300",
+    "displayName": "UC Irvine Anteaters",
+    "location": "UC Irvine",
+    "name": "Anteaters",
+    "abbreviation": "UCI",
+    "shortDisplayName": "UC Irvine"
+  },
+  "anteaters": {
+    "id": "300",
+    "displayName": "UC Irvine Anteaters",
+    "location": "UC Irvine",
+    "name": "Anteaters",
+    "abbreviation": "UCI",
+    "shortDisplayName": "UC Irvine"
+  },
+  "uci": {
+    "id": "300",
+    "displayName": "UC Irvine Anteaters",
+    "location": "UC Irvine",
+    "name": "Anteaters",
+    "abbreviation": "UCI",
+    "shortDisplayName": "UC Irvine"
+  },
+  "uc riverside highlanders": {
+    "id": "27",
+    "displayName": "UC Riverside Highlanders",
+    "location": "UC Riverside",
+    "name": "Highlanders",
+    "abbreviation": "UCR",
+    "shortDisplayName": "UC Riverside"
+  },
+  "uc riverside": {
+    "id": "27",
+    "displayName": "UC Riverside Highlanders",
+    "location": "UC Riverside",
+    "name": "Highlanders",
+    "abbreviation": "UCR",
+    "shortDisplayName": "UC Riverside"
+  },
+  "highlanders": {
+    "id": "27",
+    "displayName": "UC Riverside Highlanders",
+    "location": "UC Riverside",
+    "name": "Highlanders",
+    "abbreviation": "UCR",
+    "shortDisplayName": "UC Riverside"
+  },
+  "ucr": {
+    "id": "27",
+    "displayName": "UC Riverside Highlanders",
+    "location": "UC Riverside",
+    "name": "Highlanders",
+    "abbreviation": "UCR",
+    "shortDisplayName": "UC Riverside"
+  },
+  "uc san diego tritons": {
+    "id": "28",
+    "displayName": "UC San Diego Tritons",
+    "location": "UC San Diego",
+    "name": "Tritons",
+    "abbreviation": "UCSD",
+    "shortDisplayName": "UC San Diego"
+  },
+  "uc san diego": {
+    "id": "28",
+    "displayName": "UC San Diego Tritons",
+    "location": "UC San Diego",
+    "name": "Tritons",
+    "abbreviation": "UCSD",
+    "shortDisplayName": "UC San Diego"
+  },
+  "tritons": {
+    "id": "28",
+    "displayName": "UC San Diego Tritons",
+    "location": "UC San Diego",
+    "name": "Tritons",
+    "abbreviation": "UCSD",
+    "shortDisplayName": "UC San Diego"
+  },
+  "ucsd": {
+    "id": "28",
+    "displayName": "UC San Diego Tritons",
+    "location": "UC San Diego",
+    "name": "Tritons",
+    "abbreviation": "UCSD",
+    "shortDisplayName": "UC San Diego"
+  },
+  "ucf knights": {
+    "id": "2116",
+    "displayName": "UCF Knights",
+    "location": "UCF",
+    "name": "Knights",
+    "abbreviation": "UCF",
+    "shortDisplayName": "UCF"
+  },
+  "ucf": {
+    "id": "2116",
+    "displayName": "UCF Knights",
+    "location": "UCF",
+    "name": "Knights",
+    "abbreviation": "UCF",
+    "shortDisplayName": "UCF"
+  },
+  "ucla bruins": {
+    "id": "26",
+    "displayName": "UCLA Bruins",
+    "location": "UCLA",
+    "name": "Bruins",
+    "abbreviation": "UCLA",
+    "shortDisplayName": "UCLA"
+  },
+  "ucla": {
+    "id": "26",
+    "displayName": "UCLA Bruins",
+    "location": "UCLA",
+    "name": "Bruins",
+    "abbreviation": "UCLA",
+    "shortDisplayName": "UCLA"
+  },
+  "uconn huskies": {
+    "id": "41",
+    "displayName": "UConn Huskies",
+    "location": "UConn",
+    "name": "Huskies",
+    "abbreviation": "CONN",
+    "shortDisplayName": "UConn"
+  },
+  "uconn": {
+    "id": "41",
+    "displayName": "UConn Huskies",
+    "location": "UConn",
+    "name": "Huskies",
+    "abbreviation": "CONN",
+    "shortDisplayName": "UConn"
+  },
+  "conn": {
+    "id": "41",
+    "displayName": "UConn Huskies",
+    "location": "UConn",
+    "name": "Huskies",
+    "abbreviation": "CONN",
+    "shortDisplayName": "UConn"
+  },
+  "uic flames": {
+    "id": "82",
+    "displayName": "UIC Flames",
+    "location": "UIC",
+    "name": "Flames",
+    "abbreviation": "UIC",
+    "shortDisplayName": "UIC"
+  },
+  "uic": {
+    "id": "82",
+    "displayName": "UIC Flames",
+    "location": "UIC",
+    "name": "Flames",
+    "abbreviation": "UIC",
+    "shortDisplayName": "UIC"
+  },
+  "flames": {
+    "id": "82",
+    "displayName": "UIC Flames",
+    "location": "UIC",
+    "name": "Flames",
+    "abbreviation": "UIC",
+    "shortDisplayName": "UIC"
+  },
+  "unc wilmington seahawks": {
+    "id": "350",
+    "displayName": "UNC Wilmington Seahawks",
+    "location": "UNC Wilmington",
+    "name": "Seahawks",
+    "abbreviation": "UNCW",
+    "shortDisplayName": "UNC Wilmington"
+  },
+  "unc wilmington": {
+    "id": "350",
+    "displayName": "UNC Wilmington Seahawks",
+    "location": "UNC Wilmington",
+    "name": "Seahawks",
+    "abbreviation": "UNCW",
+    "shortDisplayName": "UNC Wilmington"
+  },
+  "seahawks": {
+    "id": "350",
+    "displayName": "UNC Wilmington Seahawks",
+    "location": "UNC Wilmington",
+    "name": "Seahawks",
+    "abbreviation": "UNCW",
+    "shortDisplayName": "UNC Wilmington"
+  },
+  "uncw": {
+    "id": "350",
+    "displayName": "UNC Wilmington Seahawks",
+    "location": "UNC Wilmington",
+    "name": "Seahawks",
+    "abbreviation": "UNCW",
+    "shortDisplayName": "UNC Wilmington"
+  },
+  "usc trojans": {
+    "id": "30",
+    "displayName": "USC Trojans",
+    "location": "USC",
+    "name": "Trojans",
+    "abbreviation": "USC",
+    "shortDisplayName": "USC"
+  },
+  "usc": {
+    "id": "30",
+    "displayName": "USC Trojans",
+    "location": "USC",
+    "name": "Trojans",
+    "abbreviation": "USC",
+    "shortDisplayName": "USC"
+  },
+  "ut arlington mavericks": {
+    "id": "250",
+    "displayName": "UT Arlington Mavericks",
+    "location": "UT Arlington",
+    "name": "Mavericks",
+    "abbreviation": "UTA",
+    "shortDisplayName": "UT Arlington"
+  },
+  "ut arlington": {
+    "id": "250",
+    "displayName": "UT Arlington Mavericks",
+    "location": "UT Arlington",
+    "name": "Mavericks",
+    "abbreviation": "UTA",
+    "shortDisplayName": "UT Arlington"
+  },
+  "mavericks": {
+    "id": "250",
+    "displayName": "UT Arlington Mavericks",
+    "location": "UT Arlington",
+    "name": "Mavericks",
+    "abbreviation": "UTA",
+    "shortDisplayName": "UT Arlington"
+  },
+  "uta": {
+    "id": "250",
+    "displayName": "UT Arlington Mavericks",
+    "location": "UT Arlington",
+    "name": "Mavericks",
+    "abbreviation": "UTA",
+    "shortDisplayName": "UT Arlington"
+  },
+  "ut rio grande valley vaqueros": {
+    "id": "292",
+    "displayName": "UT Rio Grande Valley Vaqueros",
+    "location": "UT Rio Grande Valley",
+    "name": "Vaqueros",
+    "abbreviation": "RGV",
+    "shortDisplayName": "UT Rio Grande"
+  },
+  "ut rio grande valley": {
+    "id": "292",
+    "displayName": "UT Rio Grande Valley Vaqueros",
+    "location": "UT Rio Grande Valley",
+    "name": "Vaqueros",
+    "abbreviation": "RGV",
+    "shortDisplayName": "UT Rio Grande"
+  },
+  "vaqueros": {
+    "id": "292",
+    "displayName": "UT Rio Grande Valley Vaqueros",
+    "location": "UT Rio Grande Valley",
+    "name": "Vaqueros",
+    "abbreviation": "RGV",
+    "shortDisplayName": "UT Rio Grande"
+  },
+  "ut rio grande": {
+    "id": "292",
+    "displayName": "UT Rio Grande Valley Vaqueros",
+    "location": "UT Rio Grande Valley",
+    "name": "Vaqueros",
+    "abbreviation": "RGV",
+    "shortDisplayName": "UT Rio Grande"
+  },
+  "rgv": {
+    "id": "292",
+    "displayName": "UT Rio Grande Valley Vaqueros",
+    "location": "UT Rio Grande Valley",
+    "name": "Vaqueros",
+    "abbreviation": "RGV",
+    "shortDisplayName": "UT Rio Grande"
+  },
+  "utah st aggies": {
+    "id": "328",
+    "displayName": "Utah State Aggies",
+    "location": "Utah State",
+    "name": "Aggies",
+    "abbreviation": "USU",
+    "shortDisplayName": "Utah State"
+  },
+  "utah st": {
+    "id": "328",
+    "displayName": "Utah State Aggies",
+    "location": "Utah State",
+    "name": "Aggies",
+    "abbreviation": "USU",
+    "shortDisplayName": "Utah State"
+  },
+  "usu": {
+    "id": "328",
+    "displayName": "Utah State Aggies",
+    "location": "Utah State",
+    "name": "Aggies",
+    "abbreviation": "USU",
+    "shortDisplayName": "Utah State"
+  },
+  "utah state aggies": {
+    "id": "328",
+    "displayName": "Utah State Aggies",
+    "location": "Utah State",
+    "name": "Aggies",
+    "abbreviation": "USU",
+    "shortDisplayName": "Utah State"
+  },
+  "utah state": {
+    "id": "328",
+    "displayName": "Utah State Aggies",
+    "location": "Utah State",
+    "name": "Aggies",
+    "abbreviation": "USU",
+    "shortDisplayName": "Utah State"
+  },
+  "utah utes": {
+    "id": "254",
+    "displayName": "Utah Utes",
+    "location": "Utah",
+    "name": "Utes",
+    "abbreviation": "UTAH",
+    "shortDisplayName": "Utah"
+  },
+  "utah": {
+    "id": "254",
+    "displayName": "Utah Utes",
+    "location": "Utah",
+    "name": "Utes",
+    "abbreviation": "UTAH",
+    "shortDisplayName": "Utah"
+  },
+  "utes": {
+    "id": "254",
+    "displayName": "Utah Utes",
+    "location": "Utah",
+    "name": "Utes",
+    "abbreviation": "UTAH",
+    "shortDisplayName": "Utah"
+  },
+  "vanderbilt commodores": {
+    "id": "238",
+    "displayName": "Vanderbilt Commodores",
+    "location": "Vanderbilt",
+    "name": "Commodores",
+    "abbreviation": "VAN",
+    "shortDisplayName": "Vanderbilt"
+  },
+  "vanderbilt": {
+    "id": "238",
+    "displayName": "Vanderbilt Commodores",
+    "location": "Vanderbilt",
+    "name": "Commodores",
+    "abbreviation": "VAN",
+    "shortDisplayName": "Vanderbilt"
+  },
+  "commodores": {
+    "id": "238",
+    "displayName": "Vanderbilt Commodores",
+    "location": "Vanderbilt",
+    "name": "Commodores",
+    "abbreviation": "VAN",
+    "shortDisplayName": "Vanderbilt"
+  },
+  "van": {
+    "id": "238",
+    "displayName": "Vanderbilt Commodores",
+    "location": "Vanderbilt",
+    "name": "Commodores",
+    "abbreviation": "VAN",
+    "shortDisplayName": "Vanderbilt"
+  },
+  "vermont catamounts": {
+    "id": "261",
+    "displayName": "Vermont Catamounts",
+    "location": "Vermont",
+    "name": "Catamounts",
+    "abbreviation": "UVM",
+    "shortDisplayName": "Vermont"
+  },
+  "vermont": {
+    "id": "261",
+    "displayName": "Vermont Catamounts",
+    "location": "Vermont",
+    "name": "Catamounts",
+    "abbreviation": "UVM",
+    "shortDisplayName": "Vermont"
+  },
+  "catamounts": {
+    "id": "261",
+    "displayName": "Vermont Catamounts",
+    "location": "Vermont",
+    "name": "Catamounts",
+    "abbreviation": "UVM",
+    "shortDisplayName": "Vermont"
+  },
+  "uvm": {
+    "id": "261",
+    "displayName": "Vermont Catamounts",
+    "location": "Vermont",
+    "name": "Catamounts",
+    "abbreviation": "UVM",
+    "shortDisplayName": "Vermont"
+  },
+  "villanova wildcats": {
+    "id": "222",
+    "displayName": "Villanova Wildcats",
+    "location": "Villanova",
+    "name": "Wildcats",
+    "abbreviation": "VILL",
+    "shortDisplayName": "Villanova"
+  },
+  "villanova": {
+    "id": "222",
+    "displayName": "Villanova Wildcats",
+    "location": "Villanova",
+    "name": "Wildcats",
+    "abbreviation": "VILL",
+    "shortDisplayName": "Villanova"
+  },
+  "vill": {
+    "id": "222",
+    "displayName": "Villanova Wildcats",
+    "location": "Villanova",
+    "name": "Wildcats",
+    "abbreviation": "VILL",
+    "shortDisplayName": "Villanova"
+  },
+  "virginia cavaliers": {
+    "id": "258",
+    "displayName": "Virginia Cavaliers",
+    "location": "Virginia",
+    "name": "Cavaliers",
+    "abbreviation": "UVA",
+    "shortDisplayName": "Virginia"
+  },
+  "virginia": {
+    "id": "258",
+    "displayName": "Virginia Cavaliers",
+    "location": "Virginia",
+    "name": "Cavaliers",
+    "abbreviation": "UVA",
+    "shortDisplayName": "Virginia"
+  },
+  "cavaliers": {
+    "id": "258",
+    "displayName": "Virginia Cavaliers",
+    "location": "Virginia",
+    "name": "Cavaliers",
+    "abbreviation": "UVA",
+    "shortDisplayName": "Virginia"
+  },
+  "uva": {
+    "id": "258",
+    "displayName": "Virginia Cavaliers",
+    "location": "Virginia",
+    "name": "Cavaliers",
+    "abbreviation": "UVA",
+    "shortDisplayName": "Virginia"
+  },
+  "virginia tech hokies": {
+    "id": "259",
+    "displayName": "Virginia Tech Hokies",
+    "location": "Virginia Tech",
+    "name": "Hokies",
+    "abbreviation": "VT",
+    "shortDisplayName": "Virginia Tech"
+  },
+  "virginia tech": {
+    "id": "259",
+    "displayName": "Virginia Tech Hokies",
+    "location": "Virginia Tech",
+    "name": "Hokies",
+    "abbreviation": "VT",
+    "shortDisplayName": "Virginia Tech"
+  },
+  "hokies": {
+    "id": "259",
+    "displayName": "Virginia Tech Hokies",
+    "location": "Virginia Tech",
+    "name": "Hokies",
+    "abbreviation": "VT",
+    "shortDisplayName": "Virginia Tech"
+  },
+  "vt": {
+    "id": "259",
+    "displayName": "Virginia Tech Hokies",
+    "location": "Virginia Tech",
+    "name": "Hokies",
+    "abbreviation": "VT",
+    "shortDisplayName": "Virginia Tech"
+  },
+  "wake forest demon deacons": {
+    "id": "154",
+    "displayName": "Wake Forest Demon Deacons",
+    "location": "Wake Forest",
+    "name": "Demon Deacons",
+    "abbreviation": "WAKE",
+    "shortDisplayName": "Wake Forest"
+  },
+  "wake forest": {
+    "id": "154",
+    "displayName": "Wake Forest Demon Deacons",
+    "location": "Wake Forest",
+    "name": "Demon Deacons",
+    "abbreviation": "WAKE",
+    "shortDisplayName": "Wake Forest"
+  },
+  "demon deacons": {
+    "id": "154",
+    "displayName": "Wake Forest Demon Deacons",
+    "location": "Wake Forest",
+    "name": "Demon Deacons",
+    "abbreviation": "WAKE",
+    "shortDisplayName": "Wake Forest"
+  },
+  "wake": {
+    "id": "154",
+    "displayName": "Wake Forest Demon Deacons",
+    "location": "Wake Forest",
+    "name": "Demon Deacons",
+    "abbreviation": "WAKE",
+    "shortDisplayName": "Wake Forest"
+  },
+  "washington huskies": {
+    "id": "264",
+    "displayName": "Washington Huskies",
+    "location": "Washington",
+    "name": "Huskies",
+    "abbreviation": "WASH",
+    "shortDisplayName": "Washington"
+  },
+  "washington": {
+    "id": "264",
+    "displayName": "Washington Huskies",
+    "location": "Washington",
+    "name": "Huskies",
+    "abbreviation": "WASH",
+    "shortDisplayName": "Washington"
+  },
+  "wash": {
+    "id": "264",
+    "displayName": "Washington Huskies",
+    "location": "Washington",
+    "name": "Huskies",
+    "abbreviation": "WASH",
+    "shortDisplayName": "Washington"
+  },
+  "washington st cougars": {
+    "id": "265",
+    "displayName": "Washington State Cougars",
+    "location": "Washington State",
+    "name": "Cougars",
+    "abbreviation": "WSU",
+    "shortDisplayName": "Washington St"
+  },
+  "washington st": {
+    "id": "265",
+    "displayName": "Washington State Cougars",
+    "location": "Washington State",
+    "name": "Cougars",
+    "abbreviation": "WSU",
+    "shortDisplayName": "Washington St"
+  },
+  "wsu": {
+    "id": "265",
+    "displayName": "Washington State Cougars",
+    "location": "Washington State",
+    "name": "Cougars",
+    "abbreviation": "WSU",
+    "shortDisplayName": "Washington St"
+  },
+  "washington state cougars": {
+    "id": "265",
+    "displayName": "Washington State Cougars",
+    "location": "Washington State",
+    "name": "Cougars",
+    "abbreviation": "WSU",
+    "shortDisplayName": "Washington St"
+  },
+  "washington state": {
+    "id": "265",
+    "displayName": "Washington State Cougars",
+    "location": "Washington State",
+    "name": "Cougars",
+    "abbreviation": "WSU",
+    "shortDisplayName": "Washington St"
+  },
+  "west virginia mountaineers": {
+    "id": "277",
+    "displayName": "West Virginia Mountaineers",
+    "location": "West Virginia",
+    "name": "Mountaineers",
+    "abbreviation": "WVU",
+    "shortDisplayName": "West Virginia"
+  },
+  "west virginia": {
+    "id": "277",
+    "displayName": "West Virginia Mountaineers",
+    "location": "West Virginia",
+    "name": "Mountaineers",
+    "abbreviation": "WVU",
+    "shortDisplayName": "West Virginia"
+  },
+  "wvu": {
+    "id": "277",
+    "displayName": "West Virginia Mountaineers",
+    "location": "West Virginia",
+    "name": "Mountaineers",
+    "abbreviation": "WVU",
+    "shortDisplayName": "West Virginia"
+  },
+  "western kentucky hilltoppers": {
+    "id": "98",
+    "displayName": "Western Kentucky Hilltoppers",
+    "location": "Western Kentucky",
+    "name": "Hilltoppers",
+    "abbreviation": "WKU",
+    "shortDisplayName": "Western KY"
+  },
+  "western kentucky": {
+    "id": "98",
+    "displayName": "Western Kentucky Hilltoppers",
+    "location": "Western Kentucky",
+    "name": "Hilltoppers",
+    "abbreviation": "WKU",
+    "shortDisplayName": "Western KY"
+  },
+  "hilltoppers": {
+    "id": "98",
+    "displayName": "Western Kentucky Hilltoppers",
+    "location": "Western Kentucky",
+    "name": "Hilltoppers",
+    "abbreviation": "WKU",
+    "shortDisplayName": "Western KY"
+  },
+  "western ky": {
+    "id": "98",
+    "displayName": "Western Kentucky Hilltoppers",
+    "location": "Western Kentucky",
+    "name": "Hilltoppers",
+    "abbreviation": "WKU",
+    "shortDisplayName": "Western KY"
+  },
+  "wku": {
+    "id": "98",
+    "displayName": "Western Kentucky Hilltoppers",
+    "location": "Western Kentucky",
+    "name": "Hilltoppers",
+    "abbreviation": "WKU",
+    "shortDisplayName": "Western KY"
+  },
+  "wisconsin badgers": {
+    "id": "275",
+    "displayName": "Wisconsin Badgers",
+    "location": "Wisconsin",
+    "name": "Badgers",
+    "abbreviation": "WIS",
+    "shortDisplayName": "Wisconsin"
+  },
+  "wisconsin": {
+    "id": "275",
+    "displayName": "Wisconsin Badgers",
+    "location": "Wisconsin",
+    "name": "Badgers",
+    "abbreviation": "WIS",
+    "shortDisplayName": "Wisconsin"
+  },
+  "badgers": {
+    "id": "275",
+    "displayName": "Wisconsin Badgers",
+    "location": "Wisconsin",
+    "name": "Badgers",
+    "abbreviation": "WIS",
+    "shortDisplayName": "Wisconsin"
+  },
+  "wis": {
+    "id": "275",
+    "displayName": "Wisconsin Badgers",
+    "location": "Wisconsin",
+    "name": "Badgers",
+    "abbreviation": "WIS",
+    "shortDisplayName": "Wisconsin"
+  },
+  "yale bulldogs": {
+    "id": "43",
+    "displayName": "Yale Bulldogs",
+    "location": "Yale",
+    "name": "Bulldogs",
+    "abbreviation": "YALE",
+    "shortDisplayName": "Yale"
+  },
+  "yale": {
+    "id": "43",
+    "displayName": "Yale Bulldogs",
+    "location": "Yale",
+    "name": "Bulldogs",
+    "abbreviation": "YALE",
+    "shortDisplayName": "Yale"
+  },
+  "gonzaga bulldogs": {
+    "id": "2250",
+    "displayName": "Gonzaga Bulldogs",
+    "location": "Gonzaga",
+    "name": "Bulldogs",
+    "abbreviation": "GONZ",
+    "shortDisplayName": "Gonzaga"
+  },
+  "gonzaga": {
+    "id": "2250",
+    "displayName": "Gonzaga Bulldogs",
+    "location": "Gonzaga",
+    "name": "Bulldogs",
+    "abbreviation": "GONZ",
+    "shortDisplayName": "Gonzaga"
+  },
+  "gonz": {
+    "id": "2250",
+    "displayName": "Gonzaga Bulldogs",
+    "location": "Gonzaga",
+    "name": "Bulldogs",
+    "abbreviation": "GONZ",
+    "shortDisplayName": "Gonzaga"
+  },
+  "east texas aandm lions": {
+    "id": "2837",
+    "displayName": "East Texas A&M Lions",
+    "location": "East Texas A&M",
+    "name": "Lions",
+    "abbreviation": "ETAM",
+    "shortDisplayName": "E Texas A&M"
+  },
+  "east texas aandm": {
+    "id": "2837",
+    "displayName": "East Texas A&M Lions",
+    "location": "East Texas A&M",
+    "name": "Lions",
+    "abbreviation": "ETAM",
+    "shortDisplayName": "E Texas A&M"
+  },
+  "e texas aandm": {
+    "id": "2837",
+    "displayName": "East Texas A&M Lions",
+    "location": "East Texas A&M",
+    "name": "Lions",
+    "abbreviation": "ETAM",
+    "shortDisplayName": "E Texas A&M"
+  },
+  "etam": {
+    "id": "2837",
+    "displayName": "East Texas A&M Lions",
+    "location": "East Texas A&M",
+    "name": "Lions",
+    "abbreviation": "ETAM",
+    "shortDisplayName": "E Texas A&M"
+  },
+  "east texas a&m lions": {
+    "id": "2837",
+    "displayName": "East Texas A&M Lions",
+    "location": "East Texas A&M",
+    "name": "Lions",
+    "abbreviation": "ETAM",
+    "shortDisplayName": "E Texas A&M"
+  },
+  "east texas a&m": {
+    "id": "2837",
+    "displayName": "East Texas A&M Lions",
+    "location": "East Texas A&M",
+    "name": "Lions",
+    "abbreviation": "ETAM",
+    "shortDisplayName": "E Texas A&M"
+  },
+  "purdue boilermakers": {
+    "id": "2509",
+    "displayName": "Purdue Boilermakers",
+    "location": "Purdue",
+    "name": "Boilermakers",
+    "abbreviation": "PUR",
+    "shortDisplayName": "Purdue"
+  },
+  "purdue": {
+    "id": "2509",
+    "displayName": "Purdue Boilermakers",
+    "location": "Purdue",
+    "name": "Boilermakers",
+    "abbreviation": "PUR",
+    "shortDisplayName": "Purdue"
+  },
+  "boilermakers": {
+    "id": "2509",
+    "displayName": "Purdue Boilermakers",
+    "location": "Purdue",
+    "name": "Boilermakers",
+    "abbreviation": "PUR",
+    "shortDisplayName": "Purdue"
+  },
+  "pur": {
+    "id": "2509",
+    "displayName": "Purdue Boilermakers",
+    "location": "Purdue",
+    "name": "Boilermakers",
+    "abbreviation": "PUR",
+    "shortDisplayName": "Purdue"
+  },
+  "kansas jayhawks": {
+    "id": "2305",
+    "displayName": "Kansas Jayhawks",
+    "location": "Kansas",
+    "name": "Jayhawks",
+    "abbreviation": "KU",
+    "shortDisplayName": "Kansas"
+  },
+  "kansas": {
+    "id": "2305",
+    "displayName": "Kansas Jayhawks",
+    "location": "Kansas",
+    "name": "Jayhawks",
+    "abbreviation": "KU",
+    "shortDisplayName": "Kansas"
+  },
+  "jayhawks": {
+    "id": "2305",
+    "displayName": "Kansas Jayhawks",
+    "location": "Kansas",
+    "name": "Jayhawks",
+    "abbreviation": "KU",
+    "shortDisplayName": "Kansas"
+  },
+  "ku": {
+    "id": "2305",
+    "displayName": "Kansas Jayhawks",
+    "location": "Kansas",
+    "name": "Jayhawks",
+    "abbreviation": "KU",
+    "shortDisplayName": "Kansas"
+  },
+  "iowa hawkeyes": {
+    "id": "2294",
+    "displayName": "Iowa Hawkeyes",
+    "location": "Iowa",
+    "name": "Hawkeyes",
+    "abbreviation": "IOWA",
+    "shortDisplayName": "Iowa"
+  },
+  "iowa": {
+    "id": "2294",
+    "displayName": "Iowa Hawkeyes",
+    "location": "Iowa",
+    "name": "Hawkeyes",
+    "abbreviation": "IOWA",
+    "shortDisplayName": "Iowa"
+  },
+  "hawkeyes": {
+    "id": "2294",
+    "displayName": "Iowa Hawkeyes",
+    "location": "Iowa",
+    "name": "Hawkeyes",
+    "abbreviation": "IOWA",
+    "shortDisplayName": "Iowa"
+  },
+  "tennessee volunteers": {
+    "id": "2633",
+    "displayName": "Tennessee Volunteers",
+    "location": "Tennessee",
+    "name": "Volunteers",
+    "abbreviation": "TENN",
+    "shortDisplayName": "Tennessee"
+  },
+  "tennessee": {
+    "id": "2633",
+    "displayName": "Tennessee Volunteers",
+    "location": "Tennessee",
+    "name": "Volunteers",
+    "abbreviation": "TENN",
+    "shortDisplayName": "Tennessee"
+  },
+  "volunteers": {
+    "id": "2633",
+    "displayName": "Tennessee Volunteers",
+    "location": "Tennessee",
+    "name": "Volunteers",
+    "abbreviation": "TENN",
+    "shortDisplayName": "Tennessee"
+  },
+  "tenn": {
+    "id": "2633",
+    "displayName": "Tennessee Volunteers",
+    "location": "Tennessee",
+    "name": "Volunteers",
+    "abbreviation": "TENN",
+    "shortDisplayName": "Tennessee"
+  },
+  "oregon ducks": {
+    "id": "2483",
+    "displayName": "Oregon Ducks",
+    "location": "Oregon",
+    "name": "Ducks",
+    "abbreviation": "ORE",
+    "shortDisplayName": "Oregon"
+  },
+  "oregon": {
+    "id": "2483",
+    "displayName": "Oregon Ducks",
+    "location": "Oregon",
+    "name": "Ducks",
+    "abbreviation": "ORE",
+    "shortDisplayName": "Oregon"
+  },
+  "ducks": {
+    "id": "2483",
+    "displayName": "Oregon Ducks",
+    "location": "Oregon",
+    "name": "Ducks",
+    "abbreviation": "ORE",
+    "shortDisplayName": "Oregon"
+  },
+  "ore": {
+    "id": "2483",
+    "displayName": "Oregon Ducks",
+    "location": "Oregon",
+    "name": "Ducks",
+    "abbreviation": "ORE",
+    "shortDisplayName": "Oregon"
+  },
+  "norfolk st spartans": {
+    "id": "2450",
+    "displayName": "Norfolk State Spartans",
+    "location": "Norfolk State",
+    "name": "Spartans",
+    "abbreviation": "NORF",
+    "shortDisplayName": "Norfolk St"
+  },
+  "norfolk st": {
+    "id": "2450",
+    "displayName": "Norfolk State Spartans",
+    "location": "Norfolk State",
+    "name": "Spartans",
+    "abbreviation": "NORF",
+    "shortDisplayName": "Norfolk St"
+  },
+  "norf": {
+    "id": "2450",
+    "displayName": "Norfolk State Spartans",
+    "location": "Norfolk State",
+    "name": "Spartans",
+    "abbreviation": "NORF",
+    "shortDisplayName": "Norfolk St"
+  },
+  "norfolk state spartans": {
+    "id": "2450",
+    "displayName": "Norfolk State Spartans",
+    "location": "Norfolk State",
+    "name": "Spartans",
+    "abbreviation": "NORF",
+    "shortDisplayName": "Norfolk St"
+  },
+  "norfolk state": {
+    "id": "2450",
+    "displayName": "Norfolk State Spartans",
+    "location": "Norfolk State",
+    "name": "Spartans",
+    "abbreviation": "NORF",
+    "shortDisplayName": "Norfolk St"
+  },
+  "njit highlanders": {
+    "id": "2885",
+    "displayName": "NJIT Highlanders",
+    "location": "NJIT",
+    "name": "Highlanders",
+    "abbreviation": "NJIT",
+    "shortDisplayName": "NJIT"
+  },
+  "njit": {
+    "id": "2885",
+    "displayName": "NJIT Highlanders",
+    "location": "NJIT",
+    "name": "Highlanders",
+    "abbreviation": "NJIT",
+    "shortDisplayName": "NJIT"
+  },
+  "st john's red storm": {
+    "id": "2599",
+    "displayName": "St. John's Red Storm",
+    "location": "St. John's",
+    "name": "Red Storm",
+    "abbreviation": "SJU",
+    "shortDisplayName": "St John's"
+  },
+  "st john's": {
+    "id": "2599",
+    "displayName": "St. John's Red Storm",
+    "location": "St. John's",
+    "name": "Red Storm",
+    "abbreviation": "SJU",
+    "shortDisplayName": "St John's"
+  },
+  "red storm": {
+    "id": "2599",
+    "displayName": "St. John's Red Storm",
+    "location": "St. John's",
+    "name": "Red Storm",
+    "abbreviation": "SJU",
+    "shortDisplayName": "St John's"
+  },
+  "sju": {
+    "id": "2599",
+    "displayName": "St. John's Red Storm",
+    "location": "St. John's",
+    "name": "Red Storm",
+    "abbreviation": "SJU",
+    "shortDisplayName": "St John's"
+  },
+  "st. john's red storm": {
+    "id": "2599",
+    "displayName": "St. John's Red Storm",
+    "location": "St. John's",
+    "name": "Red Storm",
+    "abbreviation": "SJU",
+    "shortDisplayName": "St John's"
+  },
+  "st. john's": {
+    "id": "2599",
+    "displayName": "St. John's Red Storm",
+    "location": "St. John's",
+    "name": "Red Storm",
+    "abbreviation": "SJU",
+    "shortDisplayName": "St John's"
+  },
+  "tennessee tech golden eagles": {
+    "id": "2635",
+    "displayName": "Tennessee Tech Golden Eagles",
+    "location": "Tennessee Tech",
+    "name": "Golden Eagles",
+    "abbreviation": "TNTC",
+    "shortDisplayName": "Tennessee Tech"
+  },
+  "tennessee tech": {
+    "id": "2635",
+    "displayName": "Tennessee Tech Golden Eagles",
+    "location": "Tennessee Tech",
+    "name": "Golden Eagles",
+    "abbreviation": "TNTC",
+    "shortDisplayName": "Tennessee Tech"
+  },
+  "tntc": {
+    "id": "2635",
+    "displayName": "Tennessee Tech Golden Eagles",
+    "location": "Tennessee Tech",
+    "name": "Golden Eagles",
+    "abbreviation": "TNTC",
+    "shortDisplayName": "Tennessee Tech"
+  },
+  "texas tech red raiders": {
+    "id": "2641",
+    "displayName": "Texas Tech Red Raiders",
+    "location": "Texas Tech",
+    "name": "Red Raiders",
+    "abbreviation": "TTU",
+    "shortDisplayName": "Texas Tech"
+  },
+  "texas tech": {
+    "id": "2641",
+    "displayName": "Texas Tech Red Raiders",
+    "location": "Texas Tech",
+    "name": "Red Raiders",
+    "abbreviation": "TTU",
+    "shortDisplayName": "Texas Tech"
+  },
+  "red raiders": {
+    "id": "2641",
+    "displayName": "Texas Tech Red Raiders",
+    "location": "Texas Tech",
+    "name": "Red Raiders",
+    "abbreviation": "TTU",
+    "shortDisplayName": "Texas Tech"
+  },
+  "ttu": {
+    "id": "2641",
+    "displayName": "Texas Tech Red Raiders",
+    "location": "Texas Tech",
+    "name": "Red Raiders",
+    "abbreviation": "TTU",
+    "shortDisplayName": "Texas Tech"
+  },
+  "new orleans privateers": {
+    "id": "2443",
+    "displayName": "New Orleans Privateers",
+    "location": "New Orleans",
+    "name": "Privateers",
+    "abbreviation": "UNO",
+    "shortDisplayName": "New Orleans"
+  },
+  "new orleans": {
+    "id": "2443",
+    "displayName": "New Orleans Privateers",
+    "location": "New Orleans",
+    "name": "Privateers",
+    "abbreviation": "UNO",
+    "shortDisplayName": "New Orleans"
+  },
+  "privateers": {
+    "id": "2443",
+    "displayName": "New Orleans Privateers",
+    "location": "New Orleans",
+    "name": "Privateers",
+    "abbreviation": "UNO",
+    "shortDisplayName": "New Orleans"
+  },
+  "uno": {
+    "id": "2443",
+    "displayName": "New Orleans Privateers",
+    "location": "New Orleans",
+    "name": "Privateers",
+    "abbreviation": "UNO",
+    "shortDisplayName": "New Orleans"
+  },
+  "bryant bulldogs": {
+    "id": "2803",
+    "displayName": "Bryant Bulldogs",
+    "location": "Bryant",
+    "name": "Bulldogs",
+    "abbreviation": "BRY",
+    "shortDisplayName": "Bryant"
+  },
+  "bryant": {
+    "id": "2803",
+    "displayName": "Bryant Bulldogs",
+    "location": "Bryant",
+    "name": "Bulldogs",
+    "abbreviation": "BRY",
+    "shortDisplayName": "Bryant"
+  },
+  "bry": {
+    "id": "2803",
+    "displayName": "Bryant Bulldogs",
+    "location": "Bryant",
+    "name": "Bulldogs",
+    "abbreviation": "BRY",
+    "shortDisplayName": "Bryant"
+  },
+  "rider broncs": {
+    "id": "2520",
+    "displayName": "Rider Broncs",
+    "location": "Rider",
+    "name": "Broncs",
+    "abbreviation": "RID",
+    "shortDisplayName": "Rider"
+  },
+  "rider": {
+    "id": "2520",
+    "displayName": "Rider Broncs",
+    "location": "Rider",
+    "name": "Broncs",
+    "abbreviation": "RID",
+    "shortDisplayName": "Rider"
+  },
+  "broncs": {
+    "id": "2520",
+    "displayName": "Rider Broncs",
+    "location": "Rider",
+    "name": "Broncs",
+    "abbreviation": "RID",
+    "shortDisplayName": "Rider"
+  },
+  "rid": {
+    "id": "2520",
+    "displayName": "Rider Broncs",
+    "location": "Rider",
+    "name": "Broncs",
+    "abbreviation": "RID",
+    "shortDisplayName": "Rider"
+  },
+  "tennessee st tigers": {
+    "id": "2634",
+    "displayName": "Tennessee State Tigers",
+    "location": "Tennessee State",
+    "name": "Tigers",
+    "abbreviation": "TNST",
+    "shortDisplayName": "Tennessee St"
+  },
+  "tennessee st": {
+    "id": "2634",
+    "displayName": "Tennessee State Tigers",
+    "location": "Tennessee State",
+    "name": "Tigers",
+    "abbreviation": "TNST",
+    "shortDisplayName": "Tennessee St"
+  },
+  "tnst": {
+    "id": "2634",
+    "displayName": "Tennessee State Tigers",
+    "location": "Tennessee State",
+    "name": "Tigers",
+    "abbreviation": "TNST",
+    "shortDisplayName": "Tennessee St"
+  },
+  "tennessee state tigers": {
+    "id": "2634",
+    "displayName": "Tennessee State Tigers",
+    "location": "Tennessee State",
+    "name": "Tigers",
+    "abbreviation": "TNST",
+    "shortDisplayName": "Tennessee St"
+  },
+  "tennessee state": {
+    "id": "2634",
+    "displayName": "Tennessee State Tigers",
+    "location": "Tennessee State",
+    "name": "Tigers",
+    "abbreviation": "TNST",
+    "shortDisplayName": "Tennessee St"
+  },
+  "siu edwardsville cougars": {
+    "id": "2565",
+    "displayName": "SIU Edwardsville Cougars",
+    "location": "SIU Edwardsville",
+    "name": "Cougars",
+    "abbreviation": "SIUE",
+    "shortDisplayName": "SIUE"
+  },
+  "siu edwardsville": {
+    "id": "2565",
+    "displayName": "SIU Edwardsville Cougars",
+    "location": "SIU Edwardsville",
+    "name": "Cougars",
+    "abbreviation": "SIUE",
+    "shortDisplayName": "SIUE"
+  },
+  "siue": {
+    "id": "2565",
+    "displayName": "SIU Edwardsville Cougars",
+    "location": "SIU Edwardsville",
+    "name": "Cougars",
+    "abbreviation": "SIUE",
+    "shortDisplayName": "SIUE"
+  },
+  "vcu rams": {
+    "id": "2670",
+    "displayName": "VCU Rams",
+    "location": "VCU",
+    "name": "Rams",
+    "abbreviation": "VCU",
+    "shortDisplayName": "VCU"
+  },
+  "vcu": {
+    "id": "2670",
+    "displayName": "VCU Rams",
+    "location": "VCU",
+    "name": "Rams",
+    "abbreviation": "VCU",
+    "shortDisplayName": "VCU"
+  },
+  "tcu horned frogs": {
+    "id": "2628",
+    "displayName": "TCU Horned Frogs",
+    "location": "TCU",
+    "name": "Horned Frogs",
+    "abbreviation": "TCU",
+    "shortDisplayName": "TCU"
+  },
+  "tcu": {
+    "id": "2628",
+    "displayName": "TCU Horned Frogs",
+    "location": "TCU",
+    "name": "Horned Frogs",
+    "abbreviation": "TCU",
+    "shortDisplayName": "TCU"
+  },
+  "horned frogs": {
+    "id": "2628",
+    "displayName": "TCU Horned Frogs",
+    "location": "TCU",
+    "name": "Horned Frogs",
+    "abbreviation": "TCU",
+    "shortDisplayName": "TCU"
+  },
+  "eastern illinois panthers": {
+    "id": "2197",
+    "displayName": "Eastern Illinois Panthers",
+    "location": "Eastern Illinois",
+    "name": "Panthers",
+    "abbreviation": "EIU",
+    "shortDisplayName": "E Illinois"
+  },
+  "eastern illinois": {
+    "id": "2197",
+    "displayName": "Eastern Illinois Panthers",
+    "location": "Eastern Illinois",
+    "name": "Panthers",
+    "abbreviation": "EIU",
+    "shortDisplayName": "E Illinois"
+  },
+  "e illinois": {
+    "id": "2197",
+    "displayName": "Eastern Illinois Panthers",
+    "location": "Eastern Illinois",
+    "name": "Panthers",
+    "abbreviation": "EIU",
+    "shortDisplayName": "E Illinois"
+  },
+  "eiu": {
+    "id": "2197",
+    "displayName": "Eastern Illinois Panthers",
+    "location": "Eastern Illinois",
+    "name": "Panthers",
+    "abbreviation": "EIU",
+    "shortDisplayName": "E Illinois"
+  },
+  "north carolina central eagles": {
+    "id": "2428",
+    "displayName": "North Carolina Central Eagles",
+    "location": "North Carolina Central",
+    "name": "Eagles",
+    "abbreviation": "NCCU",
+    "shortDisplayName": "NC Central"
+  },
+  "north carolina central": {
+    "id": "2428",
+    "displayName": "North Carolina Central Eagles",
+    "location": "North Carolina Central",
+    "name": "Eagles",
+    "abbreviation": "NCCU",
+    "shortDisplayName": "NC Central"
+  },
+  "nc central": {
+    "id": "2428",
+    "displayName": "North Carolina Central Eagles",
+    "location": "North Carolina Central",
+    "name": "Eagles",
+    "abbreviation": "NCCU",
+    "shortDisplayName": "NC Central"
+  },
+  "nccu": {
+    "id": "2428",
+    "displayName": "North Carolina Central Eagles",
+    "location": "North Carolina Central",
+    "name": "Eagles",
+    "abbreviation": "NCCU",
+    "shortDisplayName": "NC Central"
+  },
+  "samford bulldogs": {
+    "id": "2535",
+    "displayName": "Samford Bulldogs",
+    "location": "Samford",
+    "name": "Bulldogs",
+    "abbreviation": "SAM",
+    "shortDisplayName": "Samford"
+  },
+  "samford": {
+    "id": "2535",
+    "displayName": "Samford Bulldogs",
+    "location": "Samford",
+    "name": "Bulldogs",
+    "abbreviation": "SAM",
+    "shortDisplayName": "Samford"
+  },
+  "sam": {
+    "id": "2535",
+    "displayName": "Samford Bulldogs",
+    "location": "Samford",
+    "name": "Bulldogs",
+    "abbreviation": "SAM",
+    "shortDisplayName": "Samford"
+  },
+  "maryland eastern shore hawks": {
+    "id": "2379",
+    "displayName": "Maryland Eastern Shore Hawks",
+    "location": "Maryland Eastern Shore",
+    "name": "Hawks",
+    "abbreviation": "UMES",
+    "shortDisplayName": "MD Eastern"
+  },
+  "maryland eastern shore": {
+    "id": "2379",
+    "displayName": "Maryland Eastern Shore Hawks",
+    "location": "Maryland Eastern Shore",
+    "name": "Hawks",
+    "abbreviation": "UMES",
+    "shortDisplayName": "MD Eastern"
+  },
+  "hawks": {
+    "id": "2379",
+    "displayName": "Maryland Eastern Shore Hawks",
+    "location": "Maryland Eastern Shore",
+    "name": "Hawks",
+    "abbreviation": "UMES",
+    "shortDisplayName": "MD Eastern"
+  },
+  "md eastern": {
+    "id": "2379",
+    "displayName": "Maryland Eastern Shore Hawks",
+    "location": "Maryland Eastern Shore",
+    "name": "Hawks",
+    "abbreviation": "UMES",
+    "shortDisplayName": "MD Eastern"
+  },
+  "umes": {
+    "id": "2379",
+    "displayName": "Maryland Eastern Shore Hawks",
+    "location": "Maryland Eastern Shore",
+    "name": "Hawks",
+    "abbreviation": "UMES",
+    "shortDisplayName": "MD Eastern"
+  },
+  "northern arizona lumberjacks": {
+    "id": "2464",
+    "displayName": "Northern Arizona Lumberjacks",
+    "location": "Northern Arizona",
+    "name": "Lumberjacks",
+    "abbreviation": "NAU",
+    "shortDisplayName": "N Arizona"
+  },
+  "northern arizona": {
+    "id": "2464",
+    "displayName": "Northern Arizona Lumberjacks",
+    "location": "Northern Arizona",
+    "name": "Lumberjacks",
+    "abbreviation": "NAU",
+    "shortDisplayName": "N Arizona"
+  },
+  "lumberjacks": {
+    "id": "2464",
+    "displayName": "Northern Arizona Lumberjacks",
+    "location": "Northern Arizona",
+    "name": "Lumberjacks",
+    "abbreviation": "NAU",
+    "shortDisplayName": "N Arizona"
+  },
+  "n arizona": {
+    "id": "2464",
+    "displayName": "Northern Arizona Lumberjacks",
+    "location": "Northern Arizona",
+    "name": "Lumberjacks",
+    "abbreviation": "NAU",
+    "shortDisplayName": "N Arizona"
+  },
+  "nau": {
+    "id": "2464",
+    "displayName": "Northern Arizona Lumberjacks",
+    "location": "Northern Arizona",
+    "name": "Lumberjacks",
+    "abbreviation": "NAU",
+    "shortDisplayName": "N Arizona"
+  },
+  "radford highlanders": {
+    "id": "2515",
+    "displayName": "Radford Highlanders",
+    "location": "Radford",
+    "name": "Highlanders",
+    "abbreviation": "RAD",
+    "shortDisplayName": "Radford"
+  },
+  "radford": {
+    "id": "2515",
+    "displayName": "Radford Highlanders",
+    "location": "Radford",
+    "name": "Highlanders",
+    "abbreviation": "RAD",
+    "shortDisplayName": "Radford"
+  },
+  "rad": {
+    "id": "2515",
+    "displayName": "Radford Highlanders",
+    "location": "Radford",
+    "name": "Highlanders",
+    "abbreviation": "RAD",
+    "shortDisplayName": "Radford"
+  },
+  "wofford terriers": {
+    "id": "2747",
+    "displayName": "Wofford Terriers",
+    "location": "Wofford",
+    "name": "Terriers",
+    "abbreviation": "WOF",
+    "shortDisplayName": "Wofford"
+  },
+  "wofford": {
+    "id": "2747",
+    "displayName": "Wofford Terriers",
+    "location": "Wofford",
+    "name": "Terriers",
+    "abbreviation": "WOF",
+    "shortDisplayName": "Wofford"
+  },
+  "wof": {
+    "id": "2747",
+    "displayName": "Wofford Terriers",
+    "location": "Wofford",
+    "name": "Terriers",
+    "abbreviation": "WOF",
+    "shortDisplayName": "Wofford"
+  },
+  "western carolina catamounts": {
+    "id": "2717",
+    "displayName": "Western Carolina Catamounts",
+    "location": "Western Carolina",
+    "name": "Catamounts",
+    "abbreviation": "WCU",
+    "shortDisplayName": "W Carolina"
+  },
+  "western carolina": {
+    "id": "2717",
+    "displayName": "Western Carolina Catamounts",
+    "location": "Western Carolina",
+    "name": "Catamounts",
+    "abbreviation": "WCU",
+    "shortDisplayName": "W Carolina"
+  },
+  "w carolina": {
+    "id": "2717",
+    "displayName": "Western Carolina Catamounts",
+    "location": "Western Carolina",
+    "name": "Catamounts",
+    "abbreviation": "WCU",
+    "shortDisplayName": "W Carolina"
+  },
+  "wcu": {
+    "id": "2717",
+    "displayName": "Western Carolina Catamounts",
+    "location": "Western Carolina",
+    "name": "Catamounts",
+    "abbreviation": "WCU",
+    "shortDisplayName": "W Carolina"
+  }
+}

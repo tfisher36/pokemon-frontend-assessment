@@ -6,6 +6,8 @@ This is a take-home assessment that will leverage various frontend technologies 
 
 ## Quick Start
 
+### Frontend Only
+
 If you've cloned this repository and want to run the project:
 
 ```bash
@@ -19,6 +21,40 @@ npm run dev
 The app will be available at `http://localhost:5173`
 
 **Note:** The app uses the PokeAPI GraphQL endpoint and includes automatic fallback mock data if the API is unavailable. In development mode, a proxy is configured to avoid CORS issues. In production, the app connects directly to the API endpoint.
+
+### 🏀🏈 **NEW: With Real NCAA Stats Backend**
+
+For the NCAA prediction features with **real team statistics**, you need to run both frontend and backend:
+
+#### Quick Start (PowerShell)
+
+```powershell
+# Terminal 1 - Start Backend
+.\start-backend.ps1
+
+# Terminal 2 - Start Frontend
+npm run dev
+```
+
+#### Manual Setup
+
+```powershell
+# Terminal 1 - Backend Setup & Start
+cd backend
+python -m venv venv
+.\venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+python app.py
+
+# Terminal 2 - Frontend Start
+npm run dev
+```
+
+**See detailed documentation:**
+
+- `REAL_STATS_SUMMARY.md` - Complete overview
+- `STATS_INTEGRATION_GUIDE.md` - Setup guide
+- `backend/README.md` - Backend API documentation
 
 ---
 

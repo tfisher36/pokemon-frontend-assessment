@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Layout, Menu } from 'antd';
 import type { MenuProps } from 'antd';
-import { HomeFilled, UnorderedListOutlined } from '@ant-design/icons';
+import { HomeFilled, UnorderedListOutlined, TrophyOutlined } from '@ant-design/icons';
 import { Outlet, useLocation, useNavigate } from 'react-router-dom';
 import { tss } from './tss';
 
@@ -10,7 +10,8 @@ type MenuItem = Required<MenuProps>['items'][number];
 
 const menuItems: MenuItem[] = [
   { key: '/', label: 'Home', icon: <HomeFilled /> },
-  { key: '/list', label: 'List', icon: <UnorderedListOutlined /> },
+  { key: '/list', label: 'Pokemon', icon: <UnorderedListOutlined /> },
+  { key: '/basketball', label: 'Sports', icon: <TrophyOutlined /> },
 ];
 
 export const LayoutWrapper = () => {
